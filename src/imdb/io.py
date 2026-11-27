@@ -57,10 +57,11 @@ def save_result(df, name, limit=None, order_by=None):
     if limit:
         df = df.limit(limit)
     pdf = df.toPandas()
+    pdf = pdf.astype(object).where(pdf.notna(), None)
     config.RESULTS.mkdir(parents=True, exist_ok=True)
     pdf.to_csv(config.RESULTS / f"{name}.csv", index=False)
     (config.RESULTS / f"{name}.md").write_text(
-        pdf.to_markdown(index=False) + "\n", encoding="utf-8")
+        pdf.to_markdown(index=False, missingval="") + "\n", encoding="utf-8")
     return pdf
 
 
