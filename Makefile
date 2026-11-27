@@ -1,6 +1,6 @@
 RUN = docker compose exec spark python -m
 
-.PHONY: up down download ingest preparation exploration enrichment-select \
+.PHONY: up down download ingest preparation languages exploration enrichment-select \
 	enrichment-fetch enrichment-clean enrichment producer streaming \
 	open-question all
 
@@ -18,6 +18,9 @@ ingest:
 
 preparation:
 	$(RUN) imdb.preparation
+
+languages:
+	$(RUN) imdb.enrichment.languages
 
 exploration:
 	$(RUN) imdb.exploration
@@ -42,4 +45,4 @@ streaming:
 open-question:
 	$(RUN) imdb.open_question
 
-all: download ingest preparation exploration enrichment open-question
+all: download ingest preparation languages exploration enrichment open-question
