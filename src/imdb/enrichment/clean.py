@@ -3,15 +3,19 @@
 Reads the JSONL collected by imdb.enrichment.fetch with an explicit schema,
 normalises the text, joins it back to the IMDb targets and writes:
 - data/enrichment/films_enriched    one row per (film, genre, year rank)
-- data/enrichment/people_enriched   one row per (film, principal)
+- data/enrichment/people_enriched   PRINCIPALS_PER_FILM principals per film:
+  the first credited ones that have a biography, completed with the first
+  credited ones without biography when fewer are available
 Each row keeps its lineage (source_url, wikidata_url, source_api,
 retrieved_at) and a human readable note when information is missing.
 """
 
+from pyspark.sql import Window
 from pyspark.sql import functions as F
 from pyspark.sql.types import StringType, StructField, StructType
 
 from imdb import config, io
+from imdb.enrichment.select import PRINCIPALS_PER_FILM
 
 LINEAGE = ["wikidata_url", "wikipedia_title", "source_url", "source_api",
            "retrieved_at", "status"]
@@ -91,6 +95,10 @@ def main():
               .withColumn("note", F.coalesce(
                   "note", F.when(F.col("status") == "not_fetched",
                                  "Not collected yet."))))
+    w = Window.partitionBy("tconst").orderBy(
+        F.col("biography").isNull(), "ordering")
+    people = (people.withColumn("principal_rank", F.row_number().over(w))
+              .filter(F.col("principal_rank") <= PRINCIPALS_PER_FILM))
 
     io.write_parquet(films, config.ENRICHMENT / "films_enriched", 4)
     io.write_parquet(people, config.ENRICHMENT / "people_enriched", 4)

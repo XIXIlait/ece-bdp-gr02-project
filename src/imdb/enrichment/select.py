@@ -5,8 +5,10 @@ top TOP_N per (genre, year) ranked by a weighted rating that pulls films
 with few votes towards the global mean:
     WR = v / (v + m) * R + m / (v + m) * C
 (v votes, R rating, m = PRIOR_VOTES, C = mean rating of the candidates).
-Principals: the PRINCIPALS_PER_FILM first credited people of each film
-(IMDb "ordering" column).
+Principals: the CANDIDATES_PER_FILM first credited people of each film
+(IMDb "ordering" column) are collected; the cleaning step keeps, for each
+film, the PRINCIPALS_PER_FILM first ones that have a biography, so that a
+missing Wikipedia page does not leave the film with fewer biographies.
 
 Nothing here depends on the size of the selection: removing the filters
 gives the same pipeline for the full dataset.
@@ -21,6 +23,7 @@ from imdb import config, io
 
 TOP_N = 10
 PRINCIPALS_PER_FILM = 3
+CANDIDATES_PER_FILM = 6
 MIN_VOTES = 1000
 PRIOR_VOTES = 1000
 
@@ -51,20 +54,21 @@ def select_films(spark, top_n=TOP_N, min_votes=MIN_VOTES,
             .filter(F.col("rank") <= top_n))
 
 
-def select_principals(spark, film_ids, per_film=PRINCIPALS_PER_FILM):
+def select_principals(spark, film_ids, per_film=CANDIDATES_PER_FILM):
     principals = io.read_clean(spark, "title.principals")
     w = Window.partitionBy("tconst").orderBy("ordering")
     return (principals.join(film_ids, "tconst")
             .withColumn("r", F.row_number().over(w))
             .filter(F.col("r") <= per_film)
-            .select("tconst", "nconst", "ordering", "category"))
+            .select("tconst", "nconst", "ordering", "category",
+                    F.col("r").alias("candidate_rank")))
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--top-n", type=int, default=TOP_N)
-    parser.add_argument("--principals", type=int,
-                        default=PRINCIPALS_PER_FILM)
+    parser.add_argument("--candidates", type=int,
+                        default=CANDIDATES_PER_FILM)
     args = parser.parse_args()
 
     spark = config.get_spark("imdb_enrichment_select")
@@ -72,15 +76,16 @@ def main():
     io.write_parquet(films, config.ENRICHMENT / "targets_films", 1)
     films = spark.read.parquet(str(config.ENRICHMENT / "targets_films"))
     film_ids = films.select("tconst").distinct()
-    people = select_principals(spark, film_ids, args.principals)
+    people = select_principals(spark, film_ids, args.candidates)
     io.write_parquet(people, config.ENRICHMENT / "targets_people", 1)
     people = spark.read.parquet(str(config.ENRICHMENT / "targets_people"))
     stats = {"film_genre_year_rows": films.count(),
              "unique_films": film_ids.count(),
              "genre_year_groups": films.select("genre", "startYear")
              .distinct().count(),
-             "film_principal_rows": people.count(),
-             "unique_people": people.select("nconst").distinct().count()}
+             "candidate_principal_rows": people.count(),
+             "unique_candidate_people": people.select("nconst")
+             .distinct().count()}
     io.save_json(stats, "enrichment_selection")
     print(stats)
     spark.stop()
