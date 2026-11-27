@@ -27,8 +27,8 @@ def main():
     ratings = io.read_clean(spark, "title.ratings")
     crew = io.read_clean(spark, "title.crew")
     principals = io.read_clean(spark, "title.principals")
-    names = io.read_clean(spark, "name.basics").select("nconst",
-                                                        "primaryName")
+    names = io.read_clean(spark, "name.basics").select(
+        "nconst", "primaryName")
 
     films = (basics.filter((F.col("titleType") == "movie")
                            & (F.col("runtimeMinutes")

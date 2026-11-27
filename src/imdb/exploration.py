@@ -39,7 +39,8 @@ def load(spark):
     ratings = io.read_clean(spark, "title.ratings")
     movies = (basics
               .filter((F.col("titleType") == "movie")
-                      & (F.col("runtimeMinutes") >= config.FEATURE_MIN_MINUTES))
+                      & (F.col("runtimeMinutes")
+                         >= config.FEATURE_MIN_MINUTES))
               .select("tconst", "primaryTitle", "originalTitle", "startYear",
                       "runtimeMinutes", "genres"))
     rated = movies.join(ratings, "tconst")
@@ -236,7 +237,8 @@ def q5_series(spark, basics, ratings):
     def pick(cond, value, order, name):
         w = Window.partitionBy("parentTconst").orderBy(order,
                                                        F.desc("numVotes"))
-        return (rated.join(selected.select("parentTconst", value), "parentTconst")
+        return (rated.join(selected.select("parentTconst", value),
+                           "parentTconst")
                 .filter(cond & (F.col("averageRating") == F.col(value)))
                 .withColumn("r", F.row_number().over(w)).filter("r = 1")
                 .select("parentTconst",
@@ -323,7 +325,8 @@ def q6_languages(spark, movies, rated, names):
     per_actor = (actors_of(spark, success.select("tconst", "lang"))
                  .groupBy("nconst")
                  .agg(F.countDistinct("lang").alias("languages"),
-                      F.sort_array(F.collect_set("lang")).alias("language_list"),
+                      F.sort_array(F.collect_set("lang"))
+                      .alias("language_list"),
                       F.count("*").alias("successful_films"))
                  .join(names.select("nconst", "primaryName"), "nconst")
                  .withColumn("language_list",
@@ -356,7 +359,8 @@ def q7_early_peak(spark, rated, names):
         F.min("startYear").alias("first_year"),
         F.max("startYear").alias("last_year"),
         F.count("*").alias("movies"))
-    career = (career.withColumn("span", F.col("last_year") - F.col("first_year"))
+    career = (career
+              .withColumn("span", F.col("last_year") - F.col("first_year"))
               .filter((F.col("span") >= 20) & (F.col("movies") >= 15)))
     w = Window.partitionBy("nconst").orderBy(
         F.desc("averageRating"), F.desc("numVotes"), "startYear")
@@ -370,7 +374,8 @@ def q7_early_peak(spark, rated, names):
         F.round(F.avg(F.when(F.col("startYear") <= middle,
                              F.col("averageRating"))), 2).alias("first_half"),
         F.round(F.avg(F.when(F.col("startYear") > middle,
-                             F.col("averageRating"))), 2).alias("second_half")))
+                             F.col("averageRating"))), 2)
+        .alias("second_half")))
     result = (career.join(peak, "nconst").join(halves, "nconst")
               .withColumn("peak_position", F.round(
                   (F.col("peak_year") - F.col("first_year")) / F.col("span"),
