@@ -1,0 +1,174 @@
+[
+  {
+    "id": "2e094018-8d9e-49c4-8eb3-603ff39b230a",
+    "runId": "97880668-2dd5-4928-b3f9-6060fbf5af5f",
+    "name": null,
+    "timestamp": "2026-11-28T11:24:50.002Z",
+    "batchId": 120,
+    "batchDuration": 703,
+    "numInputRows": 15,
+    "inputRowsPerSecond": 1.5,
+    "processedRowsPerSecond": 21.3,
+    "durationMs": {
+      "addBatch": 614,
+      "commitOffsets": 35,
+      "getBatch": 0,
+      "latestOffset": 11,
+      "queryPlanning": 8,
+      "triggerExecution": 703,
+      "walCommit": 32
+    },
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[wiki_changes]]",
+        "startOffset": {
+          "wiki_changes": {
+            "0": 1805,
+            "1": 1791,
+            "2": 1814
+          }
+        },
+        "endOffset": {
+          "wiki_changes": {
+            "0": 1808,
+            "1": 1796,
+            "2": 1821
+          }
+        },
+        "latestOffset": {
+          "wiki_changes": {
+            "0": 1808,
+            "1": 1796,
+            "2": 1821
+          }
+        },
+        "numInputRows": 15,
+        "inputRowsPerSecond": 1.5,
+        "processedRowsPerSecond": 21.3,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[file:/home/jovyan/project/data/streaming/all_edits]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "2e094018-8d9e-49c4-8eb3-603ff39b230a",
+    "runId": "97880668-2dd5-4928-b3f9-6060fbf5af5f",
+    "name": null,
+    "timestamp": "2026-11-28T11:25:00.002Z",
+    "batchId": 121,
+    "batchDuration": 744,
+    "numInputRows": 11,
+    "inputRowsPerSecond": 1.1,
+    "processedRowsPerSecond": 14.8,
+    "durationMs": {
+      "addBatch": 642,
+      "commitOffsets": 16,
+      "getBatch": 1,
+      "latestOffset": 30,
+      "queryPlanning": 5,
+      "triggerExecution": 744,
+      "walCommit": 48
+    },
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[wiki_changes]]",
+        "startOffset": {
+          "wiki_changes": {
+            "0": 1808,
+            "1": 1796,
+            "2": 1821
+          }
+        },
+        "endOffset": {
+          "wiki_changes": {
+            "0": 1813,
+            "1": 1799,
+            "2": 1824
+          }
+        },
+        "latestOffset": {
+          "wiki_changes": {
+            "0": 1813,
+            "1": 1799,
+            "2": 1824
+          }
+        },
+        "numInputRows": 11,
+        "inputRowsPerSecond": 1.1,
+        "processedRowsPerSecond": 14.8,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[file:/home/jovyan/project/data/streaming/all_edits]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "id": "2e094018-8d9e-49c4-8eb3-603ff39b230a",
+    "runId": "97880668-2dd5-4928-b3f9-6060fbf5af5f",
+    "name": null,
+    "timestamp": "2026-11-28T11:25:20.001Z",
+    "batchId": 122,
+    "batchDuration": 3,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "latestOffset": 2,
+      "triggerExecution": 3
+    },
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[wiki_changes]]",
+        "startOffset": {
+          "wiki_changes": {
+            "0": 1813,
+            "1": 1799,
+            "2": 1824
+          }
+        },
+        "endOffset": {
+          "wiki_changes": {
+            "0": 1813,
+            "1": 1799,
+            "2": 1824
+          }
+        },
+        "latestOffset": {
+          "wiki_changes": {
+            "0": 1813,
+            "1": 1799,
+            "2": 1824
+          }
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[file:/home/jovyan/project/data/streaming/all_edits]",
+      "numOutputRows": -1
+    }
+  }
+]

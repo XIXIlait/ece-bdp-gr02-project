@@ -1,0 +1,6 @@
+window_start,edits,matched_edits,streamed_edits,finalised_by_watermark,matched_pct
+2026-11-28 11:00:00,5,0,5.0,True,0.0
+2026-11-28 11:05:00,368,3,368.0,True,0.82
+2026-11-28 11:10:00,415,8,,False,1.93
+2026-11-28 11:15:00,420,10,,False,2.38
+2026-11-28 11:20:00,394,8,,False,2.03
