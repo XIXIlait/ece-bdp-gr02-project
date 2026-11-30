@@ -10,47 +10,47 @@ ECE Big Data Processing, fall 2026 (Adaltas) - group gr-02.
 
 <!-- results:prep_null_profile -->
 
-| table            | column            |      rows |   null_count |   empty_count |   null_pct |   empty_pct |   missing_pct |
-|:-----------------|:------------------|----------:|-------------:|--------------:|-----------:|------------:|--------------:|
-| name.basics      | birthYear         |  15848059 |     15161099 |             0 |     95.665 |           0 |        95.665 |
-| name.basics      | deathYear         |  15848059 |     15581936 |             0 |     98.321 |           0 |        98.321 |
-| name.basics      | knownForTitles    |  15848059 |      1922364 |             0 |     12.13  |           0 |        12.13  |
-| name.basics      | nconst            |  15848059 |            0 |             0 |      0     |           0 |         0     |
-| name.basics      | primaryName       |  15848059 |          525 |             0 |      0.003 |           0 |         0.003 |
-| name.basics      | primaryProfession |  15848059 |      3229011 |             0 |     20.375 |           0 |        20.375 |
-| title.akas       | attributes        |  60675948 |     60358029 |             0 |     99.476 |           0 |        99.476 |
-| title.akas       | isOriginalTitle   |  60675948 |            0 |             0 |      0     |           0 |         0     |
-| title.akas       | language          |  60675948 |     19729132 |             0 |     32.516 |           0 |        32.516 |
-| title.akas       | ordering          |  60675948 |            0 |             0 |      0     |           0 |         0     |
-| title.akas       | region            |  60675948 |     13045380 |             0 |     21.5   |           0 |        21.5   |
-| title.akas       | title             |  60675948 |            0 |             0 |      0     |           0 |         0     |
-| title.akas       | titleId           |  60675948 |            0 |             0 |      0     |           0 |         0     |
-| title.akas       | types             |  60675948 |     40565874 |             0 |     66.857 |           0 |        66.857 |
-| title.basics     | endYear           |  13007323 |     12842073 |             0 |     98.73  |           0 |        98.73  |
-| title.basics     | genres            |  13007323 |       549494 |             0 |      4.224 |           0 |         4.224 |
-| title.basics     | isAdult           |  13007323 |            0 |             0 |      0     |           0 |         0     |
-| title.basics     | originalTitle     |  13007323 |            0 |             0 |      0     |           0 |         0     |
-| title.basics     | primaryTitle      |  13007323 |            0 |             0 |      0     |           0 |         0     |
-| title.basics     | runtimeMinutes    |  13007323 |      8081582 |             0 |     62.131 |           0 |        62.131 |
-| title.basics     | startYear         |  13007323 |      1489105 |             0 |     11.448 |           0 |        11.448 |
-| title.basics     | tconst            |  13007323 |            0 |             0 |      0     |           0 |         0     |
-| title.basics     | titleType         |  13007323 |            0 |             0 |      0     |           0 |         0     |
-| title.crew       | directors         |  13007323 |      5824066 |             0 |     44.775 |           0 |        44.775 |
-| title.crew       | tconst            |  13007323 |            0 |             0 |      0     |           0 |         0     |
-| title.crew       | writers           |  13007323 |      6466484 |             0 |     49.714 |           0 |        49.714 |
-| title.episode    | episodeNumber     |  10072139 |      2140284 |             0 |     21.25  |           0 |        21.25  |
-| title.episode    | parentTconst      |  10072139 |            0 |             0 |      0     |           0 |         0     |
-| title.episode    | seasonNumber      |  10072139 |      2140284 |             0 |     21.25  |           0 |        21.25  |
-| title.episode    | tconst            |  10072139 |            0 |             0 |      0     |           0 |         0     |
-| title.principals | category          | 103023594 |            0 |             0 |      0     |           0 |         0     |
-| title.principals | characters        | 103023594 |     52815783 |             0 |     51.266 |           0 |        51.266 |
-| title.principals | job               | 103023594 |     83084971 |             0 |     80.647 |           0 |        80.647 |
-| title.principals | nconst            | 103023594 |            0 |             0 |      0     |           0 |         0     |
-| title.principals | ordering          | 103023594 |            0 |             0 |      0     |           0 |         0     |
-| title.principals | tconst            | 103023594 |            0 |             0 |      0     |           0 |         0     |
-| title.ratings    | averageRating     |   1737066 |            0 |             0 |      0     |           0 |         0     |
-| title.ratings    | numVotes          |   1737066 |            0 |             0 |      0     |           0 |         0     |
-| title.ratings    | tconst            |   1737066 |            0 |             0 |      0     |           0 |         0     |
+| Table | Column | Null % | Empty % | Missing % |
+|---|---|---|---|---|
+| name.basics | birthYear | 95.67 | 0 | 95.67 |
+| name.basics | deathYear | 98.32 | 0 | 98.32 |
+| name.basics | knownForTitles | 12.13 | 0 | 12.13 |
+| name.basics | nconst | 0 | 0 | 0 |
+| name.basics | primaryName | 0 | 0 | 0 |
+| name.basics | primaryProfession | 20.38 | 0 | 20.38 |
+| title.akas | attributes | 99.48 | 0 | 99.48 |
+| title.akas | isOriginalTitle | 0 | 0 | 0 |
+| title.akas | language | 32.52 | 0 | 32.52 |
+| title.akas | ordering | 0 | 0 | 0 |
+| title.akas | region | 21.5 | 0 | 21.5 |
+| title.akas | title | 0 | 0 | 0 |
+| title.akas | titleId | 0 | 0 | 0 |
+| title.akas | types | 66.86 | 0 | 66.86 |
+| title.basics | endYear | 98.73 | 0 | 98.73 |
+| title.basics | genres | 4.22 | 0 | 4.22 |
+| title.basics | isAdult | 0 | 0 | 0 |
+| title.basics | originalTitle | 0 | 0 | 0 |
+| title.basics | primaryTitle | 0 | 0 | 0 |
+| title.basics | runtimeMinutes | 62.13 | 0 | 62.13 |
+| title.basics | startYear | 11.45 | 0 | 11.45 |
+| title.basics | tconst | 0 | 0 | 0 |
+| title.basics | titleType | 0 | 0 | 0 |
+| title.crew | directors | 44.77 | 0 | 44.77 |
+| title.crew | tconst | 0 | 0 | 0 |
+| title.crew | writers | 49.71 | 0 | 49.71 |
+| title.episode | episodeNumber | 21.25 | 0 | 21.25 |
+| title.episode | parentTconst | 0 | 0 | 0 |
+| title.episode | seasonNumber | 21.25 | 0 | 21.25 |
+| title.episode | tconst | 0 | 0 | 0 |
+| title.principals | category | 0 | 0 | 0 |
+| title.principals | characters | 51.27 | 0 | 51.27 |
+| title.principals | job | 80.65 | 0 | 80.65 |
+| title.principals | nconst | 0 | 0 | 0 |
+| title.principals | ordering | 0 | 0 | 0 |
+| title.principals | tconst | 0 | 0 | 0 |
+| title.ratings | averageRating | 0 | 0 | 0 |
+| title.ratings | numVotes | 0 | 0 | 0 |
+| title.ratings | tconst | 0 | 0 | 0 |
 
 <!-- /results -->
 
@@ -58,13 +58,13 @@ ECE Big Data Processing, fall 2026 (Adaltas) - group gr-02.
 
 <!-- results:prep_top5_null_columns -->
 
-| table            | column     |      rows |   null_count |   empty_count |   null_pct |   empty_pct |   missing_pct |
-|:-----------------|:-----------|----------:|-------------:|--------------:|-----------:|------------:|--------------:|
-| title.akas       | attributes |  60675948 |     60358029 |             0 |     99.476 |           0 |        99.476 |
-| title.basics     | endYear    |  13007323 |     12842073 |             0 |     98.73  |           0 |        98.73  |
-| name.basics      | deathYear  |  15848059 |     15581936 |             0 |     98.321 |           0 |        98.321 |
-| name.basics      | birthYear  |  15848059 |     15161099 |             0 |     95.665 |           0 |        95.665 |
-| title.principals | job        | 103023594 |     83084971 |             0 |     80.647 |           0 |        80.647 |
+| Table | Column | Null values | Missing % |
+|---|---|---|---|
+| title.akas | attributes | 60,358,029 | 99.48 |
+| title.basics | endYear | 12,842,073 | 98.73 |
+| name.basics | deathYear | 15,581,936 | 98.32 |
+| name.basics | birthYear | 15,161,099 | 95.67 |
+| title.principals | job | 83,084,971 | 80.65 |
 
 <!-- /results -->
 
@@ -72,55 +72,26 @@ ECE Big Data Processing, fall 2026 (Adaltas) - group gr-02.
 
 <!-- results:prep_quality_issues -->
 
-| check                                            | table            |   count |      rows |    pct | handling                                                   |
-|:-------------------------------------------------|:-----------------|--------:|----------:|-------:|:-----------------------------------------------------------|
-| non numeric value in isAdult                     | title.basics     |       0 |  13007323 | 0      | value set to null                                          |
-| non numeric value in startYear                   | title.basics     |       0 |  13007323 | 0      | value set to null                                          |
-| non numeric value in endYear                     | title.basics     |       0 |  13007323 | 0      | value set to null                                          |
-| non numeric value in runtimeMinutes              | title.basics     |       0 |  13007323 | 0      | value set to null                                          |
-| duplicate primary key (tconst)                   | title.basics     |       0 |  13007323 | 0      | duplicates removed (first row kept)                        |
-| non numeric value in ordering                    | title.akas       |       0 |  60675948 | 0      | value set to null                                          |
-| non numeric value in isOriginalTitle             | title.akas       |       0 |  60675948 | 0      | value set to null                                          |
-| duplicate primary key (titleId, ordering)        | title.akas       |       0 |  60675948 | 0      | duplicates removed (first row kept)                        |
-| duplicate primary key (tconst)                   | title.crew       |       0 |  13007323 | 0      | duplicates removed (first row kept)                        |
-| non numeric value in seasonNumber                | title.episode    |       0 |  10072139 | 0      | value set to null                                          |
-| non numeric value in episodeNumber               | title.episode    |       0 |  10072139 | 0      | value set to null                                          |
-| duplicate primary key (tconst)                   | title.episode    |       0 |  10072139 | 0      | duplicates removed (first row kept)                        |
-| non numeric value in ordering                    | title.principals |       0 | 103023594 | 0      | value set to null                                          |
-| duplicate primary key (tconst, ordering)         | title.principals |       0 | 103023594 | 0      | duplicates removed (first row kept)                        |
-| non numeric value in averageRating               | title.ratings    |       0 |   1737066 | 0      | value set to null                                          |
-| non numeric value in numVotes                    | title.ratings    |       0 |   1737066 | 0      | value set to null                                          |
-| duplicate primary key (tconst)                   | title.ratings    |       0 |   1737066 | 0      | duplicates removed (first row kept)                        |
-| non numeric value in birthYear                   | name.basics      |       0 |  15848059 | 0      | value set to null                                          |
-| non numeric value in deathYear                   | name.basics      |       0 |  15848059 | 0      | value set to null                                          |
-| duplicate primary key (nconst)                   | name.basics      |       0 |  15848059 | 0      | duplicates removed (first row kept)                        |
-| death year before birth year                     | name.basics      |      28 |  15848059 | 0.0002 | both years set to null (we cannot know which one is wrong) |
-| birth year after 2026                            | name.basics      |       0 |  15848059 | 0      | birth year set to null                                     |
-| death year after 2026                            | name.basics      |       0 |  15848059 | 0      | death year set to null                                     |
-| age at death above 120 years                     | name.basics      |       2 |  15848059 | 0      | both years set to null                                     |
-| birth year before 1000                           | name.basics      |      34 |  15848059 | 0.0002 | birth year set to null                                     |
-| end year before start year                       | title.basics     |       0 |  13007323 | 0      | end year set to null                                       |
-| runtime of 0 minutes or less                     | title.basics     |       4 |  13007323 | 0      | runtime set to null                                        |
-| runtime above 24 hours                           | title.basics     |     212 |  13007323 | 0.0016 | kept (some experimental films are that long), flagged      |
-| isAdult different from 0 and 1                   | title.basics     |       0 |  13007323 | 0      | value set to null                                          |
-| more than 3 genres                               | title.basics     |       0 |  13007323 | 0      | kept                                                       |
-| start year after 2026 (announced)                | title.basics     |    7268 |  13007323 | 0.0559 | kept (announced titles), excluded by the year filters      |
-| average rating outside [1, 10]                   | title.ratings    |       0 |   1737066 | 0      | row removed                                                |
-| number of votes of 0 or less                     | title.ratings    |       0 |   1737066 | 0      | row removed                                                |
-| episode that is its own parent                   | title.episode    |       0 |  10072139 | 0      | row removed                                                |
-| season or episode number of 0 or less            | title.episode    |    7147 |  10072139 | 0.071  | number set to null                                         |
-| tconst not found in title.basics                 | title.ratings    |       0 |   1737066 | 0      | row removed                                                |
-| tconst not found in title.basics                 | title.crew       |       0 |  13007323 | 0      | row removed                                                |
-| tconst not found in title.basics                 | title.episode    |       0 |  10072139 | 0      | row removed                                                |
-| parentTconst not found in title.basics           | title.episode    |       7 |  10072139 | 0.0001 | row removed                                                |
-| titleId not found in title.basics                | title.akas       |      11 |  60675948 | 0      | row removed                                                |
-| tconst not found in title.basics                 | title.principals |      30 | 103023594 | 0      | row removed                                                |
-| nconst not found in name.basics                  | title.principals |    7709 | 103023594 | 0.0075 | row removed                                                |
-| directors id not found in name.basics            | title.crew       |     452 |  13007323 | 0.0035 | id removed from the list                                   |
-| writers id not found in name.basics              | title.crew       |    1190 |  13007323 | 0.0091 | id removed from the list                                   |
-| knownForTitles id not found in title.basics      | name.basics      |      16 |  15848059 | 0.0001 | id removed from the list                                   |
-| person credited on a title released before birth | title.principals |    3100 | 103023594 | 0.003  | kept, flagged (archive footage or wrong year)              |
-| person credited more than 10 years after death   | title.principals |  234589 | 103023594 | 0.2277 | kept, flagged (archive footage, posthumous releases)       |
+| Table | Check | Rows | Handling |
+|---|---|---|---|
+| name.basics | death year before birth year | 28 | both years set to null (we cannot know which one is wrong) |
+| name.basics | age at death above 120 years | 2 | both years set to null |
+| name.basics | birth year before 1000 | 34 | birth year set to null |
+| title.basics | runtime of 0 minutes or less | 4 | runtime set to null |
+| title.basics | runtime above 24 hours | 212 | kept (some experimental films are that long), flagged |
+| title.basics | start year after 2026 (announced) | 7,268 | kept (announced titles), excluded by the year filters |
+| title.episode | season or episode number of 0 or less | 7,147 | number set to null |
+| title.episode | parentTconst not found in title.basics | 7 | row removed |
+| title.akas | titleId not found in title.basics | 11 | row removed |
+| title.principals | tconst not found in title.basics | 30 | row removed |
+| title.principals | nconst not found in name.basics | 7,709 | row removed |
+| title.crew | directors id not found in name.basics | 452 | id removed from the list |
+| title.crew | writers id not found in name.basics | 1,190 | id removed from the list |
+| name.basics | knownForTitles id not found in title.basics | 16 | id removed from the list |
+| title.principals | person credited on a title released before birth | 3,100 | kept, flagged (archive footage or wrong year) |
+| title.principals | person credited more than 10 years after death | 234,589 | kept, flagged (archive footage, posthumous releases) |
+
+Checks with no problem found: non numeric value in isAdult (title.basics); non numeric value in startYear (title.basics); non numeric value in endYear (title.basics); non numeric value in runtimeMinutes (title.basics); duplicate primary key (tconst) (title.basics); non numeric value in ordering (title.akas); non numeric value in isOriginalTitle (title.akas); duplicate primary key (titleId, ordering) (title.akas); duplicate primary key (tconst) (title.crew); non numeric value in seasonNumber (title.episode); non numeric value in episodeNumber (title.episode); duplicate primary key (tconst) (title.episode); non numeric value in ordering (title.principals); duplicate primary key (tconst, ordering) (title.principals); non numeric value in averageRating (title.ratings); non numeric value in numVotes (title.ratings); duplicate primary key (tconst) (title.ratings); non numeric value in birthYear (name.basics); non numeric value in deathYear (name.basics); duplicate primary key (nconst) (name.basics); birth year after 2026 (name.basics); death year after 2026 (name.basics); end year before start year (title.basics); isAdult different from 0 and 1 (title.basics); more than 3 genres (title.basics); average rating outside [1, 10] (title.ratings); number of votes of 0 or less (title.ratings); episode that is its own parent (title.episode); tconst not found in title.basics (title.ratings); tconst not found in title.basics (title.crew); tconst not found in title.basics (title.episode).
 
 <!-- /results -->
 
@@ -128,15 +99,15 @@ Rows before and after cleaning:
 
 <!-- results:prep_clean_row_counts -->
 
-| table            |   rows_before |   rows_after |   rows_removed |
-|:-----------------|--------------:|-------------:|---------------:|
-| title.basics     |      13007323 |     13007323 |              0 |
-| name.basics      |      15848059 |     15848059 |              0 |
-| title.ratings    |       1737066 |      1737066 |              0 |
-| title.crew       |      13007323 |     13007323 |              0 |
-| title.episode    |      10072139 |     10072132 |              7 |
-| title.akas       |      60675948 |     60675937 |             11 |
-| title.principals |     103023594 |    103015855 |           7739 |
+| Table | Rows before | Rows after | Rows removed |
+|---|---|---|---|
+| title.basics | 13,007,323 | 13,007,323 | 0 |
+| name.basics | 15,848,059 | 15,848,059 | 0 |
+| title.ratings | 1,737,066 | 1,737,066 | 0 |
+| title.crew | 13,007,323 | 13,007,323 | 0 |
+| title.episode | 10,072,139 | 10,072,132 | 7 |
+| title.akas | 60,675,948 | 60,675,937 | 11 |
+| title.principals | 103,023,594 | 103,015,855 | 7,739 |
 
 <!-- /results -->
 
@@ -150,22 +121,22 @@ Dataset used by the questions:
 
 <!-- results:explo_summary -->
 
-| metric | value |
+| Metric | Value |
 |---|---|
-| feature_movies | 491079 |
-| rated_feature_movies | 322667 |
-| q1_outlier_movies | 24254 |
-| q4_directors | 167 |
-| q5_series | 487 |
-| q6.language_source | wikidata |
-| q6.actors_2plus_languages | 1067 |
-| q6.actors_3plus_languages | 137 |
-| q6.successful_movies | 7064 |
-| q6.successful_movies_with_language | 6081 |
-| q7.actors_20y_15movies | 10623 |
-| q7.early_peak_actors | 4216 |
-| q8.multi_talented_people | 128656 |
-| q8.people_with_both_multi_and_single_role_films | 55436 |
+| Feature-length movies | 491,079 |
+| Rated feature-length movies | 322,667 |
+| Q1: movies with an unusual length | 24,254 |
+| Q4: directors found | 167 |
+| Q5: series found | 487 |
+| Q6: source of the original language | wikidata |
+| Q6: actors successful in 2+ languages | 1,067 |
+| Q6: actors successful in 3+ languages | 137 |
+| Q6: successful movies | 7,064 |
+| Q6: successful movies with a known language | 6,081 |
+| Q7: actors with 20+ years and 15+ movies | 10,623 |
+| Q7: actors with an early peak | 4,216 |
+| Q8: multi-talented people | 128,656 |
+| Q8: people with both multi-role and single-role movies | 55,436 |
 
 <!-- /results -->
 
@@ -175,34 +146,34 @@ Per genre:
 
 <!-- results:explo_q1_runtime_by_genre -->
 
-| genre       |   films |   mean_min |   median |   q1 |   q3 |   low_bound |   high_bound |   outliers |   longer |   shorter |   outlier_pct |
-|:------------|--------:|-----------:|---------:|-----:|-----:|------------:|-------------:|-----------:|---------:|----------:|--------------:|
-| Drama       |  197179 |       96.1 |       93 |   81 |  107 |        42   |        146   |       7754 |     7726 |        28 |          3.93 |
-| Documentary |  116593 |       78   |       74 |   57 |   90 |         7.5 |        139.5 |       2083 |     2083 |         0 |          1.79 |
-| Comedy      |   96886 |       93.1 |       91 |   82 |  102 |        52   |        132   |       7289 |     4647 |      2642 |          7.52 |
-| Romance     |   42554 |       99.1 |       95 |   85 |  110 |        47.5 |        147.5 |       2198 |     2012 |       186 |          5.17 |
-| Action      |   40532 |      101.3 |       94 |   85 |  113 |        43   |        155   |       1904 |     1896 |         8 |          4.7  |
-| Crime       |   34745 |       95.6 |       92 |   83 |  105 |        50   |        138   |       2112 |     1773 |       339 |          6.08 |
-| Thriller    |   34220 |       96.1 |       93 |   85 |  105 |        55   |        135   |       2539 |     1741 |       798 |          7.42 |
-| Horror      |   30859 |       88.6 |       88 |   79 |   96 |        53.5 |        121.5 |       2451 |     1334 |      1117 |          7.94 |
-| Adventure   |   24128 |       93   |       90 |   79 |  101 |        46   |        134   |       1481 |     1323 |       158 |          6.14 |
-| Mystery     |   16523 |       94.4 |       92 |   81 |  105 |        45   |        141   |        499 |      495 |         4 |          3.02 |
-| Biography   |   16153 |       89.2 |       88 |   69 |  104 |        16.5 |        156.5 |        325 |      325 |         0 |          2.01 |
-| Family      |   16003 |       92.3 |       90 |   77 |  102 |        39.5 |        139.5 |        893 |      893 |         0 |          5.58 |
-| Music       |   14036 |       88.4 |       87 |   68 |  100 |        20   |        148   |        387 |      387 |         0 |          2.76 |
-| History     |   13674 |       94.3 |       90 |   72 |  108 |        18   |        162   |        420 |      420 |         0 |          3.07 |
-| Fantasy     |   12763 |       94   |       91 |   80 |  104 |        44   |        140   |        521 |      517 |         4 |          4.08 |
-| Sci-Fi      |    9851 |       91.1 |       90 |   79 |  100 |        47.5 |        131.5 |        590 |      416 |       174 |          5.99 |
-| Musical     |    8525 |      100   |       94 |   82 |  111 |        38.5 |        154.5 |        489 |      489 |         0 |          5.74 |
-| Animation   |    8389 |       82.7 |       81 |   68 |   93 |        30.5 |        130.5 |        225 |      225 |         0 |          2.68 |
-| War         |    8056 |       94.7 |       92 |   80 |  105 |        42.5 |        142.5 |        359 |      358 |         1 |          4.46 |
-| Sport       |    6841 |       88.8 |       90 |   71 |  100 |        27.5 |        143.5 |        184 |      184 |         0 |          2.69 |
-| Western     |    6387 |       76.6 |       70 |   57 |   90 |         7.5 |        139.5 |        134 |      134 |         0 |          2.1  |
-| Adult       |    6128 |       79.4 |       77 |   66 |   85 |        37.5 |        113.5 |        352 |      352 |         0 |          5.74 |
-| News        |    1409 |       77.6 |       75 |   60 |   88 |        18   |        130   |         28 |       28 |         0 |          1.99 |
-| Film-Noir   |     879 |       81.9 |       82 |   71 |   91 |        41   |        121   |          3 |        3 |         0 |          0.34 |
-| Reality-TV  |     299 |       92.1 |       90 |   64 |   96 |        16   |        144   |         13 |       13 |         0 |          4.35 |
-| Talk-Show   |     109 |       89.1 |       82 |   60 |  118 |       -27   |        205   |          0 |        0 |         0 |          0    |
+| Genre | Films | Median (min) | Lower bound | Upper bound | Longer | Shorter | Outliers % |
+|---|---|---|---|---|---|---|---|
+| Drama | 197,179 | 93 | 42 | 146 | 7,726 | 28 | 3.93 |
+| Documentary | 116,593 | 74 | 7.5 | 139.5 | 2,083 | 0 | 1.79 |
+| Comedy | 96,886 | 91 | 52 | 132 | 4,647 | 2,642 | 7.52 |
+| Romance | 42,554 | 95 | 47.5 | 147.5 | 2,012 | 186 | 5.17 |
+| Action | 40,532 | 94 | 43 | 155 | 1,896 | 8 | 4.7 |
+| Crime | 34,745 | 92 | 50 | 138 | 1,773 | 339 | 6.08 |
+| Thriller | 34,220 | 93 | 55 | 135 | 1,741 | 798 | 7.42 |
+| Horror | 30,859 | 88 | 53.5 | 121.5 | 1,334 | 1,117 | 7.94 |
+| Adventure | 24,128 | 90 | 46 | 134 | 1,323 | 158 | 6.14 |
+| Mystery | 16,523 | 92 | 45 | 141 | 495 | 4 | 3.02 |
+| Biography | 16,153 | 88 | 16.5 | 156.5 | 325 | 0 | 2.01 |
+| Family | 16,003 | 90 | 39.5 | 139.5 | 893 | 0 | 5.58 |
+| Music | 14,036 | 87 | 20 | 148 | 387 | 0 | 2.76 |
+| History | 13,674 | 90 | 18 | 162 | 420 | 0 | 3.07 |
+| Fantasy | 12,763 | 91 | 44 | 140 | 517 | 4 | 4.08 |
+| Sci-Fi | 9,851 | 90 | 47.5 | 131.5 | 416 | 174 | 5.99 |
+| Musical | 8,525 | 94 | 38.5 | 154.5 | 489 | 0 | 5.74 |
+| Animation | 8,389 | 81 | 30.5 | 130.5 | 225 | 0 | 2.68 |
+| War | 8,056 | 92 | 42.5 | 142.5 | 358 | 1 | 4.46 |
+| Sport | 6,841 | 90 | 27.5 | 143.5 | 184 | 0 | 2.69 |
+| Western | 6,387 | 70 | 7.5 | 139.5 | 134 | 0 | 2.1 |
+| Adult | 6,128 | 77 | 37.5 | 113.5 | 352 | 0 | 5.74 |
+| News | 1,409 | 75 | 18 | 130 | 28 | 0 | 1.99 |
+| Film-Noir | 879 | 82 | 41 | 121 | 3 | 0 | 0.34 |
+| Reality-TV | 299 | 90 | 16 | 144 | 13 | 0 | 4.35 |
+| Talk-Show | 109 | 82 | -27 | 205 | 0 | 0 | 0 |
 
 <!-- /results -->
 
@@ -210,38 +181,20 @@ Most extreme movies:
 
 <!-- results:explo_q1_most_extreme_outliers -->
 
-| tconst     | primaryTitle                                    |   startYear | genre       |   runtimeMinutes |   mean_min |   z_score | direction   |
-|:-----------|:------------------------------------------------|------------:|:------------|-----------------:|-----------:|----------:|:------------|
-| tt8273150  | Logistics                                       |        2012 | Documentary |            51420 |       78   |    230.23 | longer      |
-| tt3854496  | Ambiancé                                        |        2020 | Documentary |            43200 |       78   |    193.37 | longer      |
-| tt5136218  | London EC1                                      |        2015 | Comedy      |             5460 |       93.1 |    187    | longer      |
-| tt5068890  | Hunger!                                         |        2015 | Drama       |             6000 |       96.1 |    159.56 | longer      |
-| tt1806963  | Matrjoschka                                     |        2006 | Drama       |             5700 |       96.1 |    151.46 | longer      |
-| tt5136218  | London EC1                                      |        2015 | Drama       |             5460 |       96.1 |    144.97 | longer      |
-| tt12277054 | Carnets Filmés (Liste Complète)                 |        2019 | Documentary |            28643 |       78   |    128.09 | longer      |
-| tt5136218  | London EC1                                      |        2015 | Mystery     |             5460 |       94.4 |    106.67 | longer      |
-| tt0284020  | The Cure for Insomnia                           |        1987 | Music       |             5220 |       88.4 |     89.09 | longer      |
-| tt3837350  | A 2nd generation film                           |        2013 | Drama       |             3077 |       96.1 |     80.56 | longer      |
-| tt0342707  | The Longest Most Meaningless Movie in the World |        1970 | Drama       |             2880 |       96.1 |     75.24 | longer      |
-| tt1866307  | World Peace & Prayer Day                        |        2011 | Family      |             2400 |       92.3 |     73.49 | longer      |
-| tt2659636  | Modern Times Forever                            |        2011 | Documentary |            14400 |       78   |     64.22 | longer      |
-| tt7521772  | 24 Hour Psycho                                  |        1993 | Horror      |             1440 |       88.6 |     60.6  | longer      |
-| tt7321476  | h36:                                            |        2017 | Action      |             2160 |      101.3 |     60.2  | longer      |
-| tt1885195  | Azgrab: The Documentary                         |        2011 | Comedy      |             1669 |       93.1 |     54.91 | longer      |
-| tt5135246  | Saynatakuna: Masks                              |        2013 | History     |             2905 |       94.3 |     53.13 | longer      |
-| tt0342707  | The Longest Most Meaningless Movie in the World |        1970 | History     |             2880 |       94.3 |     52.66 | longer      |
-| tt0387271  | A Twist of Fate                                 |        1970 | Drama       |             1970 |       96.1 |     50.65 | longer      |
-| tt0165127  | Burning of the Red Lotus Temple                 |        1928 | Fantasy     |             1620 |       94   |     47.99 | longer      |
-| tt45643419 | Ooio Aifujairea: Lifedesign                     |        2025 | Comedy      |             1440 |       93.1 |     46.93 | longer      |
-| tt0165127  | Burning of the Red Lotus Temple                 |        1928 | Action      |             1620 |      101.3 |     44.41 | longer      |
-| tt6127010  | Funusion                                        |        2016 | Sci-Fi      |             1440 |       91.1 |     44.37 | longer      |
-| tt45643419 | Ooio Aifujairea: Lifedesign                     |        2025 | Adventure   |             1440 |       93   |     44.02 | longer      |
-| tt6127010  | Funusion                                        |        2016 | Fantasy     |             1440 |       94   |     42.33 | longer      |
-| tt1885195  | Azgrab: The Documentary                         |        2011 | Sport       |             1669 |       88.8 |     42.25 | longer      |
-| tt0165127  | Burning of the Red Lotus Temple                 |        1928 | Drama       |             1620 |       96.1 |     41.19 | longer      |
-| tt22445582 | Sigur rós: Route One                            |        2016 | Musical     |             1440 |      100   |     40.24 | longer      |
-| tt2355497  | Beijing 2003                                    |        2004 | Documentary |             9000 |       78   |     40.01 | longer      |
-| tt5942280  | The Nothing Movie                               |        2016 | Drama       |             1559 |       96.1 |     39.54 | longer      |
+| Movie | Year | Genre | Runtime (min) | Genre mean (min) | z-score |
+|---|---|---|---|---|---|
+| Logistics | 2012 | Documentary | 51,420 | 78 | 230.23 |
+| Ambiancé | 2020 | Documentary | 43,200 | 78 | 193.37 |
+| London EC1 | 2015 | Comedy | 5,460 | 93.1 | 187 |
+| Hunger! | 2015 | Drama | 6,000 | 96.1 | 159.56 |
+| Matrjoschka | 2006 | Drama | 5,700 | 96.1 | 151.46 |
+| London EC1 | 2015 | Drama | 5,460 | 96.1 | 144.97 |
+| Carnets Filmés (Liste Complète) | 2019 | Documentary | 28,643 | 78 | 128.09 |
+| London EC1 | 2015 | Mystery | 5,460 | 94.4 | 106.67 |
+| The Cure for Insomnia | 1987 | Music | 5,220 | 88.4 | 89.09 |
+| A 2nd generation film | 2013 | Drama | 3,077 | 96.1 | 80.56 |
+
+_First 10 of 30 rows. Full table: [results/explo_q1_most_extreme_outliers.csv](results/explo_q1_most_extreme_outliers.csv)._
 
 <!-- /results -->
 
@@ -249,54 +202,54 @@ Most extreme movies:
 
 <!-- results:explo_q2_top3_genres_pivot -->
 
-|   startYear | first     | second    | third     |
-|------------:|:----------|:----------|:----------|
-|        1980 | Drama     | Adventure | Horror    |
-|        1981 | Adventure | Drama     | Horror    |
-|        1982 | Drama     | Sci-Fi    | Action    |
-|        1983 | Drama     | Action    | Adventure |
-|        1984 | Action    | Drama     | Adventure |
-|        1985 | Comedy    | Adventure | Drama     |
-|        1986 | Drama     | Adventure | Comedy    |
-|        1987 | Drama     | Comedy    | Action    |
-|        1988 | Drama     | Comedy    | Action    |
-|        1989 | Comedy    | Drama     | Adventure |
-|        1990 | Drama     | Comedy    | Crime     |
-|        1991 | Drama     | Crime     | Comedy    |
-|        1992 | Drama     | Comedy    | Crime     |
-|        1993 | Drama     | Comedy    | Crime     |
-|        1994 | Drama     | Crime     | Comedy    |
-|        1995 | Drama     | Crime     | Comedy    |
-|        1996 | Drama     | Comedy    | Crime     |
-|        1997 | Drama     | Action    | Comedy    |
-|        1998 | Drama     | Comedy    | Crime     |
-|        1999 | Drama     | Comedy    | Crime     |
-|        2000 | Drama     | Comedy    | Adventure |
-|        2001 | Drama     | Comedy    | Adventure |
-|        2002 | Drama     | Adventure | Action    |
-|        2003 | Drama     | Action    | Comedy    |
-|        2004 | Drama     | Action    | Comedy    |
-|        2005 | Drama     | Comedy    | Action    |
-|        2006 | Drama     | Comedy    | Thriller  |
-|        2007 | Drama     | Comedy    | Action    |
-|        2008 | Drama     | Action    | Comedy    |
-|        2009 | Drama     | Comedy    | Action    |
-|        2010 | Drama     | Action    | Adventure |
-|        2011 | Drama     | Action    | Comedy    |
-|        2012 | Drama     | Action    | Comedy    |
-|        2013 | Drama     | Action    | Comedy    |
-|        2014 | Drama     | Action    | Adventure |
-|        2015 | Drama     | Action    | Adventure |
-|        2016 | Drama     | Action    | Adventure |
-|        2017 | Drama     | Action    | Comedy    |
-|        2018 | Drama     | Action    | Adventure |
-|        2019 | Drama     | Action    | Comedy    |
-|        2020 | Drama     | Comedy    | Action    |
-|        2021 | Drama     | Action    | Adventure |
-|        2022 | Drama     | Action    | Comedy    |
-|        2023 | Drama     | Action    | Comedy    |
-|        2024 | Drama     | Action    | Comedy    |
-|        2025 | Drama     | Action    | Comedy    |
+| Year | 1st | 2nd | 3rd |
+|---|---|---|---|
+| 1980 | Drama | Adventure | Horror |
+| 1981 | Adventure | Drama | Horror |
+| 1982 | Drama | Sci-Fi | Action |
+| 1983 | Drama | Action | Adventure |
+| 1984 | Action | Drama | Adventure |
+| 1985 | Comedy | Adventure | Drama |
+| 1986 | Drama | Adventure | Comedy |
+| 1987 | Drama | Comedy | Action |
+| 1988 | Drama | Comedy | Action |
+| 1989 | Comedy | Drama | Adventure |
+| 1990 | Drama | Comedy | Crime |
+| 1991 | Drama | Crime | Comedy |
+| 1992 | Drama | Comedy | Crime |
+| 1993 | Drama | Comedy | Crime |
+| 1994 | Drama | Crime | Comedy |
+| 1995 | Drama | Crime | Comedy |
+| 1996 | Drama | Comedy | Crime |
+| 1997 | Drama | Action | Comedy |
+| 1998 | Drama | Comedy | Crime |
+| 1999 | Drama | Comedy | Crime |
+| 2000 | Drama | Comedy | Adventure |
+| 2001 | Drama | Comedy | Adventure |
+| 2002 | Drama | Adventure | Action |
+| 2003 | Drama | Action | Comedy |
+| 2004 | Drama | Action | Comedy |
+| 2005 | Drama | Comedy | Action |
+| 2006 | Drama | Comedy | Thriller |
+| 2007 | Drama | Comedy | Action |
+| 2008 | Drama | Action | Comedy |
+| 2009 | Drama | Comedy | Action |
+| 2010 | Drama | Action | Adventure |
+| 2011 | Drama | Action | Comedy |
+| 2012 | Drama | Action | Comedy |
+| 2013 | Drama | Action | Comedy |
+| 2014 | Drama | Action | Adventure |
+| 2015 | Drama | Action | Adventure |
+| 2016 | Drama | Action | Adventure |
+| 2017 | Drama | Action | Comedy |
+| 2018 | Drama | Action | Adventure |
+| 2019 | Drama | Action | Comedy |
+| 2020 | Drama | Comedy | Action |
+| 2021 | Drama | Action | Adventure |
+| 2022 | Drama | Action | Comedy |
+| 2023 | Drama | Action | Comedy |
+| 2024 | Drama | Action | Comedy |
+| 2025 | Drama | Action | Comedy |
 
 <!-- /results -->
 
@@ -304,16 +257,16 @@ How often each genre is in the top three:
 
 <!-- results:explo_q2_genre_frequency_in_top3 -->
 
-| genre     |   years_in_top3 |   years_first |
-|:----------|----------------:|--------------:|
-| Drama     |              46 |            42 |
-| Comedy    |              34 |             2 |
-| Action    |              29 |             1 |
-| Adventure |              16 |             1 |
-| Crime     |               9 |             0 |
-| Horror    |               2 |             0 |
-| Thriller  |               1 |             0 |
-| Sci-Fi    |               1 |             0 |
+| Genre | Years in top 3 | Years first |
+|---|---|---|
+| Drama | 46 | 42 |
+| Comedy | 34 | 2 |
+| Action | 29 | 1 |
+| Adventure | 16 | 1 |
+| Crime | 9 | 0 |
+| Horror | 2 | 0 |
+| Thriller | 1 | 0 |
+| Sci-Fi | 1 | 0 |
 
 <!-- /results -->
 
@@ -323,10 +276,10 @@ Overall (average over the years):
 
 <!-- results:explo_q3_top3_vs_rest_overall -->
 
-| group   |   avg_vote_share_pct |   avg_film_share_pct |   avg_votes_per_film |   avg_weighted_rating |   avg_genres |
-|:--------|---------------------:|---------------------:|---------------------:|----------------------:|-------------:|
-| top3    |                 44.7 |                 43.6 |                 8182 |                  7.1  |          3   |
-| rest    |                 55.3 |                 56.4 |                 8164 |                  6.97 |         20.3 |
+| Group | Genres | Share of votes % | Share of films % | Votes per film | Weighted rating |
+|---|---|---|---|---|---|
+| top3 | 3.0 | 44.7 | 43.6 | 8,182 | 7.1 |
+| rest | 20.3 | 55.3 | 56.4 | 8,164 | 6.97 |
 
 <!-- /results -->
 
@@ -334,18 +287,18 @@ By decade:
 
 <!-- results:explo_q3_top3_vs_rest_by_decade -->
 
-|   decade | group   |   avg_vote_share_pct |   avg_film_share_pct |   avg_weighted_rating |
-|---------:|:--------|---------------------:|---------------------:|----------------------:|
-|     1980 | top3    |                 45.9 |                 43.6 |                  7.33 |
-|     1980 | rest    |                 54.1 |                 56.5 |                  7.08 |
-|     1990 | top3    |                 47.2 |                 50.3 |                  7.37 |
-|     1990 | rest    |                 52.8 |                 49.7 |                  7.16 |
-|     2000 | top3    |                 42   |                 46   |                  7.05 |
-|     2000 | rest    |                 58   |                 54   |                  7.02 |
-|     2010 | top3    |                 44.1 |                 36.9 |                  6.94 |
-|     2010 | rest    |                 55.9 |                 63.1 |                  6.87 |
-|     2020 | top3    |                 44.1 |                 39.7 |                  6.62 |
-|     2020 | rest    |                 55.9 |                 60.3 |                  6.52 |
+| Decade | Group | Share of votes % | Share of films % | Weighted rating |
+|---|---|---|---|---|
+| 1980 | top3 | 45.9 | 43.6 | 7.33 |
+| 1980 | rest | 54.1 | 56.5 | 7.08 |
+| 1990 | top3 | 47.2 | 50.3 | 7.37 |
+| 1990 | rest | 52.8 | 49.7 | 7.16 |
+| 2000 | top3 | 42 | 46 | 7.05 |
+| 2000 | rest | 58 | 54 | 7.02 |
+| 2010 | top3 | 44.1 | 36.9 | 6.94 |
+| 2010 | rest | 55.9 | 63.1 | 6.87 |
+| 2020 | top3 | 44.1 | 39.7 | 6.62 |
+| 2020 | rest | 55.9 | 60.3 | 6.52 |
 
 <!-- /results -->
 
@@ -355,175 +308,25 @@ The year-by-year table is in `results/explo_q3_top3_vs_rest_by_year.csv`.
 
 <!-- results:explo_q4_one_hit_directors -->
 
-| nconst     | primaryName            | hit_title                                                             |   hit_year |   hit_rating |   hit_votes |   other_films |   other_avg_rating |
-|:-----------|:-----------------------|:----------------------------------------------------------------------|-----------:|-------------:|------------:|--------------:|-------------------:|
-| nm0574625  | James McTeigue         | V for Vendetta                                                        |       2005 |          8.1 |     1262978 |             4 |               5.98 |
-| nm0549658  | Richard Marquand       | Star Wars: Episode VI - Return of the Jedi                            |       1983 |          8.3 |     1230769 |             6 |               5.98 |
-| nm0796117  | M. Night Shyamalan     | The Sixth Sense                                                       |       1999 |          8.2 |     1179975 |            15 |               5.87 |
-| nm0446819  | Richard Kelly          | Donnie Darko                                                          |       2001 |          8   |      926371 |             3 |               5.43 |
-| nm0001675  | Robert Rodriguez       | Sin City                                                              |       2005 |          8   |      826058 |            23 |               5.9  |
-| nm0588340  | Frank Miller           | Sin City                                                              |       2005 |          8   |      826058 |             2 |               5.65 |
-| nm0132709  | Martin Campbell        | Casino Royale                                                         |       2006 |          8   |      761294 |            20 |               5.63 |
-| nm0000814  | John G. Avildsen       | Rocky                                                                 |       1976 |          8.1 |      709808 |            21 |               5.78 |
-| nm0000436  | Curtis Hanson          | L.A. Confidential                                                     |       1997 |          8.2 |      667400 |            15 |               6    |
-| nm0853238  | Tate Taylor            | The Help                                                              |       2011 |          8.1 |      535531 |             6 |               5.88 |
-| nm0936374  | Kirk Wise              | Beauty and the Beast                                                  |       1991 |          8   |      511900 |             3 |               5.43 |
-| nm0204628  | Garth Davis            | Lion                                                                  |       2016 |          8   |      270601 |             2 |               5.65 |
-| nm0490487  | Andrew Lau             | Infernal Affairs                                                      |       2002 |          8   |      140050 |            43 |               5.72 |
-| nm1749112  | Vincent Paronnaud      | Persepolis                                                            |       2007 |          8   |      107598 |             4 |               5.83 |
-| nm0000671  | Billy Bob Thornton     | Sling Blade                                                           |       1996 |          8   |      105329 |             3 |               5.93 |
-| nm1084488  | Umesh Shukla           | OMG: Oh My God!                                                       |       2012 |          8.1 |       72540 |             6 |               5.57 |
-| nm2134474  | Vikas Bahl             | Queen                                                                 |       2013 |          8.1 |       72074 |             6 |               5.83 |
-| nm1025280  | Anubhav Sinha          | Article 15                                                            |       2019 |          8.1 |       42204 |            12 |               5.77 |
-| nm1164861  | Seth Gordon            | The King of Kong: A Fistful of Quarters                               |       2007 |          8   |       38747 |             7 |               5.7  |
-| nm0559877  | John Mathew Matthan    | Sarfarosh                                                             |       1999 |          8.1 |       29168 |             2 |               5.75 |
-| nm1326535  | Sundar C.              | Anbe Sivam                                                            |       2003 |          8.6 |       28874 |            26 |               5.77 |
-| nm0178880  | Eleanor Coppola        | Hearts of Darkness: A Filmmaker's Apocalypse                          |       1991 |          8.1 |       26311 |             3 |               5.8  |
-| nm1729063  | Mert Baykal            | Pardon                                                                |       2005 |          8.1 |       24956 |             3 |               5.9  |
-| nm0846092  | Kamal Tabrizi          | The Lizard                                                            |       2004 |          8.4 |       24829 |            14 |               5.76 |
-| nm5120912  | Ajay Bahl              | Section 375                                                           |       2019 |          8   |       21981 |             3 |               4.63 |
-| nm0576554  | Hansal Mehta           | Shahid                                                                |       2012 |          8.2 |       21909 |            11 |               5.75 |
-| nm0244892  | J.P. Dutta             | Border                                                                |       1997 |          8   |       20820 |             9 |               5.94 |
-| nm6293294  | Rojin Thomas           | #Home                                                                 |       2021 |          8.7 |       20411 |             2 |               5.95 |
-| nm1359360  | Dharani                | Ghilli                                                                |       2004 |          8.2 |       19456 |             5 |               5.44 |
-| nm8678191  | Karthick Naren         | Dhuruvangal Pathinaaru                                                |       2016 |          8.1 |       19450 |             3 |               5.43 |
-| nm0787453  | Kundan Shah            | Jaane Bhi Do Yaaro                                                    |       1983 |          8.3 |       18207 |             7 |               5.21 |
-| nm0700872  | Puri Jagannadh         | Pokiri                                                                |       2006 |          8   |       17324 |            33 |               5.52 |
-| nm4093647  | Anup Bhandari          | RangiTaranga                                                          |       2015 |          8.1 |       16216 |             2 |               6    |
-| nm0471452  | Suresh Krishna         | Baasha                                                                |       1995 |          8.2 |       13979 |            24 |               5.98 |
-| nm5650589  | Nalan Kumarasamy       | Soodhu Kavvum                                                         |       2013 |          8.2 |       13793 |             4 |               5.65 |
-| nm0149134  | Sinan Çetin            | Abbas in Flower                                                       |       1982 |          8   |       12193 |            10 |               4.89 |
-| nm0348015  | Gunasekhar             | Okkadu                                                                |       2003 |          8   |       11874 |            10 |               5.58 |
-| nm2347386  | Bommarillu Baskar      | Bommarillu                                                            |       2006 |          8.2 |       11178 |             6 |               5.92 |
-| nm1098726  | Milorad Milinkovic     | Frozen Stiff                                                          |       2002 |          8.3 |       11123 |             7 |               5.63 |
-| nm0677951  | Daniel Petrie          | A Raisin in the Sun                                                   |       1961 |          8   |       10764 |            18 |               5.91 |
-| nm0556048  | Mori Masaki            | Barefoot Gen                                                          |       1983 |          8   |       10731 |             2 |               5.9  |
-| nm1703622  | R. Madhesh             | Mudhalvan                                                             |       1999 |          8.4 |        9608 |             4 |               5.13 |
-| nm0059633  | Tunç Başaran           | Don't Let Them Shoot the Kite                                         |       1989 |          8.1 |        8520 |            11 |               5.89 |
-| nm11108345 | K.S. Ashoka            | Dia                                                                   |       2020 |          8   |        8425 |             2 |               5.35 |
-| nm0481838  | Edvin Laine            | The Unknown Soldier                                                   |       1955 |          8   |        8224 |            14 |               5.95 |
-| nm1500124  | M. Padmakumar          | Joseph                                                                |       2018 |          8   |        8078 |            16 |               5.59 |
-| nm1777967  | A.L. Vijay             | Deiva Thirumagal                                                      |       2011 |          8.3 |        7702 |            20 |               5.89 |
-| nm1318819  | Ezhil                  | Thulladha Manamum Thullum                                             |       1999 |          8.3 |        7370 |            10 |               4.77 |
-| nm0466428  | Jacob Kornbluth        | Inequality for All                                                    |       2013 |          8   |        7217 |             3 |               6    |
-| nm7263882  | Swaylee Loughnane      | Mother's Child                                                        |       2020 |          8.2 |        6734 |             2 |               2.6  |
-| nm6044360  | Ravikanth Perepu       | Kshanam                                                               |       2016 |          8.1 |        6722 |             2 |               5.95 |
-| nm0291808  | Angelos Frantzis       | Eftihia                                                               |       2019 |          8   |        6324 |             5 |               5.44 |
-| nm11215129 | Ritesh Rana            | Mathu Vadalara                                                        |       2019 |          8.2 |        6176 |             3 |               6    |
-| nm0803350  | Sangeeth Sivan         | Yoddha                                                                |       1992 |          8.4 |        5508 |            10 |               5.11 |
-| nm2259353  | Christopher Ashley     | Come from Away                                                        |       2021 |          8.5 |        5039 |             3 |               5.57 |
-| nm6252943  | Harish Vyas            | Om Ka Hari                                                            |       2026 |          9.8 |        5030 |             2 |               5.75 |
-| nm0239063  | Anselmo Duarte         | The Given Word                                                        |       1962 |          8.3 |        4829 |             2 |               5.95 |
-| nm0435050  | Shaji Kailas           | Aaram Thamburan                                                       |       1997 |          8.1 |        4101 |            24 |               5.35 |
-| nm2321771  | Smeep Kang             | Carry on Jatta                                                        |       2012 |          8.3 |        4019 |            22 |               5.84 |
-| nm6327305  | Raju Murugan           | Joker                                                                 |       2016 |          8.3 |        3885 |             4 |               5.93 |
-| nm6405547  | Yuvaraj Dhayalan       | Irugapatru                                                            |       2023 |          8.1 |        3730 |             2 |               5    |
-| nm2569785  | Balasekaran            | Love Today                                                            |       1997 |          8.5 |        3561 |             3 |               5.3  |
-| nm0536705  | Ananth Mahadevan       | Phule                                                                 |       2025 |          8.1 |        3252 |            11 |               5.6  |
-| nm0536299  | Albert Magnoli         | Sign 'o' the Times                                                    |       1987 |          8   |        3064 |             5 |               5.32 |
-| nm0002239  | Prince                 | Sign 'o' the Times                                                    |       1987 |          8   |        3064 |             2 |               4.9  |
-| nm0389514  | David Hogan            | Sign 'o' the Times                                                    |       1987 |          8   |        3064 |             2 |               4.6  |
-| nm1871490  | Paul Kampf             | Harvest                                                               |       2026 |          9.1 |        2960 |             2 |               5.05 |
-| nm2015765  | Vincent Selva          | Priyamudan                                                            |       1998 |          8.3 |        2891 |             3 |               4.8  |
-| nm1434372  | Johny Antony           | C.I.D. Moosa                                                          |       2003 |          8.1 |        2823 |             9 |               5.09 |
-| nm7326029  | Vinod Kapri            | Pyre                                                                  |       2024 |          8.6 |        2553 |             2 |               6    |
-| nm18234335 | Vishal                 | Sufna                                                                 |       2020 |          8   |        2499 |             3 |               5.47 |
-| nm16275551 | Sateesh Paramveda      | Seetha Kalyana Vaibhogame                                             |       2024 |          8.4 |        2362 |             2 |               5.8  |
-| nm9511013  | Satish Paramvedha      | Seetha Kalyana Vaibhogame                                             |       2024 |          8.4 |        2362 |             2 |               5.8  |
-| nm0500896  | David Leland           | Concert for George                                                    |       2003 |          8.6 |        2330 |             5 |               5.64 |
-| nm0347728  | Melih Gülgen           | Tatar Ramazan: Sürgünde                                               |       1992 |          8   |        2236 |             9 |               5.72 |
-| nm0080315  | Mahesh Bhatt           | Saaransh                                                              |       1984 |          8.1 |        2143 |            35 |               5.69 |
-| nm3761143  | Mallikarjuna Malli     | Madhurapudi Gramam Ane Nenu                                           |       2023 |          8   |        2006 |             2 |               4.65 |
-| nm2735803  | Saurabh Varma          | The Great Punjab Robbery                                              |       2026 |          9.3 |        1764 |             4 |               5.63 |
-| nm1583171  | R. Kannan              | Jayam Kondaan                                                         |       2008 |          8   |        1730 |            11 |               5.13 |
-| nm1048560  | Marcus Raboy           | Conan O'Brien: The Kennedy Center Mark Twain Prize for American Humor |       2025 |          8   |        1588 |             3 |               5.4  |
-| nm11696266 | Anand Chandra          | Fight Maha                                                            |       2026 |          9   |        1554 |             2 |               5.45 |
-| nm4260569  | A. Sarkunam            | Vaagai Sooda Vaa                                                      |       2011 |          8.2 |        1332 |             5 |               4.84 |
-| nm0464424  | Gábor Koltay           | István, a király                                                      |       1984 |          8.3 |        1251 |             2 |               3    |
-| nm10898010 | Robbie Lopez           | River Beauty                                                          |       2023 |          8.3 |        1217 |             2 |               2.9  |
-| nm0004596  | Steve Binder           | The T.A.M.I. Show                                                     |       1964 |          8.3 |        1116 |             2 |               5.65 |
-| nm0030762  | Franz Antel            | The Stubborn Mule                                                     |       1981 |          8.1 |        1111 |            19 |               5.02 |
-| nm0062614  | Harry Baweja           | Chaar Sahibzaade 2: Rise of Banda Singh Bahadur                       |       2016 |          8.6 |        1053 |            11 |               4.91 |
-| nm5676082  | R. Anantharaju         | Shreemati Sindoora                                                    |       2026 |          9.2 |        1025 |             2 |               5.9  |
-| nm2116358  | Mehran Modiri          | Laugh Bomb                                                            |       2008 |          8.1 |        1003 |             2 |               4.5  |
-| nm3819854  | Om Raut                | Lokmanya Ek Yugpurush                                                 |       2015 |          8.2 |         855 |             2 |               5    |
-| nm0252835  | Radwan El-Kashef       | Date Wine                                                             |       1998 |          8.2 |         754 |             2 |               5.95 |
-| nm6127822  | Ganesh Vinayak         | Thaen                                                                 |       2021 |          8   |         681 |             3 |               5.2  |
-| nm6468326  | Avinash Das            | Inn Galiyon Mein                                                      |       2025 |          8   |         641 |             2 |               5.6  |
-| nm0629306  | Gino Nichele           | Hot Wheels Acceleracers the Ultimate Race                             |       2005 |          8   |         596 |             4 |               5.48 |
-| nm3167881  | Eric Esau              | The Heart of Man                                                      |       2017 |          8   |         593 |             3 |               5.6  |
-| nm0448094  | Jeff Kennedy           | Heaven's Neighbors                                                    |       2005 |          8   |         537 |             4 |               4.8  |
-| nm3578603  | Manish Tiwary          | Chidiakhana                                                           |       2023 |          8.4 |         529 |             2 |               5.65 |
-| nm0007144  | Santosh Sivan          | Halo                                                                  |       1996 |          8.3 |         523 |             8 |               5.98 |
-| nm1455023  | Calvito Leal           | Simonal: Ninguém Sabe o Duro que Dei                                  |       2009 |          8.1 |         455 |             2 |               5.15 |
-| nm6732205  | Venkat Bharadwaj       | Rakky                                                                 |       2026 |          8.4 |         436 |             3 |               5.8  |
-| nm1103147  | Igor Mirkovic          | Sretno dijete                                                         |       2003 |          8.1 |         433 |             3 |               5.93 |
-| nm0763812  | Jeff Santo             | This Old Cub                                                          |       2004 |          8.2 |         414 |             4 |               4.68 |
-| nm6304911  | Stefanie Davis         | A New Year's Ride                                                     |       2024 |          8.4 |         370 |             4 |               5.8  |
-| nm1188066  | Milan Todorovic        | Hajduk u Beogradu                                                     |       2025 |          8   |         356 |             3 |               4.13 |
-| nm0300174  | Levan Gabriadze        | Rezo                                                                  |       2018 |          8   |         356 |             4 |               5.75 |
-| nm0766207  | Hajime Satō            | Conan, the Boy in Future                                              |       1979 |          8   |         347 |             4 |               5.8  |
-| nm1896291  | Ashok Pati             | Pabar                                                                 |       2024 |          8   |         342 |             6 |               5.28 |
-| nm0474823  | Kranthi Kumar          | Seetharamaiah Gari Manavaralu                                         |       1991 |          8   |         319 |             2 |               5.45 |
-| nm0932216  | Nick Willing           | Paula Rego, Secrets & Stories                                         |       2017 |          8   |         301 |             4 |               5.85 |
-| nm6484954  | Vasudevan Sanal        | Haya                                                                  |       2022 |          8.8 |         299 |             2 |               5.9  |
-| nm1533000  | Shin Jai-ho            | Wanted                                                                |       2026 |          9.2 |         283 |             4 |               5.63 |
-| nm0193303  | Dan Curtis             | St. John in Exile                                                     |       1986 |          8.3 |         280 |             4 |               5.9  |
-| nm2970298  | Ken Gayton             | Wingmen Incorporated                                                  |       2013 |          8.2 |         264 |             2 |               4.6  |
-| nm3199311  | Jason W. Schaver       | Wingmen Incorporated                                                  |       2013 |          8.2 |         264 |             2 |               4.6  |
-| nm0517768  | Dimitri Logothetis     | Champions Forever                                                     |       1989 |          8   |         234 |            10 |               4.34 |
-| nm2840629  | Steve Rahaman          | To Be King                                                            |       2011 |          8.6 |         232 |             2 |               2.95 |
-| nm0050287  | Janko Baljak           | Gram. Kilogram. Tona.                                                 |       2015 |          8.2 |         228 |             2 |               5.15 |
-| nm0954099  | Dejan Zecevic          | Decak iz Junkovca                                                     |       1996 |          8.5 |         223 |            11 |               5.85 |
-| nm2598931  | Hunter G. Williams     | Tomorrow's End                                                        |       2011 |          8.4 |         207 |             3 |               4.7  |
-| nm10564794 | Cengiz Özkarabekir     | Yücel'in Çiçekleri                                                    |       2018 |          8   |         184 |             2 |               4.75 |
-| nm4423404  | Jiju Asokan            | Pulli                                                                 |       2023 |          8.4 |         180 |             2 |               5.95 |
-| nm4840433  | Brett Michael Innes    | Sink                                                                  |       2015 |          8.1 |         173 |             2 |               5.9  |
-| nm0132257  | Bruce Campbell         | Ernie & Emma                                                          |       2026 |          8.4 |         167 |             2 |               5.75 |
-| nm1235947  | Jayprakkash Shaw       | Love karu Yaa Shaadi                                                  |       2025 |          8.2 |         165 |             4 |               4    |
-| nm3359146  | Rabi Kinagi            | Suna Panjuri                                                          |       1995 |          9   |         153 |            23 |               5.77 |
-| nm0325877  | Paul Goldman           | Ego: The Michael Gudinski Story                                       |       2023 |          8   |         151 |             4 |               5.9  |
-| nm11412226 | Sigrid Polon           | Boys in Service                                                       |       2025 |          8   |         146 |            11 |               4.85 |
-| nm0152469  | Michael Chapman        | Peter Gabriel: Live in Athens 1987                                    |       2013 |          8.4 |         143 |             3 |               5.57 |
-| nm1723177  | Ryan Gielen            | My Beautiful Stutter                                                  |       2021 |          8.1 |         138 |             2 |               5    |
-| nm2614650  | Jeff Kaufman           | Nasrin                                                                |       2020 |          8.1 |         138 |             2 |               4.55 |
-| nm0401502  | Matt Hullum            | The Schedule                                                          |       1997 |          8.1 |         135 |             3 |               5.87 |
-| nm4062141  | A. Venkatesh           | Dhil Raja                                                             |       2024 |          8.4 |         134 |             6 |               5.7  |
-| nm1242171  | Kit Ryan               | Property of the State                                                 |       2016 |          8.2 |         130 |             2 |               5.4  |
-| nm4299374  | Alex R. Wagner         | Barbenheimer and the Cult of Walt Disney                              |       2024 |          9.1 |         130 |             6 |               5.93 |
-| nm1328135  | Kanti Shah             | Bed Room                                                              |       2007 |          8.6 |         128 |             4 |               5.48 |
-| nm14458841 | Ankit Patel            | Bed Room                                                              |       2007 |          8.6 |         128 |             3 |               4.57 |
-| nm0872538  | Nik Triantafyllidis    | 90 Years of PAOK: Nostalgia for the Future                            |       2016 |          8.6 |         122 |             4 |               5.98 |
-| nm1410462  | Gabriel Cowan          | Flower in the Gun Barrel                                              |       2008 |          8   |         120 |             3 |               4.4  |
-| nm11029421 | Amadeusz Kocan         | The last people of Chernobyl 3                                        |       2020 |          8.2 |         120 |             2 |               4.45 |
-| nm1186703  | Erik de Castro         | Senta a Pua!                                                          |       1999 |          8.2 |         120 |             2 |               4.8  |
-| nm1013665  | Marco Ponti            | La bella stagione                                                     |       2022 |          8.2 |         119 |             6 |               5.68 |
-| nm0538733  | Max Makowski           | The Pigeon Egg Strategy                                               |       1998 |          8   |         116 |             2 |               4.65 |
-| nm0958539  | Dan Zukovic            | Scammerhead                                                           |       2014 |          8.3 |         115 |             2 |               5.85 |
-| nm0064961  | Gorman Bechard         | A Dog Named Gucci                                                     |       2015 |          8.4 |         115 |            10 |               5.44 |
-| nm3427311  | Joseph Henson          | Court of Appeals                                                      |       2018 |          8.4 |         114 |             2 |               3.7  |
-| nm0580669  | James Merendino        | The Invisible Life of Thomas Lynch                                    |       2009 |          9.1 |         113 |            10 |               5.3  |
-| nm0002916  | Ray Brady              | Egression                                                             |       2011 |          8.8 |         113 |             7 |               5.49 |
-| nm3093965  | Carlos Etzio Roman     | Dissensions                                                           |       2012 |          8.7 |         111 |             2 |               5.95 |
-| nm3909608  | M.D. Sridhar           | Jolly Days                                                            |       2009 |          8.2 |         111 |             3 |               5.67 |
-| nm1701136  | Thomas L. Phillips     | Rattle Basket                                                         |       2007 |          8.7 |         111 |             2 |               4.8  |
-| nm1069500  | Sam Logan Khaleghi     | Love Is a Thieves' Game                                               |       2011 |          8.6 |         110 |             2 |               3.4  |
-| nm0454199  | Tim Kincaid            | L.A. Tool & Die                                                       |       1979 |          8.3 |         109 |             8 |               4.43 |
-| nm2551464  | Nayato Fio Nuala       | Heart 2 Heart                                                         |       2010 |          8.3 |         108 |             3 |               3.87 |
-| nm0517665  | Tom Logan              | Sean and Melissa: 10 Years Later                                      |       2012 |          9   |         107 |             4 |               5.53 |
-| nm0941708  | Michael Worth          | God's Ears                                                            |       2008 |          8   |         107 |             5 |               5.86 |
-| nm10050155 | Kayode Kasum           | Ajosepo                                                               |       2024 |          8.3 |         107 |             4 |               5.98 |
-| nm10584889 | Shhivaji Doltade       | Raja Rani                                                             |       2024 |          9   |         106 |             2 |               4.8  |
-| nm4479905  | Billy Christian        | The Sacred Riana 2: Bloody Mary                                       |       2022 |          8.4 |         106 |             8 |               5.73 |
-| nm1142903  | Vito Trabucco          | Henchman: The Al Leong Story                                          |       2018 |          8.3 |         106 |             4 |               3.6  |
-| nm0096539  | António Borges Correia | Antes de a Vida Começar                                               |       2006 |          9.3 |         105 |             7 |               5.31 |
-| nm0612664  | Laurits Munch-Petersen | Hurry Home                                                            |       2009 |          8.2 |         104 |             4 |               5.88 |
-| nm0005614  | Stuart Urban           | Tovarisch, I Am Not Dead                                              |       2007 |          8.1 |         104 |             3 |               5.27 |
-| nm1212770  | Wenn V. Deramas        | Bekikang: Ang nanay kong beki                                         |       2013 |          8.5 |         104 |            20 |               5.98 |
-| nm3649519  | Carolina Durão         | New Year's Special                                                    |       2023 |          8.3 |         101 |             2 |               5.35 |
-| nm1688464  | Pedro Antonio          | New Year's Special                                                    |       2023 |          8.3 |         101 |            10 |               5.61 |
-| nm5598697  | Binayak Das            | Chhota Bheem Aur Chhalchhaaya                                         |       2014 |          8.2 |         101 |             2 |               5.45 |
-| nm0651690  | Ken Osborne            | Hollywood Confidential                                                |       2008 |          8   |         100 |             2 |               4.7  |
+| Director | Movie >= 8.0 | Year | Rating | Votes | Other movies | Their average |
+|---|---|---|---|---|---|---|
+| James McTeigue | V for Vendetta | 2005 | 8.1 | 1,262,978 | 4 | 5.98 |
+| Richard Marquand | Star Wars: Episode VI - Return of the Jedi | 1983 | 8.3 | 1,230,769 | 6 | 5.98 |
+| M. Night Shyamalan | The Sixth Sense | 1999 | 8.2 | 1,179,975 | 15 | 5.87 |
+| Richard Kelly | Donnie Darko | 2001 | 8 | 926,371 | 3 | 5.43 |
+| Robert Rodriguez | Sin City | 2005 | 8 | 826,058 | 23 | 5.9 |
+| Frank Miller | Sin City | 2005 | 8 | 826,058 | 2 | 5.65 |
+| Martin Campbell | Casino Royale | 2006 | 8 | 761,294 | 20 | 5.63 |
+| John G. Avildsen | Rocky | 1976 | 8.1 | 709,808 | 21 | 5.78 |
+| Curtis Hanson | L.A. Confidential | 1997 | 8.2 | 667,400 | 15 | 6 |
+| Tate Taylor | The Help | 2011 | 8.1 | 535,531 | 6 | 5.88 |
+| Kirk Wise | Beauty and the Beast | 1991 | 8 | 511,900 | 3 | 5.43 |
+| Garth Davis | Lion | 2016 | 8 | 270,601 | 2 | 5.65 |
+| Andrew Lau | Infernal Affairs | 2002 | 8 | 140,050 | 43 | 5.72 |
+| Vincent Paronnaud | Persepolis | 2007 | 8 | 107,598 | 4 | 5.83 |
+| Billy Bob Thornton | Sling Blade | 1996 | 8 | 105,329 | 3 | 5.93 |
+
+_First 15 of 167 rows. Full table: [results/explo_q4_one_hit_directors.csv](results/explo_q4_one_hit_directors.csv)._
 
 <!-- /results -->
 
@@ -531,556 +334,53 @@ The year-by-year table is in `results/explo_q3_top3_vs_rest_by_year.csv`.
 
 <!-- results:explo_q5_series_best_early_worst_last -->
 
-| parentTconst   | series                                           |   series_start |   series_votes |   seasons_10_plus |   last_season |   rated_episodes | best_episode                                                                                                    |   best_season |   best_rating | worst_episode                                                                                                                |   worst_season |   worst_rating |
-|:---------------|:-------------------------------------------------|---------------:|---------------:|------------------:|--------------:|-----------------:|:----------------------------------------------------------------------------------------------------------------|--------------:|--------------:|:-----------------------------------------------------------------------------------------------------------------------------|---------------:|---------------:|
-| tt1856010      | House of Cards                                   |           2013 |         565715 |                 5 |             6 |               73 | Chapter 14                                                                                                      |             2 |           9.5 | Chapter 73                                                                                                                   |              6 |            2.5 |
-| tt2707408      | Narcos                                           |           2015 |         540452 |                 3 |             3 |               30 | Al Fin Cayó!                                                                                                    |             2 |           9.4 | The Kingpin Strategy                                                                                                         |              3 |            7.8 |
-| tt3107288      | The Flash                                        |           2014 |         390370 |                 9 |             9 |              184 | Out of Time                                                                                                     |             1 |           9.6 | The Good, the Bad and the Lucky                                                                                              |              9 |            3.8 |
-| tt7335184      | You                                              |           2018 |         379261 |                 5 |             5 |               50 | P.I. Joe                                                                                                        |             2 |           9.1 | Finale                                                                                                                       |              5 |            5.3 |
-| tt1837492      | 13 Reasons Why                                   |           2017 |         345233 |                 4 |             4 |               49 | Tape 7, Side A                                                                                                  |             1 |           9.2 | Senior Camping Trip                                                                                                          |              4 |            5.1 |
-| tt1312171      | The Umbrella Academy                             |           2019 |         320031 |                 3 |             4 |               36 | The End of Something                                                                                            |             2 |           8.9 | End of the Beginning                                                                                                         |              4 |            4.8 |
-| tt0844441      | True Blood                                       |           2008 |         274489 |                 7 |             7 |               81 | Timebomb                                                                                                        |             2 |           8.8 | Thank You                                                                                                                    |              7 |            5.4 |
-| tt0813715      | Heroes                                           |           2006 |         267896 |                 4 |             4 |               78 | Chapter Twenty 'Five Years Gone'                                                                                |             1 |           8.9 | Chapter Fifteen 'Pass/Fail'                                                                                                  |              4 |            6.8 |
-| tt2357547      | Jessica Jones                                    |           2015 |         243560 |                 3 |             3 |               39 | A.K.A. Sin Bin                                                                                                  |             1 |           9   | A.K.A. You're Welcome                                                                                                        |              3 |            7.1 |
-| tt9335498      | Demon Slayer: Kimetsu no Yaiba                   |           2019 |         242229 |                 3 |             4 |               63 | Never Give Up                                                                                                   |             2 |           9.8 | To Bring a Smile to One's Face                                                                                               |              4 |            7.1 |
-| tt4508902      | One Punch Man                                    |           2015 |         233161 |                 3 |             3 |               36 | The Strongest Hero                                                                                              |             1 |           9.5 | Motley Heroes                                                                                                                |              3 |            1.6 |
-| tt0285331      | 24                                               |           2001 |         209079 |                 8 |             8 |              192 | 11:00 p.m.-12:00 a.m.                                                                                           |             1 |           9.3 | Day 8: 12:00 a.m.-1:00 a.m.                                                                                                  |              8 |            7.6 |
-| tt2575988      | Silicon Valley                                   |           2014 |         185604 |                 3 |             6 |               53 | Optimal Tip-To-Tip Efficiency                                                                                   |             1 |           9.3 | Maximizing Alphaness                                                                                                         |              6 |            7.3 |
-| tt0934814      | Chuck                                            |           2007 |         155199 |                 5 |             5 |               91 | Chuck Versus the Ring                                                                                           |             2 |           9.5 | Chuck Versus the Bearded Bandit                                                                                              |              5 |            7.4 |
-| tt1235099      | Lie to Me                                        |           2009 |         136959 |                 3 |             3 |               48 | Blinded                                                                                                         |             1 |           8.8 | The Canary's Song                                                                                                            |              3 |            7   |
-| tt1740299      | The Man in the High Castle                       |           2015 |         127675 |                 4 |             4 |               40 | Fallout                                                                                                         |             2 |           9.2 | Fire from the Gods                                                                                                           |              4 |            6   |
-| tt0439100      | Weeds                                            |           2005 |         124199 |                 8 |             8 |              102 | Pittsburgh                                                                                                      |             2 |           8.9 | Saplings                                                                                                                     |              8 |            6.9 |
-| tt1553656      | Under the Dome                                   |           2013 |         120206 |                 3 |             3 |               39 | Pilot                                                                                                           |             1 |           7.6 | The Enemy Within                                                                                                             |              3 |            6.1 |
-| tt5296406      | Designated Survivor                              |           2016 |         117569 |                 3 |             3 |               53 | The Oath                                                                                                        |             1 |           8.5 | #makehistory                                                                                                                 |              3 |            6.5 |
-| tt6315640      | Atypical                                         |           2017 |         115936 |                 3 |             4 |               38 | Ernest Shackleton's Rules for Survival                                                                          |             2 |           9.1 | Magical Bird #1                                                                                                              |              4 |            7.4 |
-| tt8064302      | Dead to Me                                       |           2019 |         112561 |                 3 |             3 |               30 | You Have to Go                                                                                                  |             1 |           8.6 | We've Been Here Before                                                                                                       |              3 |            7.4 |
-| tt8714904      | Narcos: Mexico                                   |           2018 |         103750 |                 3 |             3 |               30 | Leyenda                                                                                                         |             1 |           9   | Como La Flor                                                                                                                 |              3 |            7.4 |
-| tt0060028      | Star Trek                                        |           1966 |         102947 |                 3 |             3 |               80 | The City on the Edge of Forever                                                                                 |             1 |           9.2 | And the Children Shall Lead                                                                                                  |              3 |            5.2 |
-| tt1462059      | Falling Skies                                    |           2011 |         100243 |                 5 |             5 |               52 | A More Perfect Union                                                                                            |             2 |           8.2 | Reborn                                                                                                                       |              5 |            5.9 |
-| tt0063929      | Monty Python's Flying Circus                     |           1969 |          88158 |                 3 |             4 |               45 | The Spanish Inquisition                                                                                         |             2 |           8.9 | The Golden Age of Ballooning                                                                                                 |              4 |            7.2 |
-| tt0412253      | Veronica Mars                                    |           2004 |          84602 |                 3 |             4 |               72 | Leave It to Beaver                                                                                              |             1 |           9.1 | Years, Continents, Bloodshed                                                                                                 |              4 |            5.8 |
-| tt3501584      | iZombie                                          |           2015 |          80298 |                 5 |             5 |               71 | Salivation Army                                                                                                 |             2 |           9.1 | Dot Zom                                                                                                                      |              5 |            7.3 |
-| tt2891574      | Ballers                                          |           2015 |          79052 |                 3 |             5 |               47 | Game Day                                                                                                        |             2 |           8.5 | Must Be the Shoes                                                                                                            |              5 |            7.1 |
-| tt2402207      | The Last Ship                                    |           2014 |          71529 |                 5 |             5 |               56 | Cry Havoc                                                                                                       |             2 |           9   | Warriors                                                                                                                     |              5 |            6.1 |
-| tt3230454      | The Last Man on Earth                            |           2015 |          69558 |                 4 |             4 |               67 | Silent Night                                                                                                    |             2 |           8.2 | Gender Friender                                                                                                              |              4 |            6.3 |
-| tt6474378      | Good Girls                                       |           2018 |          69008 |                 4 |             4 |               50 | Remix                                                                                                           |             1 |           8.4 | Nevada                                                                                                                       |              4 |            5.9 |
-| tt2235759      | The Great                                        |           2020 |          67157 |                 3 |             3 |               30 | Wedding                                                                                                         |             2 |           8.7 | Destiny                                                                                                                      |              3 |            7.3 |
-| tt4428122      | Quantico                                         |           2015 |          66429 |                 3 |             3 |               57 | Run                                                                                                             |             1 |           7.7 | The Blood of Romeo                                                                                                           |              3 |            4.8 |
-| tt3514324      | Scorpion                                         |           2014 |          64776 |                 4 |             4 |               93 | Arrivals and Departures                                                                                         |             2 |           8.6 | A Lie in the Sand                                                                                                            |              4 |            6.2 |
-| tt3520702      | Bloodline                                        |           2015 |          64738 |                 3 |             3 |               33 | Part 12                                                                                                         |             1 |           9.1 | Part 32                                                                                                                      |              3 |            3.6 |
-| tt8416494      | Doom Patrol                                      |           2019 |          64525 |                 3 |             4 |               46 | Penultimate Patrol                                                                                              |             1 |           9   | Casey Patrol                                                                                                                 |              4 |            6.2 |
-| tt0361217      | Nip/Tuck                                         |           2003 |          62548 |                 6 |             6 |              100 | Joan Rivers                                                                                                     |             2 |           8.9 | Christian Troy II                                                                                                            |              6 |            6.7 |
-| tt9737326      | Invasion                                         |           2021 |          59183 |                 3 |             3 |               30 | Fireworks                                                                                                       |             2 |           7.3 | Marilyn                                                                                                                      |              3 |            5.4 |
-| tt0285333      | Alias                                            |           2001 |          58612 |                 5 |             5 |              105 | Phase One                                                                                                       |             2 |           9   | Out of the Box                                                                                                               |              5 |            7.1 |
-| tt0103584      | X-Men                                            |           1992 |          55632 |                 5 |             5 |               76 | Days Of Future Past: Part 1                                                                                     |             1 |           8.4 | Jubilee's Fairytale Theatre                                                                                                  |              5 |            5.3 |
-| tt5770786      | GLOW                                             |           2017 |          55518 |                 3 |             3 |               30 | Every Potato Has a Receipt                                                                                      |             2 |           9   | Keep Ridin'                                                                                                                  |              3 |            7.3 |
-| tt1641384      | Young Justice                                    |           2010 |          52319 |                 4 |             4 |               98 | Summit                                                                                                          |             2 |           9.7 | Nautical Twilight                                                                                                            |              4 |            6.8 |
-| tt5011816      | Sneaky Pete                                      |           2015 |          49980 |                 3 |             3 |               30 | The Longest Day                                                                                                 |             1 |           9   | The Huckleberry Jones                                                                                                        |              3 |            7.4 |
-| tt13819960     | And Just Like That...                            |           2021 |          48962 |                 3 |             3 |               33 | A Hundred Years Ago                                                                                             |             2 |           7.6 | Party of One                                                                                                                 |              3 |            4.8 |
-| tt2309295      | Hemlock Grove                                    |           2013 |          45218 |                 3 |             3 |               33 | Children of the Night                                                                                           |             1 |           7.9 | Brian's Song                                                                                                                 |              3 |            6.3 |
-| tt6483832      | The Resident                                     |           2018 |          45028 |                 6 |             6 |              107 | If Not Now, When?                                                                                               |             2 |           9.1 | Peek and Shriek                                                                                                              |              6 |            6.9 |
-| tt0373732      | The Boondocks                                    |           2005 |          43780 |                 4 |             4 |               56 | Stinkmeaner Strikes Back                                                                                        |             2 |           9.3 | Granddad Dates a Kardashian                                                                                                  |              4 |            5.8 |
-| tt0426371      | The Suite Life of Zack & Cody                    |           2005 |          43779 |                 3 |             3 |               87 | The Ghost of Suite 613                                                                                          |             1 |           8.2 | Foiled Again                                                                                                                 |              3 |            6.6 |
-| tt5164196      | Lethal Weapon                                    |           2016 |          43281 |                 3 |             3 |               55 | Commencement                                                                                                    |             1 |           9   | In the Same Boat                                                                                                             |              3 |            6.2 |
-| tt0118360      | Johnny Bravo                                     |           1997 |          42964 |                 4 |             4 |               67 | The Sensitive Male/Bravo Dooby Doo                                                                              |             1 |           8.3 | Win an El Toro Guapo/Witch-ay Woman                                                                                          |              4 |            6.5 |
-| tt0096694      | Saved by the Bell                                |           1989 |          40601 |                 4 |             4 |               86 | Jessie's Song                                                                                                   |             2 |           8.2 | Best Summer of My Life                                                                                                       |              4 |            6.4 |
-| tt0086687      | The Cosby Show                                   |           1984 |          39601 |                 8 |             8 |              197 | Theo's Holiday                                                                                                  |             2 |           8.5 | You Can't Stop the Music                                                                                                     |              8 |            5.4 |
-| tt8879940      | Mythic Quest                                     |           2020 |          38790 |                 3 |             4 |               41 | A Dark Quiet Death                                                                                              |             1 |           9.4 | Rebrand                                                                                                                      |              4 |            6.5 |
-| tt0053488      | The Bugs Bunny Show                              |           1960 |          38345 |                 3 |             3 |               78 | Rabbit of Seville/The Scarlet Pumpernickel/Stop! Look! And Hasten!                                              |             1 |           8.3 | Curtain Razor/Mouse Wreckers/Bewitched Bunny                                                                                 |              3 |            6.2 |
-| tt13675832     | As If                                            |           2021 |          38287 |                 6 |             6 |               68 | Çaça ve Cosplay                                                                                                 |             2 |           9.4 | Girls Night Out                                                                                                              |              6 |            6.2 |
-| tt0201391      | Roswell                                          |           1999 |          32525 |                 3 |             3 |               61 | Destiny                                                                                                         |             1 |           8.4 | Control                                                                                                                      |              3 |            7   |
-| tt10332508     | Primal                                           |           2019 |          31584 |                 3 |             3 |               30 | The Red Mist                                                                                                    |             2 |           9.3 | Kingdom of Sorrow                                                                                                            |              3 |            7.8 |
-| tt1236246      | Runaways                                         |           2017 |          30979 |                 3 |             3 |               33 | Last Rites                                                                                                      |             2 |           8   | Enter the Dreamland                                                                                                          |              3 |            6.8 |
-| tt0059968      | Batman                                           |           1966 |          29921 |                 3 |             3 |              120 | That Darn Catwoman                                                                                              |             2 |           8.4 | Nora Clavicle and the Ladies' Crime Club                                                                                     |              3 |            5.7 |
-| tt5912064      | Kim's Convenience                                |           2016 |          29622 |                 5 |             5 |               65 | Family Singing Contest                                                                                          |             1 |           8.1 | Channouncements                                                                                                              |              5 |            7.1 |
-| tt5715524      | Mayans M.C.                                      |           2018 |          28241 |                 5 |             5 |               50 | Hunahpu                                                                                                         |             2 |           8.9 | Do You Hear the Rain                                                                                                         |              5 |            7.4 |
-| tt3663490      | The Librarians                                   |           2014 |          28239 |                 4 |             4 |               42 | And the Point of Salvation                                                                                      |             2 |           8.7 | And the Hidden Sanctuary                                                                                                     |              4 |            7.4 |
-| tt0154061      | CatDog                                           |           1998 |          27674 |                 3 |             3 |               67 | The Island/All You Need Is Lube                                                                                 |             1 |           7.4 | Seeing Eye CatDog/Beware of Cliff                                                                                            |              3 |            5.6 |
-| tt6128300      | Dynasty                                          |           2017 |          27642 |                 5 |             5 |              108 | Dead Scratch                                                                                                    |             1 |           9.3 | A Writer of Dubious Talent                                                                                                   |              5 |            6.8 |
-| tt0088571      | Moonlighting                                     |           1985 |          27635 |                 4 |             5 |               66 | The Dream Sequence Always Rings Twice                                                                           |             2 |           8.4 | A Womb with a View                                                                                                           |              5 |            6.2 |
-| tt5707802      | Dear White People                                |           2017 |          27589 |                 4 |             4 |               40 | Chapter V                                                                                                       |             1 |           8.2 | Volume 4: Chapter I                                                                                                          |              4 |            5.3 |
-| tt0421384      | The Valley of the Wolves                         |           2003 |          27564 |                 4 |             4 |               97 | 45. Bölüm                                                                                                       |             2 |           9   | 87. Bölüm                                                                                                                    |              4 |            6.8 |
-| tt3250026      | Zoo                                              |           2015 |          27553 |                 3 |             3 |               39 | Clementine                                                                                                      |             2 |           7.9 | The Barrier                                                                                                                  |              3 |            5.9 |
-| tt5197820      | Van Helsing                                      |           2016 |          26869 |                 5 |             5 |               65 | Everything Changes                                                                                              |             2 |           7.7 | The Doorway                                                                                                                  |              5 |            5.5 |
-| tt7053188      | Station 19                                       |           2018 |          26305 |                 7 |             7 |              105 | Always Ready                                                                                                    |             2 |           9.2 | True Colors                                                                                                                  |              7 |            6.5 |
-| tt5827228      | Bull                                             |           2016 |          24956 |                 6 |             6 |              125 | Death Sentence                                                                                                  |             2 |           8.6 | The Envelope, Please                                                                                                         |              6 |            5.9 |
-| tt8235236      | Paradise PD                                      |           2018 |          24502 |                 3 |             4 |               40 | Paradise PD Meets Brickleberry                                                                                  |             2 |           7.4 | The Brozone Lair                                                                                                             |              4 |            6.1 |
-| tt2568204      | Tyrant                                           |           2014 |          24297 |                 3 |             3 |               32 | Pax Abuddin                                                                                                     |             2 |           8.8 | Two Graves                                                                                                                   |              3 |            6.6 |
-| tt0366005      | Danny Phantom                                    |           2003 |          23882 |                 3 |             3 |               49 | The Ultimate Enemy                                                                                              |             2 |           9.3 | Livin' Large                                                                                                                 |              3 |            6.7 |
-| tt1842530      | Unforgettable                                    |           2011 |          23758 |                 4 |             4 |               61 | A Man in the Woods                                                                                              |             1 |           8.3 | Paranoid Android                                                                                                             |              4 |            6.5 |
-| tt4839610      | We Bare Bears                                    |           2014 |          23639 |                 4 |             4 |              139 | Yuri and the Bear                                                                                               |             2 |           9.6 | Ranger Norm                                                                                                                  |              4 |            6.3 |
-| tt7879820      | On My Block                                      |           2018 |          22742 |                 3 |             4 |               38 | Chapter Ten                                                                                                     |             1 |           8.9 | Chapter Twenty-Nine                                                                                                          |              4 |            7.3 |
-| tt3560084      | NCIS: New Orleans                                |           2014 |          22689 |                 7 |             7 |              155 | Sleeping with the Enemy                                                                                         |             2 |           8.4 | Operation Drano: Part 1                                                                                                      |              7 |            6.5 |
-| tt0491603      | H2O: Just Add Water                              |           2006 |          22493 |                 3 |             3 |               78 | Unfathomable                                                                                                    |             2 |           8.6 | Power Play                                                                                                                   |              3 |            7   |
-| tt0112167      | Sliders                                          |           1995 |          22402 |                 4 |             5 |               87 | Post Traumatic Slide Syndrome                                                                                   |             2 |           8.3 | The Unstuck Man                                                                                                              |              5 |            4.8 |
-| tt3830558      | Versailles                                       |           2015 |          20849 |                 3 |             3 |               30 | Bring the Garden Here                                                                                           |             1 |           8   | The Legacy                                                                                                                   |              3 |            6.9 |
-| tt0108783      | Gargoyles                                        |           1994 |          20662 |                 3 |             3 |               78 | The Mirror                                                                                                      |             2 |           8.5 | Broadway Goes to Hollywood                                                                                                   |              3 |            6.5 |
-| tt9900092      | Motherland: Fort Salem                           |           2020 |          20379 |                 3 |             3 |               30 | Irrevocable                                                                                                     |             2 |           8.9 | Revolution Part 2                                                                                                            |              3 |            7.5 |
-| tt1192169      | Ben 10: Alien Force                              |           2008 |          20044 |                 3 |             3 |               46 | War of the Worlds: Pt. 2                                                                                        |             2 |           9.2 | Fool's Gold                                                                                                                  |              3 |            6.2 |
-| tt0835434      | In Treatment                                     |           2008 |          19633 |                 4 |             4 |              130 | Sophie: Week Nine                                                                                               |             1 |           9.1 | Colin - Week 5                                                                                                               |              4 |            5.5 |
-| tt1513168      | Through the Wormhole                             |           2010 |          19546 |                 4 |             8 |               62 | The Riddle of Black Holes                                                                                       |             1 |           8.3 | Is Gun Crime a Virus?                                                                                                        |              8 |            6.6 |
-| tt2310212      | Mr Selfridge                                     |           2013 |          18173 |                 4 |             4 |               40 | Episode #2.10                                                                                                   |             2 |           8.6 | Episode #4.2                                                                                                                 |              4 |            7.4 |
-| tt1553644      | The Ricky Gervais Show                           |           2010 |          17844 |                 3 |             3 |               39 | Clive Warren                                                                                                    |             2 |           8.8 | Medicine                                                                                                                     |              3 |            7.7 |
-| tt3314218      | UnREAL                                           |           2015 |          17332 |                 3 |             4 |               38 | Friendly Fire                                                                                                   |             2 |           8.4 | Cold Call                                                                                                                    |              4 |            7.2 |
-| tt0131664      | The Angry Beavers                                |           1997 |          17281 |                 4 |             4 |               64 | The Day the World Got Really Screwed Up                                                                         |             2 |           8.5 | The Big Frog/Dag Con Carny                                                                                                   |              4 |            6.9 |
-| tt7414406      | All American                                     |           2018 |          17214 |                 8 |             8 |              132 | Coming Home                                                                                                     |             2 |           9   | Rebel Without a Pause                                                                                                        |              8 |            6.1 |
-| tt7772602      | In the Dark                                      |           2019 |          17052 |                 4 |             4 |               52 | The Last Dance                                                                                                  |             2 |           8.6 | Please Shine Down on Me                                                                                                      |              4 |            5.8 |
-| tt11043632     | Beastars                                         |           2019 |          16823 |                 3 |             3 |               48 | Unforgettable Sweetness                                                                                         |             2 |           8.9 | Interspecies Exchange                                                                                                        |              3 |            7   |
-| tt0098948      | Wings                                            |           1990 |          16518 |                 7 |             8 |              172 | Murder, She Roast                                                                                               |             2 |           8.6 | Raging Bull*&@!                                                                                                              |              8 |            6.5 |
-| tt1552112      | The Glades                                       |           2010 |          16268 |                 4 |             4 |               49 | Exposed                                                                                                         |             1 |           7.8 | Gallerinas                                                                                                                   |              4 |            7   |
-| tt1622696      | Ben 10: Ultimate Alien                           |           2010 |          16090 |                 3 |             3 |               52 | The Forge of Creation                                                                                           |             1 |           9.3 | The Mother of All Vreedles                                                                                                   |              3 |            5   |
-| tt11188682     | The Cleaning Lady                                |           2022 |          15545 |                 4 |             4 |               46 | At Long Last                                                                                                    |             2 |           7.9 | Wrecking Ball                                                                                                                |              4 |            6.6 |
-| tt0058805      | Get Smart                                        |           1965 |          15521 |                 5 |             5 |              138 | A Spy for a Spy                                                                                                 |             2 |           8.8 | Ice Station Siegfried                                                                                                        |              5 |            6.4 |
-| tt7588054      | Roswell, New Mexico                              |           2019 |          15462 |                 4 |             4 |               52 | Recovering the Satellites                                                                                       |             1 |           8.5 | Wild Wild West                                                                                                               |              4 |            6.2 |
-| tt0112111      | The Outer Limits                                 |           1995 |          15308 |                 7 |             7 |              152 | A Stitch in Time                                                                                                |             2 |           8.4 | Human Trials                                                                                                                 |              7 |            5.2 |
-| tt3597912      | The Royals                                       |           2015 |          15103 |                 4 |             4 |               40 | The Serpent That Did Sting Thy Father's Life                                                                    |             2 |           9   | With Mirth in Funeral and With Dirge in Marriage                                                                             |              4 |            7.2 |
-| tt2427220      | Crossing Lines                                   |           2013 |          14440 |                 3 |             3 |               34 | The Team: Part One                                                                                              |             2 |           8.3 | Lost and Found                                                                                                               |              3 |            7.1 |
-| tt3868848      | Stitchers                                        |           2015 |          14328 |                 3 |             3 |               31 | Full Stop                                                                                                       |             1 |           8.6 | The Gremlin and the Fixer                                                                                                    |              3 |            7   |
-| tt11828492     | Physical                                         |           2021 |          14307 |                 3 |             3 |               30 | Don't You Want to Get Better                                                                                    |             2 |           8.1 | Like a Prayer                                                                                                                |              3 |            6.6 |
-| tt0114327      | Sailor Moon                                      |           1995 |          13907 |                 4 |             4 |              160 | A Crystal Clear Destiny                                                                                         |             1 |           8.8 | Dream Believer                                                                                                               |              4 |            5.7 |
-| tt0115270      | Millennium                                       |           1996 |          13678 |                 3 |             3 |               67 | Somehow, Satan Got Behind Me                                                                                    |             2 |           8.8 | Human Essence                                                                                                                |              3 |            6.3 |
-| tt12063450     | To Your Eternity                                 |           2021 |          13525 |                 3 |             3 |               62 | Awakening                                                                                                       |             1 |           9.7 | Stay Here                                                                                                                    |              3 |            6.6 |
-| tt9113406      | Wu-Tang: An American Saga                        |           2019 |          13516 |                 3 |             3 |               30 | Protect Ya Neck                                                                                                 |             2 |           9.3 | Dirty Dancin'                                                                                                                |              3 |            5.5 |
-| tt0088634      | The Twilight Zone                                |           1985 |          13501 |                 3 |             3 |               65 | Examination Day/A Message from Charity                                                                          |             1 |           7.8 | The Crossing                                                                                                                 |              3 |            5.4 |
-| tt6112414      | Inside Edge                                      |           2017 |          13259 |                 3 |             3 |               30 | Switch Hit                                                                                                      |             2 |           8.9 | Test                                                                                                                         |              3 |            6.3 |
-| tt3846642      | The Girlfriend Experience                        |           2016 |          13108 |                 3 |             3 |               37 | Blindsided                                                                                                      |             1 |           8.2 | The Embrace                                                                                                                  |              3 |            5   |
-| tt0055662      | The Beverly Hillbillies                          |           1962 |          12683 |                 9 |             9 |              274 | Granny Versus the Weather Bureau                                                                                |             2 |           8.8 | The Palace of Clampett-San                                                                                                   |              9 |            5.8 |
-| tt0112197      | Timon & Pumbaa                                   |           1995 |          12594 |                 3 |             3 |               85 | Let's Serengeti Out of Here/Congo on Like This                                                                  |             1 |           7.6 | Timoncchio/Ghost Boosters                                                                                                    |              3 |            6.2 |
-| tt0096626      | The Kids in the Hall                             |           1988 |          11810 |                 5 |             5 |              111 | Episode #2.9                                                                                                    |             2 |           8.3 | Episode #5.3                                                                                                                 |              5 |            6.8 |
-| tt1213218      | Batman: The Brave and the Bold                   |           2008 |          11674 |                 3 |             3 |               65 | Chill of the Night!                                                                                             |             2 |           9   | Four-Star Spectacular!                                                                                                       |              3 |            6.3 |
-| tt4580372      | Merlí                                            |           2015 |          11478 |                 3 |             3 |               40 | Nietzsche                                                                                                       |             1 |           9   | Walter Benjamin                                                                                                              |              3 |            7   |
-| tt4343334      | For My Son                                       |           2015 |          11378 |                 3 |             3 |               82 | Episode #1.23                                                                                                   |             1 |           9.4 | Episode #3.18                                                                                                                |              3 |            6.6 |
-| tt8005374      | Explained                                        |           2018 |          10471 |                 3 |             3 |               44 | The Next Pandemic                                                                                               |             2 |           8.5 | Plastic Surgery                                                                                                              |              3 |            6.3 |
-| tt13567344     | Acapulco                                         |           2021 |          10361 |                 4 |             4 |               40 | Against All Odds                                                                                                |             2 |           8.9 | Rome, If You Want To                                                                                                         |              4 |            6.6 |
-| tt0108734      | The Critic                                       |           1994 |           9869 |                 3 |             3 |               33 | Siskel & Ebert & Jay & Alice                                                                                    |             2 |           8.6 | Sleepy Hollow, Pulp Fiction                                                                                                  |              3 |            5.9 |
-| tt0096560      | Coach                                            |           1989 |           9724 |                 9 |             9 |              199 | Homewreckers                                                                                                    |             2 |           9.1 | Isn't It Romantic?                                                                                                           |              9 |            6.7 |
-| tt2455546      | Avengers Assemble                                |           2013 |           9720 |                 5 |             5 |              127 | Widow's Run                                                                                                     |             2 |           8.3 | T'Challa Royale                                                                                                              |              5 |            5.9 |
-| tt0073965      | The Bionic Woman                                 |           1976 |           9357 |                 3 |             3 |               58 | Doomsday Is Tomorrow: Part 2                                                                                    |             2 |           8.6 | Max                                                                                                                          |              3 |            5.6 |
-| tt1545214      | Kung Fu Panda: Legends of Awesomeness            |           2011 |           9294 |                 3 |             3 |               78 | Enter the Dragon                                                                                                |             2 |           8.4 | Face Full of Fear                                                                                                            |              3 |            6.5 |
-| tt0475900      | Anthony Bourdain: No Reservations                |           2005 |           8994 |                 8 |             9 |              143 | Beirut                                                                                                          |             2 |           8.9 | Sex, Drugs and Rock & Roll                                                                                                   |              9 |            6.2 |
-| tt21105088     | Golden Boy                                       |           2022 |           8975 |                 3 |             3 |              101 | Episode #2.31                                                                                                   |             2 |           8.6 | Episode #3.1                                                                                                                 |              3 |            4.1 |
-| tt0112047      | Life with Louie                                  |           1994 |           8957 |                 3 |             3 |               39 | The Thank-You Note                                                                                              |             2 |           9.2 | The Making of a President                                                                                                    |              3 |            8.1 |
-| tt0092319      | Beauty and the Beast                             |           1987 |           8850 |                 3 |             3 |               55 | A Happy Life                                                                                                    |             1 |           9   | The Reckoning                                                                                                                |              3 |            6.5 |
-| tt0072582      | Welcome Back, Kotter                             |           1975 |           8546 |                 4 |             4 |               95 | Welcome Back (Pilot)                                                                                            |             1 |           7.7 | Beau's Jest                                                                                                                  |              4 |            5.7 |
-| tt2184065      | Almost Famous                                    |           2012 |           8417 |                 3 |             4 |               90 | 50. Bölüm                                                                                                       |             2 |           7.9 | 90. Bölüm                                                                                                                    |              4 |            4.8 |
-| tt0108756      | Due South                                        |           1994 |           8310 |                 4 |             4 |               67 | Victoria's Secret: Part 2                                                                                       |             1 |           9   | Say Amen                                                                                                                     |              4 |            7.1 |
-| tt3598030      | K.C. Undercover                                  |           2015 |           8306 |                 3 |             3 |               76 | Operation: Other Side Part 1                                                                                    |             1 |           8   | Deleted!                                                                                                                     |              3 |            5.6 |
-| tt2402061      | Murder in the First                              |           2014 |           8245 |                 3 |             3 |               32 | Down Time                                                                                                       |             2 |           8.3 | Kat's Meow                                                                                                                   |              3 |            7.2 |
-| tt1657505      | Necessary Roughness                              |           2011 |           8060 |                 3 |             3 |               38 | A Wing and a Player                                                                                             |             1 |           8.4 | V3 for Vendetta                                                                                                              |              3 |            5.4 |
-| tt2955402      | Velvet                                           |           2013 |           7746 |                 4 |             4 |               55 | Una boda y un funeral                                                                                           |             2 |           9.2 | En juego                                                                                                                     |              4 |            6.8 |
-| tt5640558      | Claws                                            |           2017 |           7714 |                 4 |             4 |               40 | Avalanche                                                                                                       |             1 |           8.6 | Chapter Ten: Mercy                                                                                                           |              4 |            6.9 |
-| tt0068067      | Emergency!                                       |           1972 |           7516 |                 6 |             7 |              131 | Virus                                                                                                           |             2 |           9   | Survival on Charter #220                                                                                                     |              7 |            6.5 |
-| tt0194624      | Strangers with Candy                             |           1999 |           7200 |                 3 |             3 |               31 | The Virgin Jerri                                                                                                |             2 |           8.5 | Trail of Tears                                                                                                               |              3 |            7.3 |
-| tt10431290     | Arifureta: From Commonplace to World's Strongest |           2019 |           7093 |                 3 |             3 |               45 | Betrayal                                                                                                        |             2 |           8.1 | Changing Heart                                                                                                               |              3 |            6.7 |
-| tt0759475      | 'Til Death                                       |           2006 |           7071 |                 3 |             4 |               81 | That's Ridiculous                                                                                               |             1 |           8.2 | The Wedding                                                                                                                  |              4 |            5.6 |
-| tt13444828     | 12 Words                                         |           2020 |           7037 |                 3 |             3 |               34 | Golub                                                                                                           |             1 |           9.4 | Lisice                                                                                                                       |              3 |            6.9 |
-| tt10329042     | All Rise                                         |           2019 |           7030 |                 3 |             3 |               58 | Dancing at Los Angeles                                                                                          |             1 |           8.4 | Lola Through the Looking Glass                                                                                               |              3 |            4.7 |
-| tt0098888      | Parker Lewis Can't Lose                          |           1990 |           6986 |                 3 |             3 |               73 | Saving Grace                                                                                                    |             1 |           8   | Flamingo Graffiti                                                                                                            |              3 |            6   |
-| tt1784141      | Time Goes By                                     |           2010 |           6962 |                 3 |             3 |              120 | Episode #1.38                                                                                                   |             1 |           8.5 | Episode #3.5                                                                                                                 |              3 |            6   |
-| tt0086787      | Punky Brewster                                   |           1984 |           6787 |                 4 |             4 |               88 | Cherie Lifesaver                                                                                                |             2 |           8.8 | The Nun's Story                                                                                                              |              4 |            6.5 |
-| tt14494938     | Fake Profile                                     |           2023 |           6747 |                 3 |             3 |               30 | Perder el control                                                                                               |             2 |           7.1 | Todo es fake                                                                                                                 |              3 |            3.2 |
-| tt13067118     | The Penthouse: War in Life                       |           2020 |           6426 |                 3 |             3 |               52 | Episode #2.12                                                                                                   |             2 |           8.3 | Episode #3.2                                                                                                                 |              3 |            6.1 |
-| tt0830900      | Saving Grace                                     |           2007 |           6221 |                 3 |             3 |               46 | Is There a Scarlet Letter on My Breast?                                                                         |             1 |           9   | So Help You God                                                                                                              |              3 |            6.1 |
-| tt1408430      | 30 for 30                                        |           2009 |           6188 |                 5 |             5 |              140 | Once Brothers                                                                                                   |             1 |           8.5 | No Scope: The Story of FaZe Clan                                                                                             |              5 |            5.2 |
-| tt0381733      | No One Could Live Here                           |           2003 |           6126 |                 5 |             5 |               91 | Érase una de miedo                                                                                              |             1 |           8.8 | Érase un anuncio                                                                                                             |              5 |            6.3 |
-| tt20603316     | Var Bunlar                                       |           2022 |           6125 |                 3 |             3 |               39 | Clara'nin Laneti                                                                                                |             2 |           8.8 | Her Sey Cakma                                                                                                                |              3 |            5.7 |
-| tt1788634      | The Boat                                         |           2011 |           5997 |                 3 |             3 |               44 | ¿Quién teme al lobo feroz?                                                                                      |             2 |           8.9 | La última bala                                                                                                               |              3 |            5   |
-| tt3147316      | Deadbeat                                         |           2014 |           5958 |                 3 |             3 |               36 | The Polaroid Flasher                                                                                            |             2 |           7.8 | Death List Three                                                                                                             |              3 |            6.4 |
-| tt0469009      | Turkish for Beginners                            |           2006 |           5891 |                 3 |             3 |               52 | Die, in der mich der Wolf kriegt                                                                                |             1 |           7.6 | Die, in der ich nicht Anne will, sondern Jette                                                                               |              3 |            6.2 |
-| tt0112186      | The Sylvester & Tweety Mysteries                 |           1995 |           5886 |                 3 |             5 |               52 | A Ticket to Crime                                                                                               |             1 |           8   | When Harry Met Salieri/The Early Woim Gets the Boid                                                                          |              5 |            6.3 |
-| tt0103512      | Picket Fences                                    |           1992 |           5763 |                 4 |             4 |               88 | Bad Moons Rising                                                                                                |             1 |           8.6 | Bottled                                                                                                                      |              4 |            6.8 |
-| tt1711386      | Dag                                              |           2010 |           5673 |                 4 |             4 |               40 | Det er en sprekk i alle ting, der livet kommer inn                                                              |             2 |           8.4 | Kilt, Infidelity and JFK                                                                                                     |              4 |            7.1 |
-| tt0111932      | Cybill                                           |           1995 |           5621 |                 4 |             4 |               87 | Cybill with an 'S'                                                                                              |             2 |           8.4 | The Golden Years                                                                                                             |              4 |            6.8 |
-| tt1551948      | Dance Academy                                    |           2010 |           5526 |                 3 |             3 |               65 | The Prix De Fonteyn                                                                                             |             2 |           9.4 | N'Fektd                                                                                                                      |              3 |            7.6 |
-| tt1478022      | Genis Aile                                       |           2009 |           5445 |                 3 |             3 |              108 | 3. Bölüm                                                                                                        |             1 |           8.3 | 102. Bölüm                                                                                                                   |              3 |            5.5 |
-| tt1571313      | Pair of Kings                                    |           2010 |           5430 |                 3 |             3 |               69 | The Evil King                                                                                                   |             2 |           8.8 | The New King, Part 1: Destiny's Child                                                                                        |              3 |            6.2 |
-| tt6942048      | The Oath                                         |           2017 |           5423 |                 3 |             3 |               84 | Ya Yasarsin, Ya Ölürsün!                                                                                        |             2 |           8.7 | Yeni Hikaye                                                                                                                  |              3 |            6.8 |
-| tt9721776      | Inconstant Love                                  |           2019 |           5402 |                 3 |             3 |               81 | Episode #2.31                                                                                                   |             2 |           9.8 | 66.Bölüm                                                                                                                     |              3 |            6.8 |
-| tt3638488      | Bedrag                                           |           2016 |           5314 |                 3 |             3 |               30 | Episode #1.9                                                                                                    |             1 |           8.1 | Episode #3.2                                                                                                                 |              3 |            7.4 |
-| tt1826071      | Adini Feriha Koydum                              |           2011 |           5126 |                 3 |             3 |               80 | Season Finale                                                                                                   |             1 |           8.1 | Emir'in Yolu                                                                                                                 |              3 |            4.6 |
-| tt0366025      | Hope & Faith                                     |           2003 |           5115 |                 3 |             3 |               74 | Unaired Pilot                                                                                                   |             1 |           8.5 | Sex, Lies and Faith                                                                                                          |              3 |            6.4 |
-| tt0057752      | Gomer Pyle: USMC                                 |           1964 |           5019 |                 5 |             5 |              150 | Gomer Minds His Sergeant's Car                                                                                  |             2 |           8.8 | The Wild Bull Returns                                                                                                        |              5 |            6.1 |
-| tt0111910      | Caroline in the City                             |           1995 |           4932 |                 4 |             4 |               97 | Caroline and the Ex-Wife                                                                                        |             1 |           8   | Caroline and the Bar Mitzvah                                                                                                 |              4 |            5.9 |
-| tt0856757      | Leaf Cast                                        |           2006 |           4868 |                 5 |             5 |              174 | Bölüm 38                                                                                                        |             1 |           8.4 | Bölüm 162                                                                                                                    |              5 |            2.6 |
-| tt0078569      | Benson                                           |           1979 |           4856 |                 7 |             7 |              158 | No Sad Songs                                                                                                    |             2 |           9   | Last Man on Earth                                                                                                            |              7 |            6   |
-| tt0092410      | My Two Dads                                      |           1987 |           4841 |                 3 |             3 |               60 | 'Tis the Season                                                                                                 |             1 |           8.9 | I'm Dreaming of a Holiday Episode                                                                                            |              3 |            7.5 |
-| tt1725902      | Fish Hooks                                       |           2010 |           4840 |                 3 |             3 |              100 | Bea Becomes an Adult Fish                                                                                       |             1 |           9   | Assignment: Babies                                                                                                           |              3 |            5.3 |
-| tt8129006      | Central Park                                     |           2020 |           4806 |                 3 |             3 |               39 | The Shadow                                                                                                      |             2 |           8.9 | The Puffs Go Poof                                                                                                            |              3 |            6.5 |
-| tt0074071      | What's Happening!!                               |           1976 |           4796 |                 3 |             3 |               65 | The Hospital Stay                                                                                               |             1 |           8.6 | The Last Page                                                                                                                |              3 |            5.8 |
-| tt0061301      | Spider-Man                                       |           1967 |           4792 |                 3 |             3 |               52 | The Origin of Spiderman                                                                                         |             2 |           7.5 | Rollarama                                                                                                                    |              3 |            4.9 |
-| tt6951546      | Animaniacs                                       |           2020 |           4689 |                 3 |             3 |               36 | Rug of War/Run Pinky Run/The Hamburg Tickler                                                                    |             2 |           8.2 | International Mouse of Mystery/Aliens Resurrected/Joe/The Stickening/Slappy's Return/Everyday Safety: Giant Adirondack Chair |              3 |            7.1 |
-| tt0182621      | The PJs                                          |           1999 |           4481 |                 3 |             3 |               43 | How the Super Stoled Christmas                                                                                  |             1 |           8.3 | Clip Show                                                                                                                    |              3 |            6.1 |
-| tt2782710      | Vice                                             |           2013 |           4466 |                 6 |             6 |              120 | Basketball Diplomacy                                                                                            |             1 |           8.8 | Voodoo Wrestling & Big Placebo                                                                                               |              6 |            6.7 |
-| tt6311972      | Raven's Home                                     |           2017 |           4404 |                 6 |             6 |              123 | Vending the Rules                                                                                               |             1 |           8.7 | Ain't That a Sidekick in the Head                                                                                            |              6 |            5.9 |
-| tt0051283      | The Huckleberry Hound Show                       |           1958 |           4362 |                 4 |             4 |               70 | Sheriff Huckleberry/Pistol Packin' Pirate/Foxy Hound-Dog                                                        |             1 |           7.8 | Guesting Games                                                                                                               |              4 |            6.5 |
-| tt0062601      | Rowan & Martin's Laugh-In                        |           1967 |           4309 |                 6 |             6 |              141 | Barbara Feldon, Sonny Bono, Cher, Pat Morita, Paul Winchell, Anissa Jones, Jerry Lewis, Dinah Shore, John Wayne |             1 |           8.2 | Robert Goulet                                                                                                                |              6 |            6.5 |
-| tt0426738      | Laguna Beach: The Real Orange County             |           2004 |           4286 |                 3 |             3 |               44 | I Saw You Kiss Her                                                                                              |             2 |           7.1 | Only in Cabo                                                                                                                 |              3 |            4.3 |
-| tt0056780      | Petticoat Junction                               |           1963 |           4247 |                 7 |             7 |              222 | Is There a Doctor in the Roundhouse?                                                                            |             1 |           8   | Susan B. Anthony, I Love You                                                                                                 |              7 |            5.8 |
-| tt0877105      | Galactik Football                                |           2006 |           4218 |                 3 |             3 |               78 | The Cup                                                                                                         |             1 |           8.7 | Stars in Danger                                                                                                              |              3 |            6.8 |
-| tt0115221      | The Jamie Foxx Show                              |           1996 |           4185 |                 5 |             5 |              100 | Traffic School Daze                                                                                             |             2 |           9.1 | East Side Story                                                                                                              |              5 |            6.2 |
-| tt6015808      | Doctor Doctor                                    |           2016 |           4123 |                 4 |             5 |               48 | Say Sayonara                                                                                                    |             1 |           8.9 | The Things We Do For Love                                                                                                    |              5 |            6.9 |
-| tt2025899      | Dicte: Crime Reporter                            |           2013 |           4104 |                 3 |             3 |               30 | Ret og Pligt - del 2                                                                                            |             2 |           7.6 | Afhængighedens Pris - del 1                                                                                                  |              3 |            6.5 |
-| tt0286347      | Braceface                                        |           2001 |           4097 |                 3 |             3 |               79 | The Pickford Project                                                                                            |             1 |           8.3 | Busted                                                                                                                       |              3 |            5.1 |
-| tt1068912      | Ice Road Truckers                                |           2007 |           4057 |                11 |            12 |              153 | Unaired Pilot                                                                                                   |             1 |           9   | Enemy Roads                                                                                                                  |             12 |            5.8 |
-| tt0353115      | ¡Mucha Lucha!                                    |           2002 |           4020 |                 3 |             3 |               52 | The Collector                                                                                                   |             2 |           8.6 | Mars Madness/Fears of a Clown                                                                                                |              3 |            4.8 |
-| tt4176370      | Guardians of the Galaxy                          |           2015 |           4010 |                 3 |             3 |               79 | Welcome Back                                                                                                    |             1 |           7.8 | Fame                                                                                                                         |              3 |            6   |
-| tt7689460      | Our Cartoon President                            |           2018 |           4006 |                 3 |             3 |               46 | State Dinner                                                                                                    |             1 |           6.4 | Party Unity                                                                                                                  |              3 |            4.5 |
-| tt0286336      | The Animals of Farthing Wood                     |           1993 |           3969 |                 3 |             3 |               39 | Friends in Need                                                                                                 |             1 |           9   | A Bigger Oink                                                                                                                |              3 |            7.5 |
-| tt0364843      | Most Extreme Elimination Challenge               |           2003 |           3959 |                 5 |             5 |               81 | Former Olympians                                                                                                |             2 |           9.1 | Video Game Attention Deficit Disorder Awards                                                                                 |              5 |            5.9 |
-| tt0071005      | Land of the Lost                                 |           1974 |           3883 |                 3 |             3 |               43 | The Stranger                                                                                                    |             1 |           8.3 | Abominable Snowman                                                                                                           |              3 |            5.9 |
-| tt2078690      | Brain Games                                      |           2011 |           3778 |                 4 |             8 |               67 | Pay Attention!                                                                                                  |             1 |           8.1 | Ted Danson: Fact or Fiction                                                                                                  |              8 |            5.2 |
-| tt0374419      | Martin Mystery                                   |           2003 |           3697 |                 3 |             3 |               66 | They Came from the Gateway: Part 2                                                                              |             2 |           9.1 | Journey Into Terrorland                                                                                                      |              3 |            6   |
-| tt0088476      | Alfred Hitchcock Presents                        |           1985 |           3696 |                 4 |             4 |               77 | Final Escape                                                                                                    |             1 |           8   | Night Creatures                                                                                                              |              4 |            5.1 |
-| tt1674928      | Beyblade: Metal Fusion                           |           2009 |           3610 |                 3 |             3 |              144 | The Dragon Emperor Descends                                                                                     |             2 |           9.8 | Diablo Nemesis: Part 2                                                                                                       |              3 |            7.7 |
-| tt0086789      | Riptide                                          |           1984 |           3606 |                 3 |             3 |               56 | Be True to Your School                                                                                          |             2 |           8.1 | The Play's the Thing                                                                                                         |              3 |            5.9 |
-| tt6881870      | Frankie Drake Mysteries                          |           2017 |           3603 |                 4 |             4 |               41 | Once Burnt Twice Spied                                                                                          |             1 |           8   | A Family Affair                                                                                                              |              4 |            6.9 |
-| tt0085029      | Hardcastle and McCormick                         |           1983 |           3576 |                 3 |             3 |               67 | The Homecoming: Part 2                                                                                          |             1 |           8.2 | In the Eye of the Beholder                                                                                                   |              3 |            6.6 |
-| tt6462806      | Bride of Istanbul                                |           2017 |           3571 |                 3 |             3 |               87 | Season Finale                                                                                                   |             1 |           8.5 | 55. Bolum                                                                                                                    |              3 |            4.7 |
-| tt0052522      | The Untouchables                                 |           1959 |           3514 |                 4 |             4 |              119 | The Rusty Heller Story                                                                                          |             2 |           8.5 | The Jazz Man                                                                                                                 |              4 |            6.8 |
-| tt0056775      | My Favorite Martian                              |           1963 |           3498 |                 3 |             3 |              107 | We Love You, Miss Pringle                                                                                       |             2 |           8.2 | Bottled Martian                                                                                                              |              3 |            6.4 |
-| tt1616295      | Kaygisizlar                                      |           1994 |           3494 |                 3 |             4 |              120 | Episode #2.8                                                                                                    |             2 |           7.7 | Episode #4.2                                                                                                                 |              4 |            4.5 |
-| tt0103417      | Forever Knight                                   |           1992 |           3465 |                 3 |             3 |               70 | Close Call                                                                                                      |             2 |           9.1 | Blackwing                                                                                                                    |              3 |            6.4 |
-| tt0329934      | Sue Thomas: F.B.Eye                              |           2002 |           3460 |                 3 |             3 |               56 | The Newlywed Game: Part 1                                                                                       |             2 |           9   | Fraternity                                                                                                                   |              3 |            7.1 |
-| tt18396952     | The Ultimatum: Marry or Move On                  |           2022 |           3447 |                 4 |             4 |               40 | New Bed, New Partner                                                                                            |             1 |           7.1 | Ultimatum Day                                                                                                                |              4 |            4.1 |
-| tt0108876      | New York Undercover                              |           1994 |           3408 |                 4 |             4 |               89 | Catman Comes Back                                                                                               |             1 |           8.9 | The Troubles                                                                                                                 |              4 |            7.1 |
-| tt0092484      | Wiseguy                                          |           1987 |           3395 |                 3 |             4 |               74 | No One Gets Out of Here Alive                                                                                   |             1 |           8.8 | Dead Right                                                                                                                   |              4 |            6.4 |
-| tt3656076      | Fizruk                                           |           2014 |           3336 |                 4 |             4 |               77 | Episode 11                                                                                                      |             1 |           8.1 | Episode 8                                                                                                                    |              4 |            5.3 |
-| tt5515212      | Big Hero 6: The Series                           |           2017 |           3277 |                 3 |             3 |               56 | Countdown to Catastrophe I/II/III                                                                               |             1 |           8.8 | Krei-oke Night/The Mascot Upshot                                                                                             |              3 |            6.2 |
-| tt0483971      | Fifty Fifty                                      |           2005 |           3264 |                 3 |             3 |               81 | Episode #2.1                                                                                                    |             2 |           9.3 | Episode #3.4                                                                                                                 |              3 |            6.8 |
-| tt0080299      | Too Close for Comfort                            |           1980 |           3185 |                 6 |             6 |              129 | A Friend in Need                                                                                                |             1 |           8   | Educating Lisa                                                                                                               |              6 |            5.2 |
-| tt2368645      | Hit the Floor                                    |           2013 |           3053 |                 3 |             4 |               41 | Keep Away                                                                                                       |             1 |           8.5 | Bad Blood                                                                                                                    |              4 |            5.5 |
-| tt0235137      | Son of the Beach                                 |           2000 |           3053 |                 3 |             3 |               42 | Mario Putzo's 'The Last Dong'                                                                                   |             1 |           7.6 | The Gay Team                                                                                                                 |              3 |            6.1 |
-| tt12768740     | The Pink Panther                                 |           1969 |           3028 |                 3 |             4 |              124 | Pink Blue Plate                                                                                                 |             2 |           8.4 | Spark Plug Pink                                                                                                              |              4 |            6   |
-| tt0061263      | The High Chaparral                               |           1967 |           2950 |                 4 |             4 |               97 | Ten Little Indians                                                                                              |             2 |           8.8 | The Badge                                                                                                                    |              4 |            6.8 |
-| tt6392930      | Swar Shuaib                                      |           2014 |           2950 |                 3 |             3 |               36 | Rumors                                                                                                          |             2 |           9.5 | Anonymous Information                                                                                                        |              3 |            5.2 |
-| tt0101115      | Herman's Head                                    |           1991 |           2906 |                 3 |             3 |               71 | Untitled Girlfriend Project                                                                                     |             2 |           8.5 | Over Herman's Head                                                                                                           |              3 |            6.6 |
-| tt0101069      | The Commish                                      |           1991 |           2884 |                 4 |             5 |               92 | The Witches of Eastbridge                                                                                       |             2 |           8.4 | In the Shadows of the Gallows                                                                                                |              5 |            7.1 |
-| tt2761354      | Nowhere Boys                                     |           2013 |           2847 |                 4 |             4 |               52 | Episode #2.13                                                                                                   |             2 |           8.8 | Battle for Negative Space: Secrets, Lies and Parasites                                                                       |              4 |            5.9 |
-| tt0229141      | Little Bill                                      |           1999 |           2836 |                 3 |             4 |                3 | The Ring Bear/Miss Murray's Wedding                                                                             |             2 |           9   | Same Moon, Same Sun, Same Star/All Together Now                                                                              |              4 |            8.4 |
-| tt3231022      | Survivor's Remorse                               |           2014 |           2793 |                 3 |             4 |               36 | The Decisions                                                                                                   |             1 |           8.7 | Answers and Questions                                                                                                        |              4 |            5.8 |
-| tt0315081      | Tripping the Rift                                |           2004 |           2781 |                 3 |             3 |               39 | You Wanna Put That Where?                                                                                       |             2 |           7.5 | The Son Also Rises                                                                                                           |              3 |            5.4 |
-| tt13550498     | My Siblings                                      |           2021 |           2766 |                 4 |             4 |              133 | 8. Bolum                                                                                                        |             1 |           8.3 | Episode #4.29                                                                                                                |              4 |            4.6 |
-| tt0043194      | Dragnet                                          |           1951 |           2686 |                 8 |             8 |              109 | The Big Safe                                                                                                    |             2 |           9   | The Big Oskar                                                                                                                |              8 |            6.5 |
-| tt5189554      | Soy Luna                                         |           2016 |           2680 |                 4 |             4 |              232 | La final de la Rodafest en México, sobre ruedas (Parte 2)                                                       |             2 |           9.1 | Alas en los pies y un corazón expectante                                                                                     |              4 |            2.8 |
-| tt0066651      | The Electric Company                             |           1971 |           2658 |                 6 |             6 |               10 | 150                                                                                                             |             2 |           8.8 | 79B                                                                                                                          |              6 |            6.8 |
-| tt0167739      | Upright Citizens Brigade                         |           1998 |           2654 |                 3 |             3 |               30 | Spaghetti Jesus                                                                                                 |             2 |           9.3 | Music                                                                                                                        |              3 |            7.2 |
-| tt0112166      | The Slayers                                      |           1995 |           2613 |                 5 |             5 |              104 | They're Talking About a Girl Named Zelgadis?!                                                                   |             2 |           8.8 | Voice: Tsubo no nakami wa nandesuka?                                                                                         |              5 |            6.8 |
-| tt31012986     | Bahar                                            |           2024 |           2471 |                 3 |             3 |               64 | Episode #2.21                                                                                                   |             2 |           7.5 | Episode #3.10                                                                                                                |              3 |            4.6 |
-| tt2073664      | Sullivan & Son                                   |           2012 |           2372 |                 3 |             3 |               33 | Acceptance                                                                                                      |             2 |           8.2 | Sexual Healing                                                                                                               |              3 |            5.5 |
-| tt5544138      | The Blood Pact                                   |           2017 |           2315 |                 3 |             4 |               33 | Naar Hartelust                                                                                                  |             2 |           8.7 | Gelijk oversteken                                                                                                            |              4 |            6.9 |
-| tt1796154      | Papiny dochki                                    |           2007 |           2274 |                20 |            20 |              259 | Episode #2.18                                                                                                   |             2 |           8.5 | Episode #20.2                                                                                                                |             20 |            4.6 |
-| tt1949650      | Best of Luck Nikki                               |           2011 |           2269 |                 4 |             4 |              106 | Special No. 1 Happy Diwali!                                                                                     |             1 |           9.8 | Avatar's Aavishkaar Gone                                                                                                     |              4 |            8.2 |
-| tt14852960     | Lopez vs. Lopez                                  |           2022 |           2265 |                 3 |             3 |               45 | Lopez vs. Cheating                                                                                              |             1 |           8.4 | Lopez vs. the Roast of George Lopez                                                                                          |              3 |            6.8 |
-| tt0053534      | Route 66                                         |           1960 |           2251 |                 4 |             4 |              116 | Goodnight Sweet Blues                                                                                           |             2 |           9   | Come Home Greta Inger Gruenschaffen                                                                                          |              4 |            5.5 |
-| tt0862622      | Selena                                           |           2006 |           2218 |                 3 |             3 |              104 | Episode #1.14                                                                                                   |             1 |           8.4 | Episode #3.1                                                                                                                 |              3 |            5.3 |
-| tt0108885      | Ocean Girl                                       |           1994 |           2135 |                 4 |             4 |               78 | Tough Decision                                                                                                  |             1 |           9.5 | The Snake Bite                                                                                                               |              4 |            5.9 |
-| tt8560918      | The Queen of Flow                                |           2018 |           2120 |                 3 |             3 |              237 | Episode #1.76                                                                                                   |             1 |           9.8 | Episode #3.64                                                                                                                |              3 |            1.1 |
-| tt0376364      | 31 Minutes                                       |           2002 |           2102 |                 4 |             4 |               70 | 31 minutos educativio                                                                                           |             2 |           9.6 | Bebé monstruo                                                                                                                |              4 |            6.5 |
-| tt14088994     | All American: Homecoming                         |           2022 |           2062 |                 3 |             3 |               41 | Family Affair                                                                                                   |             1 |           8.6 | Survivor                                                                                                                     |              3 |            6.2 |
-| tt1830924      | Almost Naked Animals                             |           2011 |           2009 |                 3 |             3 |               52 | Stinkdog/Doll Pox                                                                                               |             1 |           7.6 | These Sleeps Were Made for Walkin'/The Best Friends Synchronized Dance, Ice Sculpting, Costume & Explosions Competition      |              3 |            5   |
-| tt4075038      | Broken Pieces                                    |           2014 |           1991 |                 3 |             3 |               97 | Episode #2.34                                                                                                   |             2 |           9.2 | Final                                                                                                                        |              3 |            6.2 |
-| tt12222224     | The Choice                                       |           2020 |           1972 |                 3 |             3 |               90 | Episode #1.28                                                                                                   |             1 |           9.6 | The Egyptian Army                                                                                                            |              3 |            6   |
-| tt0159208      | City Hunter                                      |           1987 |           1962 |                 4 |             4 |              140 | The Deadliest Enemy: Ryo and Kaori's Final Match - Part 2                                                       |             1 |           8.4 | Fear! Shinjuku Ghost Story!! The Wandering Soul of a Beautiful Woman                                                         |              4 |            5.8 |
-| tt1799834      | Fugget About It                                  |           2012 |           1961 |                 3 |             3 |               47 | Unaired Pilot                                                                                                   |             1 |           8.7 | Horse Springs Paternal                                                                                                       |              3 |            6.9 |
-| tt0051301      | Peter Gunn                                       |           1958 |           1960 |                 3 |             3 |              114 | Love Me to Death                                                                                                |             1 |           8.3 | Voodoo                                                                                                                       |              3 |            6.6 |
-| tt0262168      | Maggie and the Ferocious Beast                   |           1998 |           1941 |                 3 |             3 |                2 | My One and Only Box/Spot the Spot/Recipe for Trouble                                                            |             1 |           7.3 | Maggie's Song/The Buffle-headed Booby/Hamilton and the Bee                                                                   |              3 |            6.2 |
-| tt14721554     | Below Deck Down Under                            |           2022 |           1937 |                 4 |             4 |               70 | The Turnover Day                                                                                                |             2 |           8.5 | The Boil Over                                                                                                                |              4 |            5.7 |
-| tt0122837      | Tales from the Cryptkeeper                       |           1993 |           1933 |                 3 |             3 |               39 | Hunted                                                                                                          |             2 |           7.9 | Competitive Spirit                                                                                                           |              3 |            5.6 |
-| tt0415313      | A White Ship                                     |           2006 |           1916 |                 6 |             6 |               90 | Episode #1.24                                                                                                   |             1 |           8.8 | Episode #6.2                                                                                                                 |              6 |            5.2 |
-| tt0108947      | Svensson Svensson                                |           1994 |           1901 |                 4 |             4 |               50 | God jul                                                                                                         |             1 |           8.6 | Historien om ett brott                                                                                                       |              4 |            5.8 |
-| tt1234506      | Fred                                             |           2008 |           1897 |                 3 |             5 |               45 | Fred Goes Swimming                                                                                              |             1 |           5.4 | A message from Yuksung Corporation                                                                                           |              5 |            1.6 |
-| tt0191715      | PB&J Otter                                       |           1998 |           1895 |                 3 |             3 |               19 | Tub O' Butter/El Dorado, Seat of Gold                                                                           |             2 |           9.6 | Aunt Nanner's Special Place/Munchy's Sinking Feeling                                                                         |              3 |            5.6 |
-| tt7150060      | Find Me in Paris                                 |           2018 |           1885 |                 3 |             3 |               78 | Going Home                                                                                                      |             2 |           9.2 | Video Undercover                                                                                                             |              3 |            6.1 |
-| tt0092469      | The Tracey Ullman Show                           |           1987 |           1871 |                 4 |             4 |               22 | Episode #1.12                                                                                                   |             1 |           9   | The Gate                                                                                                                     |              4 |            5.8 |
-| tt0098790      | Evening Shade                                    |           1990 |           1863 |                 4 |             4 |               97 | The Perfect Birthday Party, Sort Of                                                                             |             2 |           8.1 | Paint the Town Nude                                                                                                          |              4 |            5.8 |
-| tt0075579      | Secret Army                                      |           1977 |           1862 |                 3 |             3 |               43 | Trapped                                                                                                         |             2 |           8.8 | What Did You Do in the War, Daddy?                                                                                           |              3 |            4.2 |
-| tt0125622      | Honey, I Shrunk the Kids: The TV Show            |           1997 |           1862 |                 3 |             3 |               66 | Honey, I Shrunk the Science Dude                                                                                |             1 |           7.5 | Honey, You're Driving Me Like Crazy                                                                                          |              3 |            2.5 |
-| tt11384796     | Kalkanski krugovi                                |           2021 |           1855 |                 3 |             3 |               30 | Episode #2.10                                                                                                   |             2 |           6.9 | Episode #3.10                                                                                                                |              3 |            3.9 |
-| tt6859260      | The King's Avatar                                |           2017 |           1852 |                 3 |             3 |               41 | Episode #2.12                                                                                                   |             2 |           7.7 | Episode #3.11                                                                                                                |              3 |            6   |
-| tt1558182      | Call Me Fitz                                     |           2010 |           1848 |                 4 |             4 |               48 | Going Down Syndrome                                                                                             |             1 |           7.8 | Alice Doesn't Live Here, Anymore                                                                                             |              4 |            5.5 |
-| tt0434699      | Love, Habit, Panic                               |           2005 |           1846 |                 3 |             3 |               58 | Akvarelisti,Figuralisti i Portretisti                                                                           |             1 |           9.2 | Dragoljub                                                                                                                    |              3 |            7.9 |
-| tt7369974      | Step Up: High Water                              |           2018 |           1814 |                 3 |             3 |               30 | Dance Craze                                                                                                     |             1 |           8.7 | Kryptonite                                                                                                                   |              3 |            6.7 |
-| tt0078562      | Archie Bunker's Place                            |           1979 |           1809 |                 4 |             4 |               97 | Archie Alone: Part 2                                                                                            |             2 |           9.3 | Barney Gets Laid Off                                                                                                         |              4 |            6.4 |
-| tt6407712      | Norm Macdonald Live                              |           2013 |           1800 |                 3 |             3 |               39 | Super Dave                                                                                                      |             1 |           9.8 | Caitlyn Jenner                                                                                                               |              3 |            5.1 |
-| tt1349600      | The Little Murders of Agatha Christie            |           2009 |           1786 |                 3 |             3 |               48 | Meurtres en solde                                                                                               |             2 |           8.6 | Le vallon                                                                                                                    |              3 |            6.4 |
-| tt3487478      | Smeris                                           |           2014 |           1756 |                 4 |             5 |               43 | Daarheen leidt de weg                                                                                           |             2 |           9   | Koud Kunstje                                                                                                                 |              5 |            6.7 |
-| tt0050022      | The Gumby Show                                   |           1956 |           1733 |                 3 |             3 |               51 | The Little Lost Pony                                                                                            |             1 |           8.1 | Point of Honor                                                                                                               |              3 |            1.7 |
-| tt0456029      | Blue Water High                                  |           2005 |           1724 |                 3 |             3 |               78 | A Life on the Line                                                                                              |             1 |           8.5 | Episode #3.13                                                                                                                |              3 |            5.8 |
-| tt4264096      | Those Who Can't                                  |           2016 |           1679 |                 3 |             3 |               35 | 8 Mile High                                                                                                     |             2 |           8.3 | Escapegoats                                                                                                                  |              3 |            6.9 |
-| tt0057793      | 12 O'Clock High                                  |           1964 |           1678 |                 3 |             3 |               78 | Interlude                                                                                                       |             1 |           8.7 | Six Feet Under                                                                                                               |              3 |            6.7 |
-| tt1747894      | You Know What's Bullshit                         |           2007 |           1677 |                 3 |             3 |               51 | DVDs                                                                                                            |             1 |           8.2 | Micro SD Cards                                                                                                               |              3 |            5.1 |
-| tt2662656      | Made in Iran                                     |           2011 |           1645 |                 3 |             3 |               61 | Episode #1.1                                                                                                    |             1 |           7.6 | Episode #3.4                                                                                                                 |              3 |            3.6 |
-| tt11318332     | Bachelor Point                                   |           2018 |           1641 |                 5 |             5 |              213 | Drunk                                                                                                           |             1 |           9.5 | Episode #5.6                                                                                                                 |              5 |            4.9 |
-| tt0928099      | Nodame Cantabile                                 |           2007 |           1600 |                 3 |             3 |               45 | Lesson 11                                                                                                       |             1 |           8.3 | Lesson 1                                                                                                                     |              3 |            6.6 |
-| tt10738442     | Children Ruin Everything                         |           2022 |           1594 |                 3 |             4 |               50 | Road Trips                                                                                                      |             1 |           6.8 | Growth                                                                                                                       |              4 |            5.6 |
-| tt7552590      | At Home with Amy Sedaris                         |           2017 |           1583 |                 3 |             3 |               30 | Teenagers                                                                                                       |             2 |           8.9 | Inspiration                                                                                                                  |              3 |            7.5 |
-| tt1563280      | Disappeared                                      |           2009 |           1565 |                10 |            11 |              143 | No Exit                                                                                                         |             2 |           8.6 | Lost in Her Secrets                                                                                                          |             11 |            5.2 |
-| tt11400108     | The Heart                                        |           2019 |           1548 |                 3 |             3 |               40 | Episode #1.1                                                                                                    |             1 |           3.3 | Episode #3.1                                                                                                                 |              3 |            1.6 |
-| tt6966158      | Larva                                            |           2011 |           1537 |                 4 |             4 |              271 | Episode #2.33                                                                                                   |             2 |           9.6 | Episode #4.5                                                                                                                 |              4 |            4.8 |
-| tt0262972      | Mona the Vampire                                 |           1999 |           1505 |                 4 |             4 |               34 | Attack of the Living Scarecrow/The Robot Babysitter                                                             |             1 |           7.5 | Gotto Robotto/The Laser Wizard                                                                                               |              4 |            3.8 |
-| tt3012598      | Angry Birds Toons                                |           2013 |           1493 |                 3 |             3 |              104 | The Miracle of Life                                                                                             |             2 |           8.2 | Photochucked                                                                                                                 |              3 |            6.1 |
-| tt23791028     | Kan Çiçekleri                                    |           2022 |           1486 |                 3 |             3 |               82 | Episode #1.73                                                                                                   |             1 |          10   | Episode #3.1                                                                                                                 |              3 |            7.4 |
-| tt1122725      | Ghost Hunters International                      |           2008 |           1460 |                 3 |             3 |               60 | Castle of the Damned                                                                                            |             1 |           7.8 | Sacrificed Mayan Spirits: Belize and France                                                                                  |              3 |            3.6 |
-| tt5895884      | World of Dance                                   |           2017 |           1457 |                 4 |             4 |               49 | The Duels 1                                                                                                     |             2 |           9   | The Qualifiers 1                                                                                                             |              4 |            6.6 |
-| tt0455295      | Zatch Bell!                                      |           2003 |           1435 |                 3 |             3 |              144 | A Kind Mamodo, Kolulu                                                                                           |             1 |           9.6 | It Was Seen? Oyoyo~ Prospering Momon. Tio's Gigantic Explosion!                                                              |              3 |            6.4 |
-| tt12872884     | An Anatolian Tale                                |           2020 |           1431 |                 7 |             7 |               60 | Gidenler, Gelenler, Kalanlar...                                                                                 |             2 |           9.2 | Zamana Karsi                                                                                                                 |              7 |            3.4 |
-| tt2735484      | Black Rose                                       |           2013 |           1431 |                 4 |             4 |              125 | Episode #2.12                                                                                                   |             2 |           8   | Episode #4.2                                                                                                                 |              4 |            6.1 |
-| tt3869500      | Tiny House Nation                                |           2014 |           1428 |                 4 |             5 |               33 | 350 Sq. Ft. Outdoor Adventure House                                                                             |             2 |           8.9 | Going Tiny to Make Things Right                                                                                              |              5 |            4   |
-| tt2341806      | To Love-Ru - Darkness                            |           2012 |           1414 |                 3 |             3 |               36 | Bright future                                                                                                   |             2 |           8.5 | O.V.A 1                                                                                                                      |              3 |            7.3 |
-| tt0106039      | The John Larroquette Show                        |           1993 |           1408 |                 4 |             4 |               78 | Pilot                                                                                                           |             1 |           8.3 | Isosceles Love Triangle                                                                                                      |              4 |            5.6 |
-| tt8439812      | Asouf                                            |           2018 |           1377 |                 3 |             3 |               73 | Episode #1.16                                                                                                   |             1 |           9.7 | Episode #3.15                                                                                                                |              3 |            4.3 |
-| tt7180852      | Estoy vivo                                       |           2017 |           1357 |                 4 |             4 |               52 | Episode #2.13                                                                                                   |             2 |           8.3 | Episode #4.13                                                                                                                |              4 |            6.1 |
-| tt0278876      | The Saddle Club                                  |           2001 |           1286 |                 3 |             3 |               21 | Over the Bit                                                                                                    |             1 |           9.4 | Seeing Is Believing                                                                                                          |              3 |            7   |
-| tt1767256      | Winners & Losers                                 |           2011 |           1283 |                 5 |             5 |               55 | What Doesn't Kill You...                                                                                        |             1 |           9.3 | Cold Hard Bitch                                                                                                              |              5 |            6.4 |
-| tt0462133      | Seconds from Disaster                            |           2004 |           1282 |                 4 |             7 |               69 | Collision on the Runway                                                                                         |             1 |           8.3 | Chopper Down                                                                                                                 |              7 |            6   |
-| tt11004134     | Ghostwriter                                      |           2019 |           1262 |                 3 |             3 |               39 | The Ghost Writer, Part 3                                                                                        |             2 |           8.1 | Ghost of Oz, Part 1                                                                                                          |              3 |            5.8 |
-| tt2362042      | Kimmo                                            |           2012 |           1260 |                 3 |             3 |               45 | Lions Club                                                                                                      |             1 |           8   | Joulu                                                                                                                        |              3 |            5.5 |
-| tt23735438     | Love Is Blind: Sweden                            |           2024 |           1229 |                 3 |             3 |               35 | The Reunion                                                                                                     |             1 |           7.7 | Reactions: Living Together                                                                                                   |              3 |            1.9 |
-| tt26695859     | House of Villains                                |           2023 |           1211 |                 3 |             3 |               31 | Why Are All These Villains Crying?                                                                              |             2 |           8.8 | I Hate All of These People                                                                                                   |              3 |            5.8 |
-| tt1309602      | Professor Balthazar                              |           1967 |           1198 |                 4 |             4 |               43 | Izumitelj cipela                                                                                                |             1 |           7.9 | Baltazarov Sat                                                                                                               |              4 |            6.2 |
-| tt0211882      | Watership Down                                   |           1999 |           1196 |                 3 |             3 |               39 | The Promised Land                                                                                               |             1 |           7.1 | Magic                                                                                                                        |              3 |            4.2 |
-| tt0065326      | Nanny and the Professor                          |           1970 |           1190 |                 3 |             3 |               54 | Nanny on Wheels                                                                                                 |             1 |           8.2 | The Flower Children                                                                                                          |              3 |            5.7 |
-| tt0066633      | Bless This House                                 |           1971 |           1174 |                 5 |             6 |               65 | Another Fine Mess...                                                                                            |             1 |           7.1 | Men of Consequence                                                                                                           |              6 |            5.3 |
-| tt1534370      | The Protected                                    |           2010 |           1156 |                 3 |             3 |               41 | El reencuentro 2ª parte                                                                                         |             2 |           9.1 | 72 días sin ti                                                                                                               |              3 |            6.2 |
-| tt0056745      | Burke's Law                                      |           1963 |           1135 |                 3 |             3 |               81 | Who Killed Merlin the Great?                                                                                    |             2 |           8.5 | Whatever Happened to Adriana and Why Won't She Stay Dead?                                                                    |              3 |            6.5 |
-| tt5193172      | Dawn of the Croods                               |           2015 |           1134 |                 4 |             4 |               52 | Gran the Unfriendly Ghost/Bad Sandy                                                                             |             2 |           7.6 | Grug's First Chance/Furry Road                                                                                               |              4 |            5.8 |
-| tt6982604      | Sugar Pine 7                                     |           2016 |           1133 |                 4 |             4 |              350 | The Sugar Pine 7 Live Show                                                                                      |             1 |           9.9 | Farting in public.                                                                                                           |              4 |            5.5 |
-| tt15018224     | Love Is Blind: Brazil                            |           2021 |           1082 |                 5 |             5 |               56 | Pod of Love                                                                                                     |             1 |           7   | Reactions: Living Together                                                                                                   |              5 |            3.3 |
-| tt3696476      | Yu-Gi-Oh! Arc-V                                  |           2014 |           1039 |                 3 |             3 |              148 | Sora's Secrets: Part 2                                                                                          |             1 |           9.2 | Overflowing Memories                                                                                                         |              3 |            6.1 |
-| tt1974895      | Slaps & Kisses                                   |           2011 |           1030 |                 3 |             5 |               81 | Ops, Atropelei                                                                                                  |             1 |           9.5 | O Vestido Lilás                                                                                                              |              5 |            7.2 |
-| tt1933549      | Budva na pjenu od mora                           |           2012 |           1020 |                 3 |             3 |               21 | Episode #1.2                                                                                                    |             1 |           9.2 | Episode #3.40                                                                                                                |              3 |            7.2 |
-| tt3659018      | That's My Life                                   |           2014 |           1018 |                 4 |             4 |               22 | Episode #2.32                                                                                                   |             2 |           9.7 | Episode #4.31                                                                                                                |              4 |            5.7 |
-| tt0083380      | At the Movies                                    |           1982 |           1017 |                 4 |             4 |               36 | Teenage Sex Movies                                                                                              |             1 |           8.8 | Flesh + Blood/White Nights/Shoah/Death Wish 3                                                                                |              4 |            5   |
-| tt5582302      | DC Super Hero Girls                              |           2015 |           1017 |                 5 |             5 |              116 | Hero of the Month: Wonder Woman                                                                                 |             1 |           8   | Super Gift Swap                                                                                                              |              5 |            5.8 |
-| tt0088473      | Adventures in Wonderland                         |           1992 |           1008 |                 3 |             3 |                2 | Herstory in the Making                                                                                          |             1 |           9.1 | A Wonderland Howl-oween                                                                                                      |              3 |            5.4 |
-| tt0081944      | Tenko                                            |           1981 |           1005 |                 3 |             3 |               30 | Part Ten                                                                                                        |             2 |           9.1 | Episode #3.9                                                                                                                 |              3 |            7.9 |
-| tt4523640      | Yo-kai Watch                                     |           2014 |           1001 |                 3 |             3 |              102 | Jibanyan's Secret                                                                                               |             1 |           9.7 | Hapyon Detective Agency: Case No. 2: Who Licked My Ice Cream?! Mystery/Yo-kai Mistank/Yo-kai Snortlehog                      |              3 |            7.8 |
-| tt4648640      | Talking Tom & Friends                            |           2014 |            985 |                 5 |             5 |              158 | A Secret Worth Keeping: Part 3                                                                                  |             1 |           9.1 | Tom the Guru                                                                                                                 |              5 |            5.5 |
-| tt2545498      | Instant Mom                                      |           2013 |            973 |                 3 |             3 |               47 | Not Your Mother's Day                                                                                           |             1 |           9.4 | Ship of Fool                                                                                                                 |              3 |            4.3 |
-| tt6337766      | Muppet Babies                                    |           2018 |            971 |                 3 |             3 |               21 | Summer Penguin, P.I./You Ought to Be in Pictures                                                                |             1 |           8.7 | Gonzo-rella/Summer's Car Trouble                                                                                             |              3 |            5.4 |
-| tt32321928     | Betty La Fea: The Story Continues                |           2024 |            963 |                 3 |             3 |               30 | Reunions                                                                                                        |             1 |           7.7 | Terapia y Tendencia                                                                                                          |              3 |            4.2 |
-| tt0981587      | Cities of the Underworld                         |           2007 |            960 |                 3 |             4 |               48 | A-Bomb Underground                                                                                              |             2 |           8.7 | America's Military Underground                                                                                               |              4 |            6.3 |
-| tt0444950      | Le coeur a ses raisons                           |           2005 |            955 |                 3 |             3 |               39 | Brett et Criquette face à leur destin                                                                           |             1 |           9.2 | La résurrection des Montgomery                                                                                               |              3 |            6.4 |
-| tt15007664     | A Professor                                      |           2021 |            942 |                 3 |             3 |               36 | 6. Giordano Bruno                                                                                               |             1 |           8.7 | Popper: gli errori                                                                                                           |              3 |            6.6 |
-| tt0312097      | Berlin, Berlin                                   |           2002 |            939 |                 4 |             4 |               86 | Martha                                                                                                          |             1 |           8.9 | Das Hochzeitskleid                                                                                                           |              4 |            6.1 |
-| tt0380869      | The Collector                                    |           2004 |            934 |                 3 |             3 |               40 | The Mother                                                                                                      |             2 |           8.9 | The V.J.                                                                                                                     |              3 |            4.5 |
-| tt7772600      | The Adventures of Paddington                     |           2019 |            919 |                 3 |             3 |               41 | Paddington and the Meteor Shower/Paddington and the Talent Show                                                 |             1 |           7.6 | Paddington the Rare Bear and Mr.Brilliant/Paddington and the Accidental Hero                                                 |              3 |            3.4 |
-| tt11840612     | Forensic Files II                                |           2020 |            919 |                 4 |             4 |               58 | Smoking Gun                                                                                                     |             2 |           8.5 | Broken Santa                                                                                                                 |              4 |            6.9 |
-| tt4264964      | Evening Urgant                                   |           2012 |            903 |                11 |            11 |                5 | Jeremy Renner/Chris Hemsworth/Tom Hiddleston                                                                    |             1 |           9.4 | Ciao, 2021!                                                                                                                  |             11 |            7.2 |
-| tt27462910     | Naked and Afraid: Last One Standing              |           2023 |            896 |                 3 |             3 |               31 | Scorched and Torched                                                                                            |             2 |           8.6 | Bringing the Heat and the Meat                                                                                               |              3 |            6.6 |
-| tt0491610      | Odmori se, zasluzio si                           |           2006 |            882 |                 5 |             5 |                8 | Velemajstori I.                                                                                                 |             1 |           9   | Gatsby                                                                                                                       |              5 |            6   |
-| tt0122813      | Bob and Margaret                                 |           1993 |            866 |                 4 |             4 |               41 | A Night In                                                                                                      |             1 |           8.6 | New Lease on Life                                                                                                            |              4 |            2.7 |
-| tt15474794     | Dva holma                                        |           2022 |            863 |                 3 |             3 |               39 | Episode #1.1                                                                                                    |             1 |           8   | Episode #3.7                                                                                                                 |              3 |            6.2 |
-| tt4112690      | Zengin Kiz Fakir Oglan                           |           2012 |            858 |                 3 |             4 |               11 | Episode #1.1                                                                                                    |             1 |           9.2 | Episode #4.6                                                                                                                 |              4 |            8.2 |
-| tt3551966      | Dating Naked                                     |           2014 |            847 |                 3 |             3 |               33 | AJ & Liddy                                                                                                      |             1 |           7.2 | Pub Crawls & Great Balls                                                                                                     |              3 |            4.6 |
-| tt0115325      | Promised Land                                    |           1996 |            843 |                 3 |             3 |               56 | Mr. Muscles                                                                                                     |             2 |           9.9 | Darkness Visible                                                                                                             |              3 |            6.3 |
-| tt3450150      | Murder Comes to Town                             |           2014 |            843 |                 4 |             5 |               46 | The Devil Wears Sneakers                                                                                        |             1 |           8.3 | Tragedy Comes in Pairs                                                                                                       |              5 |            6.7 |
-| tt0271242      | Uboynaya sila                                    |           2000 |            839 |                 3 |             6 |               57 | Taktika Blizhengo Boya                                                                                          |             1 |           8.2 | Mys Dobroi Nadezhdi: Chast Tretya                                                                                            |              6 |            5.1 |
-| tt8959856      | Sydney to the Max                                |           2019 |            827 |                 3 |             3 |               63 | Thirteen Candles                                                                                                |             2 |           8.9 | Do the Write Thing                                                                                                           |              3 |            5.5 |
-| tt13814840     | Love (ft. Marriage and Divorce)                  |           2021 |            817 |                 3 |             3 |               30 | Episode 12                                                                                                      |             2 |           8.7 | Episode #3.2                                                                                                                 |              3 |            5.8 |
-| tt28088954     | The Traitors NZ                                  |           2023 |            815 |                 3 |             3 |               32 | Episode #2.7                                                                                                    |             2 |           8.4 | Episode #3.7                                                                                                                 |              3 |            5.8 |
-| tt6258754      | Les Grands Mythes                                |           2014 |            809 |                 3 |             3 |               40 | Antigone, celle qui a dit non                                                                                   |             1 |           8.2 | L'Odyssée: Le voyage aux enfers                                                                                              |              3 |            7   |
-| tt0062575      | Julia                                            |           1968 |            804 |                 3 |             3 |               61 | A Tale of Two Sitters                                                                                           |             2 |           8.4 | Ready, Aim, Fired                                                                                                            |              3 |            5.6 |
-| tt0052472      | Hawaiian Eye                                     |           1959 |            793 |                 4 |             4 |              134 | The Pretty People                                                                                               |             2 |           8.4 | Boar Hunt                                                                                                                    |              4 |            5.6 |
-| tt4745726      | Elif                                             |           2014 |            788 |                 5 |             5 |                5 | 184. Bölüm                                                                                                      |             2 |           8.5 | Episode #5.191                                                                                                               |              5 |            5.5 |
-| tt1068899      | Capadocia                                        |           2008 |            788 |                 3 |             3 |               39 | El angel caído                                                                                                  |             1 |           8.7 | Un Gran Lamento                                                                                                              |              3 |            6.3 |
-| tt3101362      | Cumbia Ninja                                     |           2013 |            781 |                 3 |             3 |               45 | Inevitable                                                                                                      |             2 |           8.3 | Ya es tarde                                                                                                                  |              3 |            6.2 |
-| tt3098856      | Miles from Tomorrowland                          |           2015 |            763 |                 3 |             3 |               40 | Game On/How I Saved My Summer Vacation                                                                          |             1 |           9.7 | Shoom Balla Boom/Friend or FoeBot                                                                                            |              3 |            6.3 |
-| tt4352342      | Vorstadtweiber                                   |           2015 |            753 |                 6 |             6 |               61 | Schamlos                                                                                                        |             1 |           7.6 | Episode #6.6                                                                                                                 |              6 |            5.4 |
-| tt0118252      | All Dogs Go to Heaven: The Series                |           1996 |            752 |                 3 |             3 |               40 | Sidekicked                                                                                                      |             2 |           9.2 | The Wrong Stuff                                                                                                              |              3 |            2.6 |
-| tt3385484      | Let's Eat                                        |           2013 |            739 |                 3 |             3 |               22 | Episode #1.16                                                                                                   |             1 |           8.5 | Episode #3.1                                                                                                                 |              3 |            6.1 |
-| tt4942462      | Club der roten Bänder                            |           2015 |            736 |                 3 |             3 |               30 | Geburtstag                                                                                                      |             1 |           9.2 | Die Rückkehr                                                                                                                 |              3 |            7.6 |
-| tt1781715      | The Sparticle Mystery                            |           2011 |            732 |                 3 |             3 |               36 | The Sparticle Project                                                                                           |             1 |           8.3 | The Fisher Girls                                                                                                             |              3 |            6.2 |
-| tt0103362      | Between the Lines                                |           1992 |            729 |                 3 |             3 |               35 | Big Boys' Rules: Part II                                                                                        |             2 |           9   | A Face in the Crowd                                                                                                          |              3 |            6.3 |
-| tt4092270      | Down There                                       |           2015 |            729 |                 5 |             5 |               69 | Maite zaitut                                                                                                    |             1 |           8.5 | Botify                                                                                                                       |              5 |            4.8 |
-| tt5021206      | The Mr. Peabody & Sherman Show                   |           2015 |            718 |                 4 |             4 |               42 | Orchoptitron in Love/John Harrington                                                                            |             2 |           8.9 | Peabody's Delivery/Joe vs. The Peabody and Sherman                                                                           |              4 |            6   |
-| tt3567016      | The Real Housewives of Melbourne                 |           2014 |            713 |                 5 |             5 |               50 | Murder Mystery Party                                                                                            |             2 |           8.2 | Episode #5.1                                                                                                                 |              5 |            5.4 |
-| tt11379008     | Martial Universe                                 |           2019 |            709 |                 3 |             3 |               17 | Episode #2.4                                                                                                    |             2 |           9.8 | Episode #3.10                                                                                                                |              3 |            8.1 |
-| tt1310809      | The Gruen Transfer                               |           2008 |            698 |                 3 |             4 |                2 | Bottled Water                                                                                                   |             2 |           8.8 | Snack Bars                                                                                                                   |              4 |            7.8 |
-| tt0805905      | My Friends Tigger & Pooh                         |           2007 |            693 |                 3 |             3 |               50 | Lumpy's Alvin Goes to Pieces/Rabbit's Eggcellent Adventure                                                      |             1 |           8.7 | Tigger Cleans House/Sleuth Buster                                                                                            |              3 |            3.8 |
-| tt22199742     | Rykter                                           |           2022 |            688 |                 4 |             4 |               60 | Alt eller ingenting                                                                                             |             2 |           9.2 | Skal vi...                                                                                                                   |              4 |            3.4 |
-| tt0048916      | Zane Grey Theatre                                |           1956 |            681 |                 5 |             5 |              146 | The Sharpshooter                                                                                                |             2 |           9   | One Must Die                                                                                                                 |              5 |            5.5 |
-| tt0047758      | The Millionaire                                  |           1955 |            679 |                 6 |             6 |              113 | The Arthur Darner Story                                                                                         |             2 |           9.4 | Millionaire Jackson Greene                                                                                                   |              6 |            5.4 |
-| tt0200339      | Gamesmaster                                      |           1992 |            667 |                 7 |             7 |                4 | Episode #1.1                                                                                                    |             1 |           8.6 | Episode #7.1                                                                                                                 |              7 |            7.2 |
-| tt5660680      | RWBY Chibi                                       |           2016 |            664 |                 4 |             4 |               71 | Coming Home to Roost                                                                                            |             2 |           8.9 | True Blue Friends                                                                                                            |              4 |            4   |
-| tt0086800      | Sharon, Lois & Bram's Elephant Show              |           1984 |            662 |                 5 |             5 |                4 | Party                                                                                                           |             1 |           8.8 | Elephant's Lamp                                                                                                              |              5 |            4.6 |
-| tt0154063      | Chiquititas                                      |           1995 |            660 |                 6 |             6 |                3 | Episode #1.1                                                                                                    |             1 |           9.2 | Episode #6.1                                                                                                                 |              6 |            3.8 |
-| tt0049996      | Bachelor Father                                  |           1957 |            643 |                 5 |             5 |              132 | Bentley and the Teenage Siren                                                                                   |             2 |           9   | Summer Romance                                                                                                               |              5 |            5.2 |
-| tt8050736      | Miz & Mrs.                                       |           2018 |            643 |                 3 |             3 |               49 | IT Couple in LA                                                                                                 |             1 |           8.8 | Miz's Pity Party                                                                                                             |              3 |            5.4 |
-| tt13610512     | Gold Rush: Mine Rescue with Freddy & Juan        |           2021 |            642 |                 5 |             6 |               62 | Young Guns                                                                                                      |             1 |           8.5 | Great Klondike Gold Hunt                                                                                                     |              6 |            6.8 |
-| tt1179798      | Bear Behaving Badly                              |           2006 |            641 |                 4 |             4 |               78 | Marathon Nev                                                                                                    |             1 |           8.8 | Alice in Nevvieland                                                                                                          |              4 |            6   |
-| tt4716268      | Beat Bugs                                        |           2016 |            633 |                 3 |             3 |               23 | Magical Mystery Tour                                                                                            |             1 |           9.2 | All Together Now                                                                                                             |              3 |            6.8 |
-| tt0094473      | Paradise                                         |           1988 |            629 |                 3 |             3 |               54 | The Return of Johnny Ryan                                                                                       |             2 |           9.7 | Out of the Ashes                                                                                                             |              3 |            7.3 |
-| tt2394140      | Zakrytaya shkola                                 |           2011 |            621 |                 4 |             4 |              134 | Episode #1.19                                                                                                   |             1 |           8.4 | Episode #4.7                                                                                                                 |              4 |            4.8 |
-| tt0200337      | Family Law                                       |           1999 |            613 |                 3 |             3 |               48 | Telling Lies, Conclusion                                                                                        |             2 |           9.4 | Blood and Water                                                                                                              |              3 |            2.7 |
-| tt8108134      | The Teacher                                      |           2018 |            610 |                 3 |             4 |               10 | Episode #1.7                                                                                                    |             1 |           8.2 | Episode #4.5                                                                                                                 |              4 |            5.8 |
-| tt6481562      | Olga                                             |           2016 |            596 |                 5 |             5 |               68 | Episode #1.20                                                                                                   |             1 |           8.4 | Episode #5.6                                                                                                                 |              5 |            5.7 |
-| tt0074072      | When the Boat Comes In                           |           1976 |            594 |                 4 |             4 |               51 | King for a Day                                                                                                  |             1 |           8.8 | Friends, Romans, Countrymen                                                                                                  |              4 |            6.6 |
-| tt2208885      | Kabul Kitchen                                    |           2012 |            585 |                 3 |             3 |               36 | Le traître, la brute et le fiancé                                                                               |             2 |           7.7 | Je suis Jacky                                                                                                                |              3 |            6   |
-| tt13486352     | ZDF Magazin Royale                               |           2020 |            561 |                 7 |             7 |              173 | Sebastian Kurz und seine türkise Familie                                                                        |             1 |           8.9 | ZDF Magazin vor Ort - Die Eifel bebt                                                                                         |              7 |            4.4 |
-| tt0288365      | The Howard Stern Show                            |           1990 |            560 |                 3 |             3 |                7 | This Is a Life?                                                                                                 |             2 |           8.4 | C*A*S*H                                                                                                                      |              3 |            5.5 |
-| tt3765628      | Vosmidesyatye                                    |           2012 |            560 |                 6 |             6 |              105 | Episode #2.20                                                                                                   |             2 |           9   | Episode #6.1                                                                                                                 |              6 |            6.7 |
-| tt0096641      | The All New Mickey Mouse Club                    |           1989 |            554 |                 7 |             7 |                5 | The Mickey Show with Vic Slick                                                                                  |             2 |           9.7 | Episode #7.17                                                                                                                |              7 |            7.4 |
-| tt11061808     | Tough As Nails                                   |           2020 |            538 |                 3 |             5 |               47 | Pour Your Heart Out                                                                                             |             2 |           9.1 | Tough Times Don't Last but Tough People Do/First Dance                                                                       |              5 |            7.6 |
-| tt2099467      | The Queen Latifah Show                           |           2013 |            529 |                 3 |             3 |                2 | Celebrity Fashionista Kelly Osbourne/"Fury's" Michael Pena                                                      |             2 |           9.1 | NCIS                                                                                                                         |              3 |            8.2 |
-| tt5866252      | King of the Road                                 |           2016 |            519 |                 3 |             3 |               26 | Let the Madness Begin                                                                                           |             1 |           8.6 | Game of Stoke                                                                                                                |              3 |            7   |
-| tt4828090      | Blue Moon                                        |           2016 |            511 |                 3 |             3 |               12 | Episode #2.1                                                                                                    |             2 |           7.2 | Episode #3.10                                                                                                                |              3 |            5.3 |
-| tt3857398      | The Day After                                    |           2013 |            509 |                 3 |             3 |               23 | Episode #2.5                                                                                                    |             2 |           8.5 | Episode #3.12                                                                                                                |              3 |            6.8 |
-| tt0101158      | Nurses                                           |           1991 |            509 |                 3 |             3 |               68 | Begone with the Wind                                                                                            |             1 |           7.5 | Temporary Setbacks                                                                                                           |              3 |            5.6 |
-| tt1693435      | Major                                            |           2004 |            507 |                 6 |             6 |              154 | Goodbye...                                                                                                      |             1 |           9.4 | Weak Point                                                                                                                   |              6 |            6.7 |
-| tt22529708     | Forræder                                         |           2022 |            500 |                 6 |             6 |              117 | Game over - del 2                                                                                               |             2 |           9.6 | Sjakk matt - del 2                                                                                                           |              6 |            5.1 |
-| tt0227868      | Adventures from the Book of Virtues              |           1996 |            499 |                 3 |             3 |               30 | Responsibility                                                                                                  |             1 |           7.8 | Gratitude                                                                                                                    |              3 |            4   |
-| tt28304310     | 90 Day: The Last Resort                          |           2023 |            497 |                 3 |             3 |               52 | Tell All, Part 1                                                                                                |             2 |           8.7 | One Last Fantasy                                                                                                             |              3 |            5.9 |
-| tt0050035      | M Squad                                          |           1957 |            496 |                 3 |             3 |              117 | The Man in Hiding                                                                                               |             1 |           8.2 | A Kid Up There                                                                                                               |              3 |            6.3 |
-| tt3691462      | The Perfect Murder                               |           2014 |            494 |                 4 |             5 |               49 | Family Plot                                                                                                     |             2 |           8.3 | The Last Blitz                                                                                                               |              5 |            5.8 |
-| tt2951514      | FantomWorks                                      |           2013 |            484 |                 4 |             5 |               31 | Wrangle This!                                                                                                   |             2 |           9.7 | One for Ole Miss                                                                                                             |              5 |            5.8 |
-| tt28959685     | Love Island: All Stars                           |           2024 |            478 |                 3 |             3 |               88 | Episode #2.14                                                                                                   |             2 |           8.6 | Episode #3.8                                                                                                                 |              3 |            5.2 |
-| tt3236954      | Hank Zipzer                                      |           2014 |            444 |                 3 |             3 |               39 | No Room for Two                                                                                                 |             2 |           8.2 | My Girlfriend Has Flippers                                                                                                   |              3 |            6   |
-| tt13695606     | A Will Eternal                                   |           2020 |            438 |                 3 |             3 |               91 | Episode #2.52                                                                                                   |             2 |           9.8 | Episode #3.13                                                                                                                |              3 |            8   |
-| tt27303338     | IQ 160                                           |           2023 |            437 |                 3 |             3 |               40 | Episode #2.4                                                                                                    |             2 |          10   | Episode #3.2                                                                                                                 |              3 |            8.5 |
-| tt0424718      | Schillerstraße                                   |           2004 |            417 |                 7 |             7 |               57 | Neujahrsspecial                                                                                                 |             2 |           7.6 | Die rosarote Brille                                                                                                          |              7 |            4.4 |
-| tt0050077      | Whirlybirds                                      |           1957 |            416 |                 3 |             3 |               63 | Dog Gone                                                                                                        |             2 |           9.6 | Experiment X-74                                                                                                              |              3 |            7   |
-| tt0054552      | The Joey Bishop Show                             |           1961 |            413 |                 4 |             4 |              124 | Freddie Goes Highbrow                                                                                           |             2 |           8.8 | The Sultan's Gift                                                                                                            |              4 |            5   |
-| tt14141684     | Hoffman Family Gold                              |           2022 |            399 |                 3 |             3 |               33 | Burst World Problems                                                                                            |             2 |           7.1 | Jack Knows Best                                                                                                              |              3 |            4.3 |
-| tt6953640      | Roadkill                                         |           2012 |            383 |                13 |            13 |                9 | Dirt Cheap Rat Rod! 1968 Charger Buildup and Thrash                                                             |             2 |           9.5 | Trash Turbo Trans Am Transmission Trouble!                                                                                   |             13 |            6.8 |
-| tt2647976      | Angry Kid                                        |           1999 |            383 |                 3 |             4 |               74 | Who Do You Think You Are                                                                                        |             2 |           8.3 | Fartburger                                                                                                                   |              4 |            4.6 |
-| tt3637900      | Psi                                              |           2014 |            382 |                 4 |             4 |               36 | Quero ser quem eu sou                                                                                           |             1 |           9.4 | A Bruxa: Parte 1                                                                                                             |              4 |            5.5 |
-| tt0083420      | The Gentle Touch                                 |           1980 |            374 |                 4 |             5 |               56 | Hammer                                                                                                          |             2 |           8.3 | The Good, the Bad and the Rest                                                                                               |              5 |            5.9 |
-| tt6526624      | Kitchen Nightmares Brazil                        |           2017 |            373 |                 3 |             5 |               48 | Pé de Fava                                                                                                      |             2 |           9.4 | Arena Nacional                                                                                                               |              5 |            7.6 |
-| tt5044186      | Masrah Masr                                      |           2014 |            371 |                 6 |             6 |                6 | Shoghl Keroud (Monkey Jobs)                                                                                     |             1 |           6.5 | Youm We Adaa (A Day Past By)                                                                                                 |              6 |            4.4 |
-| tt15842456     | Channel 5 with Andrew Callaghan                  |           2021 |            362 |                 3 |             4 |                4 | Alex Jones Interview                                                                                            |             2 |           9.8 | Vegas Tunnels                                                                                                                |              4 |            8.2 |
-| tt2176353      | Don't Be Tardy...                                |           2012 |            361 |                 7 |             8 |                2 | 2 Months to the Altar                                                                                           |             1 |           7.7 | A Very Biermann Road Trip                                                                                                    |              8 |            6   |
-| tt2324525      | Home with Kids                                   |           2005 |            355 |                 4 |             4 |                4 | Episode #2.1                                                                                                    |             2 |           7.2 | Episode #4.1                                                                                                                 |              4 |            5.9 |
-| tt0816371      | Casado con Hijos                                 |           2006 |            353 |                 5 |             5 |                3 | En forma                                                                                                        |             1 |           9   | El Canje                                                                                                                     |              5 |            8.2 |
-| tt0092348      | Das Erbe der Guldenburgs                         |           1987 |            345 |                 3 |             3 |               40 | Die große Show                                                                                                  |             2 |           8.3 | Die große Versuchung                                                                                                         |              3 |            7.6 |
-| tt3321546      | George Clarke's Amazing Spaces                   |           2012 |            342 |                 3 |            13 |                5 | Beehive, Cocktail Bar and Tree Hotel                                                                            |             2 |           7.8 | Travelling Restaurant and a Campervan                                                                                        |             13 |            6.8 |
-| tt2039304      | Your Favorite Martian                            |           2010 |            327 |                 3 |             3 |               60 | Take Over the World                                                                                             |             2 |           9.2 | Telescope                                                                                                                    |              3 |            4   |
-| tt11032008     | Frau Jordan stellt gleich                        |           2019 |            323 |                 3 |             3 |               30 | Randgruppen und Rentner                                                                                         |             1 |           8.5 | Die Rückkehr                                                                                                                 |              3 |            6.4 |
-| tt1870073      | Justin Time                                      |           2011 |            318 |                 3 |             3 |                2 | The Missing Mask & the Very Large Book of Pets                                                                  |             1 |           7.6 | Let's Haka Dance/Big Drum Jam                                                                                                |              3 |            4.6 |
-| tt7112114      | Nosotros los guapos                              |           2016 |            303 |                 4 |             4 |               61 | Comida rápida                                                                                                   |             2 |          10   | Influencers                                                                                                                  |              4 |            6.2 |
-| tt6631966      | Bananya                                          |           2016 |            301 |                 3 |             3 |               39 | Bananya and the Big Round World, Nya                                                                            |             2 |           6.9 | Strive to Be the King of Sports, Nya!                                                                                        |              3 |            4.3 |
-| tt0108804      | High Tide                                        |           1994 |            295 |                 3 |             3 |                4 | Dead in the Water                                                                                               |             1 |           8.4 | Little Black Book                                                                                                            |              3 |            2.2 |
-| tt0055660      | The Andy Williams Show                           |           1962 |            293 |                 5 |             5 |                3 | Bette Davis, Debbie Reynolds, the Osmond Brothers                                                               |             1 |           9.8 | Episode #5.15                                                                                                                |              5 |            7.9 |
-| tt0306760      | Edel & Starck                                    |           2002 |            292 |                 4 |             4 |                5 | Mann am Steuer - ungeheuer!                                                                                     |             1 |           8.8 | Hahnenkampf                                                                                                                  |              4 |            3.2 |
-| tt1531706      | Angelina Ballerina: The Next Steps               |           2009 |            292 |                 4 |             4 |                2 | Angelina's Crazy Solo                                                                                           |             1 |           9.6 | Angelina's Trick-or-Treat Feat/Angelina and the Laughing Poet                                                                |              4 |            7.8 |
-| tt3803310      | The Bronze Teeth                                 |           2001 |            288 |                 4 |             4 |                3 | Episode #2.1                                                                                                    |             2 |           7.5 | Episode #4.1                                                                                                                 |              4 |            6.3 |
-| tt33145195     | Margarita                                        |           2024 |            285 |                 3 |             3 |               80 | Enamorhada                                                                                                      |             1 |           9.4 | Que tu cuento valga la pena                                                                                                  |              3 |            2.9 |
-| tt11800658     | Ghost Adventures: Screaming Room                 |           2020 |            275 |                 3 |             3 |               29 | Haunted Kay's Cross                                                                                             |             2 |           9   | The Comedy Store                                                                                                             |              3 |            6.3 |
-| tt2373856      | Paul O'Grady: For the Love of Dogs               |           2012 |            271 |                 3 |            12 |                8 | Episode #1.1                                                                                                    |             1 |           8.9 | Episode #12.1                                                                                                                |             12 |            6.1 |
-| tt0052473      | Hennesey                                         |           1959 |            266 |                 3 |             3 |                8 | Hennesey Meets Honeyboy                                                                                         |             1 |           7.8 | The Holdout                                                                                                                  |              3 |            6.3 |
-| tt12809744     | All Saints Street                                |           2020 |            258 |                 4 |             4 |               48 | We used all of the production budget on this episode                                                            |             2 |           8.9 | Reborn as CEO?!                                                                                                              |              4 |            6.9 |
-| tt15856874     | Cinderella Chef                                  |           2018 |            243 |                 3 |             3 |               36 | A New Sprout                                                                                                    |             2 |           8.2 | Wonderful Date                                                                                                               |              3 |            7.4 |
-| tt1815013      | De zonen van Van As                              |           2012 |            241 |                 5 |             5 |                9 | Episode #1.1                                                                                                    |             1 |           7.6 | Eddy's aquarium                                                                                                              |              5 |            6.3 |
-| tt18250082     | Welcome back!                                    |           2022 |            238 |                 3 |             3 |               23 | Episode #1.1                                                                                                    |             1 |           7.4 | Episode #3.2                                                                                                                 |              3 |            4.8 |
-| tt6764378      | Pepee                                            |           2008 |            237 |                 8 |             8 |                4 | Ilkbahar, Yaz, Sonbahar, Kis                                                                                    |             1 |           7.8 | Pepee's New Year's Gift                                                                                                      |              8 |            5.6 |
-| tt39159596     | Just a Dash                                      |           2019 |            225 |                 3 |             3 |               34 | Secret Ingredient Shepherd's Pie                                                                                |             1 |           8   | Dinner Party                                                                                                                 |              3 |            4.2 |
-| tt6740738      | Travel Guides                                    |           2017 |            223 |                 4 |             9 |                4 | Oman                                                                                                            |             1 |           7.8 | Ireland                                                                                                                      |              9 |            6   |
-| tt21186282     | Playground                                       |           2022 |            222 |                 4 |             5 |                2 | Episode #1.1                                                                                                    |             1 |           8.8 | Episode #5.1                                                                                                                 |              5 |            5.7 |
-| tt0051251      | The Ann Sothern Show                             |           1958 |            217 |                 3 |             3 |                3 | Billy                                                                                                           |             2 |           9.4 | Pandora                                                                                                                      |              3 |            6.8 |
-| tt3551980      | Dinner at Tiffani's                              |           2014 |            216 |                 3 |             3 |               31 | Girls Night In                                                                                                  |             1 |           8   | Tiffani's French Cafe                                                                                                        |              3 |            6.6 |
-| tt6369478      | Ekip 1: Nizama Adanmis Ruhlar                    |           2012 |            215 |                 3 |             4 |                2 | Episode #1.1                                                                                                    |             1 |           8.7 | Episode #4.8                                                                                                                 |              4 |            8.1 |
-| tt0046584      | Caesar's Hour                                    |           1954 |            210 |                 3 |             3 |                2 | Peggy Lee                                                                                                       |             1 |           5.6 | Ingrid Bergman, Joan Crawford, Rock Hudson                                                                                   |              3 |            1.2 |
-| tt7449828      | Criminal Confessions                             |           2017 |            202 |                 3 |             3 |               37 | Martin County                                                                                                   |             1 |           8.1 | A Helpful Witness                                                                                                            |              3 |            5.8 |
-| tt0059983      | The Felony Squad                                 |           1966 |            199 |                 3 |             3 |               66 | The Streets Are Paved with Quicksand                                                                            |             1 |           7.8 | Hostage                                                                                                                      |              3 |            5.1 |
-| tt0046637      | Producers' Showcase                              |           1954 |            196 |                 3 |             3 |               13 | Peter Pan                                                                                                       |             2 |           8.1 | Mayerling                                                                                                                    |              3 |            5.8 |
-| tt0872045      | Forensic Investigators                           |           2004 |            194 |                 3 |             3 |               33 | Milosevic Family                                                                                                |             1 |           8.2 | The Sex Worker Murders                                                                                                       |              3 |            6.8 |
-| tt0233067      | Kaverille ei jätetä                              |           1999 |            192 |                 3 |             3 |               30 | Tumor cerebri?                                                                                                  |             2 |           8.3 | Aino                                                                                                                         |              3 |            3.2 |
-| tt6788684      | The Young Detective                              |           2000 |            190 |                 3 |             3 |                2 | Ying xiong ben se                                                                                               |             2 |           7.2 | Chong chu jiang hu                                                                                                           |              3 |            5.2 |
-| tt5637842      | The Rap Game                                     |           2016 |            190 |                 4 |             5 |               26 | Style and Swagga                                                                                                |             1 |           8.7 | There can only be one                                                                                                        |              5 |            2.6 |
-| tt0990935      | BBC Sunday-Night Play                            |           1960 |            187 |                 4 |             4 |                7 | Twentieth Century Theatre: The Elder Statesman                                                                  |             1 |           9.7 | The Madhouse on Castle Street                                                                                                |              4 |            6.6 |
-| tt0108975      | Unser Lehrer Doktor Specht                       |           1992 |            184 |                 5 |             5 |               66 | Die neue Wohnung                                                                                                |             2 |           8   | Denkzettel                                                                                                                   |              5 |            5.8 |
-| tt10714776     | Killer Siblings                                  |           2019 |            181 |                 3 |             3 |               30 | Bevers                                                                                                          |             1 |           8.4 | Engels                                                                                                                       |              3 |            6.5 |
-| tt6506552      | Girls in the House                               |           2014 |            176 |                 4 |             5 |               49 | Duny as Kid                                                                                                     |             2 |           9.2 | Happy Anniversary!                                                                                                           |              5 |            6   |
-| tt9621146      | Almost Never                                     |           2019 |            171 |                 3 |             3 |                2 | The Spotlight                                                                                                   |             1 |           3.4 | Awards Night                                                                                                                 |              3 |            1   |
-| tt16452678     | Killer Relationship with Faith Jenkins           |           2022 |            151 |                 3 |             4 |               41 | Forbidden Love, Brutal Death                                                                                    |             1 |           8.2 | Risky Business                                                                                                               |              4 |            6.2 |
-| tt7762780      | Walking on Sunshine                              |           2019 |            150 |                 4 |             4 |               33 | Episode #2.2                                                                                                    |             2 |           7.9 | Episode #4.2                                                                                                                 |              4 |            4.4 |
-| tt3625998      | House of Horrors: Kidnapped                      |           2014 |            148 |                 3 |             3 |               28 | The Toy Box Killer                                                                                              |             1 |           7.6 | Unbroken                                                                                                                     |              3 |            4.6 |
-| tt4959092      | MasterChef México                                |           2015 |            147 |                 4 |             6 |                3 | Episode #1.1                                                                                                    |             1 |           9   | Episode #6.9                                                                                                                 |              6 |            5.8 |
-| tt3923278      | Dr. Klein                                        |           2014 |            136 |                 5 |             5 |                8 | Nach Hause                                                                                                      |             1 |           8.2 | Schlechtes Gewissen                                                                                                          |              5 |            4.6 |
-| tt0440982      | Keyzer & De Boer advocaten                       |           2005 |            134 |                 3 |             3 |               54 | De eed                                                                                                          |             2 |           9   | Klokkenluider                                                                                                                |              3 |            6.6 |
-| tt34475386     | The Berenstain Bears                             |           2003 |            133 |                 3 |             3 |               38 | Trouble with Money/Double Dare                                                                                  |             1 |           9.1 | Go to the Movies/Car Trip                                                                                                    |              3 |            6.8 |
-| tt36192875     | The Race                                         |           2024 |            123 |                 3 |             3 |               34 | Von der Polizei mitgenommen                                                                                     |             2 |           8.9 | 2: Wildcard Challenge - Kassel kickt rein! - Folge 01                                                                        |              3 |            6.4 |
-| tt0044248      | Cavalcade of America                             |           1952 |            113 |                 5 |             5 |               21 | In This Crisis                                                                                                  |             1 |           9.3 | The Last Signer                                                                                                              |              5 |            5.8 |
-| tt0126179      | Women: Stories of Passion                        |           1996 |            106 |                 3 |             3 |                6 | Room 1503                                                                                                       |             2 |           8.6 | Angel from the Sky                                                                                                           |              3 |            2.6 |
-| tt7853214      | SOKO Hamburg                                     |           2018 |            103 |                 5 |             6 |               66 | Mitten ins Herz                                                                                                 |             1 |           6.9 | Offene Rechnungen                                                                                                            |              6 |            4.3 |
-| tt0111977      | Against the Wind                                 |           1995 |             97 |                 4 |             4 |                2 | Pilot                                                                                                           |             1 |           7.8 | Sprung ins Risiko                                                                                                            |              4 |            6.4 |
-| tt34174211     | Celebrity Substitute                             |           2024 |             92 |                 3 |             3 |                7 | LISA forms a New Girl Group                                                                                     |             1 |           9.6 | Tom Holland Films an Action Movie with Kids                                                                                  |              3 |            4.4 |
-| tt30223097     | Salto de Fé                                      |           2024 |             89 |                 3 |             3 |               40 | Episode #1.10                                                                                                   |             1 |           8.8 | Episode #3.6                                                                                                                 |              3 |            7.6 |
-| tt7828138      | Susedia                                          |           2006 |             88 |                 8 |            10 |               68 | Velkonocný pondelok                                                                                             |             2 |           9.2 | Deti                                                                                                                         |             10 |            5.8 |
-| tt0315679      | Icons                                            |           2002 |             85 |                 5 |             5 |                4 | Oddworld                                                                                                        |             1 |           7.8 | Sacha Baron Cohen                                                                                                            |              5 |            4.4 |
-| tt10250856     | BFF's with Vogue                                 |           2016 |             85 |                 3 |             3 |                3 | Episode #2.3                                                                                                    |             2 |           8.7 | Episode #3.6                                                                                                                 |              3 |            6.6 |
-| tt16611772     | Le Bonheur                                       |           2022 |             77 |                 3 |             3 |                2 | François pète sa coche                                                                                          |             1 |           8.9 | Éduc-Action                                                                                                                  |              3 |            8.4 |
-| tt5338680      | Tu mourras moins bête                            |           2015 |             71 |                 4 |             4 |               14 | Immunologie                                                                                                     |             1 |           7.7 | Déclics informatiques                                                                                                        |              4 |            6.4 |
-| tt21257646     | Riddiculous                                      |           2022 |             56 |                 3 |             3 |                2 | Episode #1.7                                                                                                    |             1 |           7.4 | Episode #3.1                                                                                                                 |              3 |            7.2 |
-| tt24083664     | Ex on the Beach: Caribbean                       |           2022 |             55 |                 4 |             4 |                3 | Episódio 1                                                                                                      |             2 |           9.4 | Episódio 1                                                                                                                   |              4 |            8.4 |
-| tt0891100      | Natural Heroes                                   |           2004 |             42 |                 7 |             7 |                4 | East and West                                                                                                   |             2 |           8.7 | Queen of the Sun                                                                                                             |              7 |            8.1 |
-| tt15280672     | MasterChef Celebrity México                      |           2021 |             28 |                 4 |             5 |                3 | Las celebridades probaron la pena y la gloria                                                                   |             1 |           6.5 | Programa 2 | MasterChef Celebrity Generaciones: ¡Alimentar a una vecindad no es nada fácil!                                  |              5 |            5.2 |
-| tt0458275      | Making a Scene                                   |           2005 |             26 |                 4 |             4 |                8 | It's Always Sunny in Philadelphia                                                                               |             1 |           9.1 | Percy Jackson & the Olympians: The Lightning Thief                                                                           |              4 |            6.1 |
-| tt27626797     | Dr Xand's Con or Cure                            |           2023 |             15 |                 3 |             3 |               14 | Episode #2.2                                                                                                    |             2 |           8   | Episode #3.1                                                                                                                 |              3 |            7   |
-| tt31531348     | Minecraft Five Nights at Freddy's                |           2017 |             13 |                 3 |             3 |               17 | Goodbye Golden Freddy..                                                                                         |             2 |           9.1 | Freddy makes Foxy Angry                                                                                                      |              3 |            7.2 |
-| tt4896772      | Rock Goes to College                             |           1978 |             12 |                 4 |             4 |                4 | The Police                                                                                                      |             2 |           7.9 | The Motels                                                                                                                   |              4 |            7.2 |
-| tt31531318     | Minecraft FNAF: Freddy                           |           2017 |              8 |                 4 |             4 |                8 | Minecraft Fnaf in Roblox: God Simulator 2 (Freddy Season 2 Finale)                                              |             2 |           8.2 | Freddy V.S Springtrap                                                                                                        |              4 |            6.6 |
+| Series | Start | Seasons | Best ep. season | Best rating | Worst ep. season | Worst rating |
+|---|---|---|---|---|---|---|
+| House of Cards | 2013 | 6 | 2 | 9.5 | 6 | 2.5 |
+| Narcos | 2015 | 3 | 2 | 9.4 | 3 | 7.8 |
+| The Flash | 2014 | 9 | 1 | 9.6 | 9 | 3.8 |
+| You | 2018 | 5 | 2 | 9.1 | 5 | 5.3 |
+| 13 Reasons Why | 2017 | 4 | 1 | 9.2 | 4 | 5.1 |
+| The Umbrella Academy | 2019 | 4 | 2 | 8.9 | 4 | 4.8 |
+| True Blood | 2008 | 7 | 2 | 8.8 | 7 | 5.4 |
+| Heroes | 2006 | 4 | 1 | 8.9 | 4 | 6.8 |
+| Jessica Jones | 2015 | 3 | 1 | 9 | 3 | 7.1 |
+| Demon Slayer: Kimetsu no Yaiba | 2019 | 4 | 2 | 9.8 | 4 | 7.1 |
+| One Punch Man | 2015 | 3 | 1 | 9.5 | 3 | 1.6 |
+| 24 | 2001 | 8 | 1 | 9.3 | 8 | 7.6 |
+| Silicon Valley | 2014 | 6 | 1 | 9.3 | 6 | 7.3 |
+| Chuck | 2007 | 5 | 2 | 9.5 | 5 | 7.4 |
+| Lie to Me | 2009 | 3 | 1 | 8.8 | 3 | 7 |
+
+_First 15 of 487 rows. Full table: [results/explo_q5_series_best_early_worst_last.csv](results/explo_q5_series_best_early_worst_last.csv)._
 
 <!-- /results -->
 
 ### 2.6 Actors and actresses successful in several languages
 
-Two languages or more (top 50):
+Two languages or more:
 
 <!-- results:explo_q6_actors_2plus_languages -->
 
-| nconst    | primaryName         |   languages | language_list                         |   successful_films |
-|:----------|:--------------------|------------:|:--------------------------------------|-------------------:|
-| nm0004486 | Bruno Ganz          |           5 | Swiss German, de, el, en, it          |                  7 |
-| nm0695177 | Prakash Raj         |           4 | hi, kn, ta, te                        |                 38 |
-| nm0482320 | Mohanlal            |           4 | hi, ml, ta, te                        |                 23 |
-| nm0000329 | Jackie Chan         |           4 | Cantonese, Mandarin, Yue Chinese, en  |                 18 |
-| nm0007102 | Tabu                |           4 | en, hi, ml, ta                        |                 13 |
-| nm0700869 | Amrish Puri         |           4 | en, hi, ml, ta                        |                 12 |
-| nm0896573 | Ashish Vidyarthi    |           4 | hi, ml, ta, te                        |                 11 |
-| nm3132784 | Kishore Kumar G.    |           4 | kn, ml, ta, te                        |                 10 |
-| nm0000334 | Yun-Fat Chow        |           4 | Cantonese, Mandarin, Putonghua, en    |                 10 |
-| nm0000084 | Gong Li             |           4 | Cantonese, Mandarin, Putonghua, zh    |                 10 |
-| nm0025627 | Tinnu Anand         |           4 | hi, ml, ta, te                        |                  8 |
-| nm0626259 | Franco Nero         |           4 | de, en, es, it                        |                  7 |
-| nm0474609 | Atul Kulkarni       |           4 | hi, kn, ta, te                        |                  7 |
-| nm0419688 | Jayaram             |           4 | kn, ml, ta, te                        |                  6 |
-| nm0002000 | Leslie Cheung       |           4 | Cantonese, Putonghua, en, zh          |                  6 |
-| nm3591550 | Priya Anand         |           4 | hi, kn, ta, te                        |                  5 |
-| nm8179407 | Sobhita Dhulipala   |           4 | hi, ml, ta, te                        |                  5 |
-| nm7367695 | Sai Pallavi         |           4 | hi, ml, ta, te                        |                  5 |
-| nm0432425 | Jun Hu              |           4 | Cantonese, Mandarin, Putonghua, zh    |                  5 |
-| nm0095013 | Maria Bonnevie      |           4 | da, en, no, ru                        |                  5 |
-| nm1299510 | Genelia Deshmukh    |           4 | hi, mr, ta, te                        |                  5 |
-| nm1421465 | Priyamani           |           4 | hi, ml, ta, te                        |                  4 |
-| nm1846368 | Jingchu Zhang       |           4 | Cantonese, Mandarin, de, en           |                  4 |
-| nm0621937 | Nassar              |           3 | hi, ta, te                            |                 31 |
-| nm0000821 | Amitabh Bachchan    |           3 | en, hi, te                            |                 29 |
-| nm0352032 | Kamal Haasan        |           3 | hi, ta, te                            |                 18 |
-| nm1335704 | Fahadh Faasil       |           3 | ml, ta, te                            |                 17 |
-| nm0700875 | Om Puri             |           3 | en, hi, pa                            |                 17 |
-| nm0004469 | Kota Srinivasa Rao  |           3 | hi, ta, te                            |                 15 |
-| nm0001884 | Max von Sydow       |           3 | en, fr, sv                            |                 15 |
-| nm2570245 | Kajal Aggarwal      |           3 | hi, ta, te                            |                 14 |
-| nm0534856 | Madhavan            |           3 | en, hi, ta                            |                 13 |
-| nm0728262 | Mukesh Rishi        |           3 | hi, kn, te                            |                 13 |
-| nm0000366 | Catherine Deneuve   |           3 | en, es, fr                            |                 13 |
-| nm0004569 | Sanjay Dutt         |           3 | hi, kn, ta                            |                 13 |
-| nm0603402 | Jeanne Moreau       |           3 | en, fr, it                            |                 12 |
-| nm3966456 | Taapsee Pannu       |           3 | hi, ta, te                            |                 12 |
-| nm4921260 | Dulquer Salmaan     |           3 | ml, ta, te                            |                 12 |
-| nm3559559 | Rao Ramesh          |           3 | kn, ta, te                            |                 11 |
-| nm0001321 | Richard Harris      |           3 | en, it, ru                            |                 11 |
-| nm0004851 | Penélope Cruz       |           3 | en, es, it                            |                 10 |
-| nm0000579 | Ron Perlman         |           3 | artistic language, en, fr             |                 10 |
-| nm0490489 | Andy Lau            |           3 | Cantonese, Mandarin, Standard Chinese |                 10 |
-| nm0801264 | Simran              |           3 | en, hi, ta                            |                 10 |
-| nm0694893 | Prabhu              |           3 | ml, ta, te                            |                  9 |
-| nm1302330 | Murli Sharma        |           3 | hi, ta, te                            |                  9 |
-| nm0504897 | Tony Leung Chiu-wai |           3 | Cantonese, Mandarin, vi               |                  9 |
-| nm3383930 | Nithya Menen        |           3 | ml, ta, te                            |                  9 |
-| nm0001041 | Maggie Cheung       |           3 | Cantonese, Mandarin, Yue Chinese      |                  9 |
-| nm1957308 | V. Jayaprakash      |           3 | ml, ta, te                            |                  8 |
+| Actor / actress | Languages | Language codes | Successful movies |
+|---|---|---|---|
+| Bruno Ganz | 5 | Swiss German, de, el, en, it | 7 |
+| Prakash Raj | 4 | hi, kn, ta, te | 38 |
+| Mohanlal | 4 | hi, ml, ta, te | 23 |
+| Jackie Chan | 4 | Cantonese, Mandarin, Yue Chinese, en | 18 |
+| Tabu | 4 | en, hi, ml, ta | 13 |
+| Amrish Puri | 4 | en, hi, ml, ta | 12 |
+| Ashish Vidyarthi | 4 | hi, ml, ta, te | 11 |
+| Kishore Kumar G. | 4 | kn, ml, ta, te | 10 |
+| Yun-Fat Chow | 4 | Cantonese, Mandarin, Putonghua, en | 10 |
+| Gong Li | 4 | Cantonese, Mandarin, Putonghua, zh | 10 |
+| Tinnu Anand | 4 | hi, ml, ta, te | 8 |
+| Franco Nero | 4 | de, en, es, it | 7 |
+| Atul Kulkarni | 4 | hi, kn, ta, te | 7 |
+| Jayaram | 4 | kn, ml, ta, te | 6 |
+| Leslie Cheung | 4 | Cantonese, Putonghua, en, zh | 6 |
+
+_First 15 of 50 rows. Full table: [results/explo_q6_actors_2plus_languages.csv](results/explo_q6_actors_2plus_languages.csv)._
 
 <!-- /results -->
 
@@ -1088,145 +388,25 @@ Three languages or more:
 
 <!-- results:explo_q6_actors_3plus_languages -->
 
-| nconst    | primaryName             |   languages | language_list                         |   successful_films |
-|:----------|:------------------------|------------:|:--------------------------------------|-------------------:|
-| nm0004486 | Bruno Ganz              |           5 | Swiss German, de, el, en, it          |                  7 |
-| nm0695177 | Prakash Raj             |           4 | hi, kn, ta, te                        |                 38 |
-| nm0482320 | Mohanlal                |           4 | hi, ml, ta, te                        |                 23 |
-| nm0000329 | Jackie Chan             |           4 | Cantonese, Mandarin, Yue Chinese, en  |                 18 |
-| nm0007102 | Tabu                    |           4 | en, hi, ml, ta                        |                 13 |
-| nm0700869 | Amrish Puri             |           4 | en, hi, ml, ta                        |                 12 |
-| nm0896573 | Ashish Vidyarthi        |           4 | hi, ml, ta, te                        |                 11 |
-| nm3132784 | Kishore Kumar G.        |           4 | kn, ml, ta, te                        |                 10 |
-| nm0000334 | Yun-Fat Chow            |           4 | Cantonese, Mandarin, Putonghua, en    |                 10 |
-| nm0000084 | Gong Li                 |           4 | Cantonese, Mandarin, Putonghua, zh    |                 10 |
-| nm0025627 | Tinnu Anand             |           4 | hi, ml, ta, te                        |                  8 |
-| nm0626259 | Franco Nero             |           4 | de, en, es, it                        |                  7 |
-| nm0474609 | Atul Kulkarni           |           4 | hi, kn, ta, te                        |                  7 |
-| nm0419688 | Jayaram                 |           4 | kn, ml, ta, te                        |                  6 |
-| nm0002000 | Leslie Cheung           |           4 | Cantonese, Putonghua, en, zh          |                  6 |
-| nm3591550 | Priya Anand             |           4 | hi, kn, ta, te                        |                  5 |
-| nm7367695 | Sai Pallavi             |           4 | hi, ml, ta, te                        |                  5 |
-| nm8179407 | Sobhita Dhulipala       |           4 | hi, ml, ta, te                        |                  5 |
-| nm0432425 | Jun Hu                  |           4 | Cantonese, Mandarin, Putonghua, zh    |                  5 |
-| nm0095013 | Maria Bonnevie          |           4 | da, en, no, ru                        |                  5 |
-| nm1299510 | Genelia Deshmukh        |           4 | hi, mr, ta, te                        |                  5 |
-| nm1421465 | Priyamani               |           4 | hi, ml, ta, te                        |                  4 |
-| nm1846368 | Jingchu Zhang           |           4 | Cantonese, Mandarin, de, en           |                  4 |
-| nm0621937 | Nassar                  |           3 | hi, ta, te                            |                 31 |
-| nm0000821 | Amitabh Bachchan        |           3 | en, hi, te                            |                 29 |
-| nm0352032 | Kamal Haasan            |           3 | hi, ta, te                            |                 18 |
-| nm1335704 | Fahadh Faasil           |           3 | ml, ta, te                            |                 17 |
-| nm0700875 | Om Puri                 |           3 | en, hi, pa                            |                 17 |
-| nm0004469 | Kota Srinivasa Rao      |           3 | hi, ta, te                            |                 15 |
-| nm0001884 | Max von Sydow           |           3 | en, fr, sv                            |                 15 |
-| nm2570245 | Kajal Aggarwal          |           3 | hi, ta, te                            |                 14 |
-| nm0534856 | Madhavan                |           3 | en, hi, ta                            |                 13 |
-| nm0728262 | Mukesh Rishi            |           3 | hi, kn, te                            |                 13 |
-| nm0000366 | Catherine Deneuve       |           3 | en, es, fr                            |                 13 |
-| nm0004569 | Sanjay Dutt             |           3 | hi, kn, ta                            |                 13 |
-| nm0603402 | Jeanne Moreau           |           3 | en, fr, it                            |                 12 |
-| nm3966456 | Taapsee Pannu           |           3 | hi, ta, te                            |                 12 |
-| nm4921260 | Dulquer Salmaan         |           3 | ml, ta, te                            |                 12 |
-| nm3559559 | Rao Ramesh              |           3 | kn, ta, te                            |                 11 |
-| nm0001321 | Richard Harris          |           3 | en, it, ru                            |                 11 |
-| nm0004851 | Penélope Cruz           |           3 | en, es, it                            |                 10 |
-| nm0000579 | Ron Perlman             |           3 | artistic language, en, fr             |                 10 |
-| nm0490489 | Andy Lau                |           3 | Cantonese, Mandarin, Standard Chinese |                 10 |
-| nm0801264 | Simran                  |           3 | en, hi, ta                            |                 10 |
-| nm0694893 | Prabhu                  |           3 | ml, ta, te                            |                  9 |
-| nm1302330 | Murli Sharma            |           3 | hi, ta, te                            |                  9 |
-| nm0504897 | Tony Leung Chiu-wai     |           3 | Cantonese, Mandarin, vi               |                  9 |
-| nm3383930 | Nithya Menen            |           3 | ml, ta, te                            |                  9 |
-| nm0001041 | Maggie Cheung           |           3 | Cantonese, Mandarin, Yue Chinese      |                  9 |
-| nm1957308 | V. Jayaprakash          |           3 | ml, ta, te                            |                  8 |
-| nm0000254 | Isabelle Adjani         |           3 | de, en, fr                            |                  8 |
-| nm0947447 | Donnie Yen              |           3 | Cantonese, Mandarin, en               |                  8 |
-| nm2284321 | Samuthirakani           |           3 | ml, ta, te                            |                  8 |
-| nm0000420 | Valeria Golino          |           3 | en, fr, it                            |                  8 |
-| nm0001472 | Jet Li                  |           3 | Cantonese, Mandarin, en               |                  8 |
-| nm0000606 | Jean Reno               |           3 | en, fr, it                            |                  8 |
-| nm0634159 | Philippe Noiret         |           3 | en, fr, it                            |                  8 |
-| nm5654277 | Bobby Simha             |           3 | kn, ta, te                            |                  7 |
-| nm0149822 | Mithun Chakraborty      |           3 | hi, ta, te                            |                  7 |
-| nm0267042 | Golshifteh Farahani     |           3 | en, fa, fr                            |                  7 |
-| nm0543547 | Miki Manojlović         |           3 | en, sh, sr                            |                  7 |
-| nm0002769 | Romy Schneider          |           3 | de, fr, it                            |                  7 |
-| nm0800302 | Michel Simon            |           3 | de, en, fr                            |                  7 |
-| nm0000442 | Rutger Hauer            |           3 | de, en, nl                            |                  6 |
-| nm0040545 | Féodor Atkine           |           3 | en, es, fr                            |                  6 |
-| nm1208167 | Diane Kruger            |           3 | de, en, fr                            |                  6 |
-| nm8612305 | Rashmika Mandanna       |           3 | hi, kn, te                            |                  6 |
-| nm0897808 | José Luis de Vilallonga |           3 | en, fr, it                            |                  6 |
-| nm1004887 | Pradeep Singh Rawat     |           3 | hi, ta, te                            |                  6 |
-| nm0000365 | Julie Delpy             |           3 | de, en, fr                            |                  6 |
-| nm0451561 | Sachin Khedekar         |           3 | hi, ta, te                            |                  6 |
-| nm0660327 | Irene Papas             |           3 | en, fr, it                            |                  6 |
-| nm0720763 | Revathi                 |           3 | hi, ml, ta                            |                  6 |
-| nm0001428 | Klaus Kinski            |           3 | de, en, it                            |                  6 |
-| nm0000728 | Mario Adorf             |           3 | de, en, it                            |                  6 |
-| nm0269419 | Pierfrancesco Favino    |           3 | en, fr, it                            |                  6 |
-| nm1599046 | Shruti Haasan           |           3 | hi, ta, te                            |                  6 |
-| nm0764877 | R. Sarathkumar          |           3 | kn, ta, te                            |                  6 |
-| nm0704719 | Francisco Rabal         |           3 | en, es, it                            |                  6 |
-| nm0526019 | Diego Luna              |           3 | American English, en, es              |                  5 |
-| nm0000804 | Stéphane Audran         |           3 | da, en, fr                            |                  5 |
-| nm5114849 | Rakul Preet Singh       |           3 | hi, ta, te                            |                  5 |
-| nm0003508 | Michel Blanc            |           3 | en, fr, it                            |                  5 |
-| nm0091035 | Kim Bodnia              |           3 | da, en, hi                            |                  5 |
-| nm4442569 | Joy Badlani             |           3 | hi, ta, te                            |                  5 |
-| nm0434263 | Kishore Kadam           |           3 | hi, mr, ta                            |                  5 |
-| nm0438905 | Mirjana Karanović       |           3 | bs, sh, sr                            |                  5 |
-| nm0222145 | Rajan P. Dev            |           3 | ml, ta, te                            |                  5 |
-| nm0721073 | Fernando Rey            |           3 | en, es, it                            |                  5 |
-| nm3682633 | John Vijay              |           3 | hi, ta, te                            |                  5 |
-| nm0005033 | Sammo Kam-Bo Hung       |           3 | Cantonese, Yue Chinese, en            |                  5 |
-| nm0482285 | Lakshmi                 |           3 | hi, ta, te                            |                  5 |
-| nm0490500 | Carina Lau              |           3 | Cantonese, Putonghua, Yue Chinese     |                  5 |
-| nm0008713 | Abhimanyu Singh         |           3 | hi, ta, te                            |                  5 |
-| nm0046277 | Bae Doona               |           3 | en, ja, ko                            |                  5 |
-| nm0774386 | Matthias Schoenaerts    |           3 | Belgian Dutch, en, fr                 |                  5 |
-| nm0437580 | Takeshi Kaneshiro       |           3 | Cantonese, Mandarin, Standard Chinese |                  5 |
-| nm2281292 | Rana Daggubati          |           3 | hi, ta, te                            |                  5 |
-| nm0075321 | Christian Berkel        |           3 | de, en, fr                            |                  4 |
-| nm6189601 | Esther Anil             |           3 | ml, ta, te                            |                  4 |
-| nm0523597 | Margarita Lozano        |           3 | es, fr, it                            |                  4 |
-| nm0534866 | Madhoo                  |           3 | hi, ml, ta                            |                  4 |
-| nm0275138 | Andréa Ferréol          |           3 | de, en, fr                            |                  4 |
-| nm0474871 | Sai Kumar               |           3 | kn, ta, te                            |                  4 |
-| nm0645402 | Eiji Okada              |           3 | en, fr, ja                            |                  4 |
-| nm0265761 | Eduardo Fajardo         |           3 | es, fr, it                            |                  4 |
-| nm0763928 | Rodrigo Santoro         |           3 | Brazilian Portuguese, en, pt          |                  4 |
-| nm0849199 | Raveena Tandon          |           3 | hi, kn, ta                            |                  4 |
-| nm0007114 | Sonali Bendre           |           3 | hi, ta, te                            |                  4 |
-| nm1179580 | Seu Jorge               |           3 | Brazilian Portuguese, en, pt          |                  4 |
-| nm0071502 | Heinz Bennent           |           3 | de, en, fr                            |                  4 |
-| nm0470981 | Thomas Kretschmann      |           3 | de, en, ko                            |                  4 |
-| nm0955471 | Ziyi Zhang              |           3 | Mandarin, Standard Chinese, ko        |                  4 |
-| nm0000591 | Roman Polanski          |           3 | en, fr, pl                            |                  4 |
-| nm3592766 | Anjali                  |           3 | ml, ta, te                            |                  4 |
-| nm0368990 | Rohini Hattangadi       |           3 | en, hi, te                            |                  4 |
-| nm0530365 | Sergi López             |           3 | es, fr, it                            |                  3 |
-| nm3046678 | Ravi Prakash            |           3 | hi, ta, te                            |                  3 |
-| nm0422638 | Wen Jiang               |           3 | Putonghua, en, zh                     |                  3 |
-| nm1001243 | Khushbu Sundar          |           3 | ml, ta, te                            |                  3 |
-| nm0098395 | Miguel Bosé             |           3 | es, fr, it                            |                  3 |
-| nm0646037 | Daniel Olbrychski       |           3 | de, en, ru                            |                  3 |
-| nm0617736 | Macha Méril             |           3 | de, fr, it                            |                  3 |
-| nm0675409 | Mikael Persbrandt       |           3 | da, en, sv                            |                  3 |
-| nm1952830 | Mamta Mohandas          |           3 | ml, ta, te                            |                  3 |
-| nm0016646 | Guido Alberti           |           3 | es, fr, it                            |                  3 |
-| nm0006807 | Michèle Morgan          |           3 | en, fr, it                            |                  3 |
-| nm1289230 | Riyaz Khan              |           3 | hi, ml, ta                            |                  3 |
-| nm1645275 | Jue Huang               |           3 | Mandarin, Standard Chinese, zh        |                  3 |
-| nm1233224 | Fan Liao                |           3 | Putonghua, Standard Chinese, zh       |                  3 |
-| nm0955342 | Fengyi Zhang            |           3 | Mandarin, Putonghua, zh               |                  3 |
-| nm0632457 | Merab Ninidze           |           3 | de, en, ka                            |                  3 |
-| nm0419685 | Jaya Prada              |           3 | hi, ta, te                            |                  3 |
-| nm2178111 | Adithya Menon           |           3 | kn, ta, te                            |                  3 |
-| nm5294556 | Regena Cassandrra       |           3 | hi, ta, te                            |                  3 |
-| nm0159802 | Jesper Christensen      |           3 | da, en, sv                            |                  3 |
-| nm0845209 | Aitana Sánchez-Gijón    |           3 | en, es, it                            |                  3 |
+| Actor / actress | Languages | Language codes | Successful movies |
+|---|---|---|---|
+| Bruno Ganz | 5 | Swiss German, de, el, en, it | 7 |
+| Prakash Raj | 4 | hi, kn, ta, te | 38 |
+| Mohanlal | 4 | hi, ml, ta, te | 23 |
+| Jackie Chan | 4 | Cantonese, Mandarin, Yue Chinese, en | 18 |
+| Tabu | 4 | en, hi, ml, ta | 13 |
+| Amrish Puri | 4 | en, hi, ml, ta | 12 |
+| Ashish Vidyarthi | 4 | hi, ml, ta, te | 11 |
+| Kishore Kumar G. | 4 | kn, ml, ta, te | 10 |
+| Yun-Fat Chow | 4 | Cantonese, Mandarin, Putonghua, en | 10 |
+| Gong Li | 4 | Cantonese, Mandarin, Putonghua, zh | 10 |
+| Tinnu Anand | 4 | hi, ml, ta, te | 8 |
+| Franco Nero | 4 | de, en, es, it | 7 |
+| Atul Kulkarni | 4 | hi, kn, ta, te | 7 |
+| Jayaram | 4 | kn, ml, ta, te | 6 |
+| Leslie Cheung | 4 | Cantonese, Putonghua, en, zh | 6 |
+
+_First 15 of 137 rows. Full table: [results/explo_q6_actors_3plus_languages.csv](results/explo_q6_actors_3plus_languages.csv)._
 
 <!-- /results -->
 
@@ -1234,9 +414,9 @@ Agreement between the two ways of finding the original language (IMDb akas heuri
 
 <!-- results:explo_q6_language_methods_agreement -->
 
-|   films_with_both |   agreement_pct |
-|------------------:|----------------:|
-|             38264 |            77.6 |
+| Movies with both methods | Same language % |
+|---|---|
+| 38,264 | 77.6 |
 
 <!-- /results -->
 
@@ -1244,58 +424,25 @@ Agreement between the two ways of finding the original language (IMDb akas heuri
 
 <!-- results:explo_q7_early_peak_actors -->
 
-| nconst    | primaryName          |   first_year |   last_year |   span |   movies | peak_title                         |   peak_year |   peak_rating |   peak_position |   first_half |   second_half |   drop |
-|:----------|:---------------------|-------------:|------------:|-------:|---------:|:-----------------------------------|------------:|--------------:|----------------:|-------------:|--------------:|-------:|
-| nm0000043 | Veronica Lake        |         1941 |        1970 |     29 |       20 | Sullivan's Travels                 |        1941 |           7.9 |            0    |         6.42 |          2.5  |   3.92 |
-| nm0025618 | Mahesh Anand         |         1988 |        2019 |     31 |       33 | Abhimanyu                          |        1991 |           7.4 |            0.1  |         5.47 |          1.9  |   3.57 |
-| nm0939961 | Robert Woods         |         1966 |        2016 |     50 |       22 | My Name Is Pecos                   |        1966 |           6.1 |            0    |         5.12 |          1.7  |   3.42 |
-| nm0738553 | Artur Rolén          |         1918 |        1967 |     49 |       20 | The Outlaw and His Wife            |        1918 |           7.2 |            0    |         7.2  |          3.85 |   3.35 |
-| nm0060692 | Aleksey Batalov      |         1954 |        2007 |     53 |       16 | The Cranes Are Flying              |        1957 |           8.3 |            0.06 |         7.35 |          4.05 |   3.3  |
-| nm0562770 | Ken Maynard          |         1931 |        1970 |     39 |       19 | Harmony Trail                      |        1944 |           6.7 |            0.33 |         5.97 |          2.7  |   3.27 |
-| nm0936295 | Norman Wisdom        |         1953 |        2002 |     49 |       18 | A Stitch in Time                   |        1963 |           6.9 |            0.2  |         6.31 |          3.2  |   3.11 |
-| nm0044600 | Saroja Devi B.       |         1958 |        2023 |     65 |       16 | Babruvahana                        |        1977 |           8.9 |            0.29 |         7.98 |          5.07 |   2.91 |
-| nm0015629 | Tuncay Akça          |         1975 |        2018 |     43 |       19 | The Chaos Class Failed the Class   |        1975 |           8.3 |            0    |         6.73 |          3.9  |   2.83 |
-| nm0351352 | Coşkun Göğen         |         1975 |        2022 |     47 |       23 | Arkadasim                          |        1982 |           7.2 |            0.15 |         5.46 |          2.67 |   2.79 |
-| nm0008206 | Akbar Abdi           |         1987 |        2023 |     36 |       40 | Mother                             |        1990 |           8.4 |            0.08 |         6.46 |          3.69 |   2.77 |
-| nm0619870 | Reza Naji            |         1997 |        2025 |     28 |       18 | Children of Heaven                 |        1997 |           8.2 |            0    |         7.28 |          4.52 |   2.76 |
-| nm0613098 | Caroline Munro       |         1972 |        2020 |     48 |       19 | The Spy Who Loved Me               |        1977 |           7   |            0.1  |         5.58 |          2.83 |   2.75 |
-| nm0499614 | Ari Lehman           |         1978 |        2026 |     48 |       17 | Manny's Orphans                    |        1978 |           6.4 |            0    |         6.4  |          3.66 |   2.74 |
-| nm0007147 | Dev Anand            |         1951 |        2003 |     52 |       42 | Guide                              |        1965 |           8.4 |            0.27 |         7.11 |          4.43 |   2.68 |
-| nm0164967 | Robert Clarke        |         1945 |        1990 |     45 |       28 | The Enchanted Cottage              |        1945 |           7.5 |            0    |         5.49 |          2.87 |   2.62 |
-| nm0015145 | Halit Akçatepe       |         1972 |        2005 |     33 |       35 | The Chaos Class                    |        1975 |           9.1 |            0.09 |         7.16 |          4.57 |   2.59 |
-| nm0042820 | Suzan Avcı           |         1962 |        2003 |     41 |       40 | Before the Ice Thaws               |        1965 |           7.6 |            0.07 |         5.82 |          3.27 |   2.55 |
-| nm0006370 | Manoj Kumar          |         1962 |        1995 |     33 |       20 | My Name Is Joker                   |        1970 |           7.9 |            0.24 |         7.02 |          4.47 |   2.55 |
-| nm0838517 | Sumalatha            |         1980 |        2023 |     43 |       26 | Thoovanathumbikal                  |        1987 |           8.6 |            0.16 |         7.21 |          4.67 |   2.54 |
-| nm0518579 | Ulli Lommel          |         1964 |        2020 |     56 |       25 | Chinese Roulette                   |        1976 |           7.2 |            0.21 |         5.64 |          3.1  |   2.54 |
-| nm0454448 | Andrea King          |         1944 |        1994 |     50 |       24 | Ride the Pink Horse                |        1947 |           7.2 |            0.06 |         6.48 |          3.95 |   2.53 |
-| nm9969854 | Rekha                |         1986 |        2026 |     40 |       28 | In Harihar Nagar                   |        1990 |           8.6 |            0.1  |         7.34 |          4.89 |   2.45 |
-| nm0135988 | Lilli Carati         |         1975 |        2015 |     40 |       18 | Highway Racer                      |        1977 |           6.4 |            0.05 |         5.13 |          2.7  |   2.43 |
-| nm0006428 | Arlene Dahl          |         1947 |        1991 |     44 |       26 | Journey to the Center of the Earth |        1959 |           7   |            0.27 |         6.19 |          3.8  |   2.39 |
-| nm0557625 | Raju Shrestha        |         1972 |        2012 |     40 |       16 | Bawarchi                           |        1972 |           8.1 |            0    |         7    |          4.62 |   2.38 |
-| nm0093921 | Derek Bond           |         1947 |        1998 |     51 |       23 | Scott of the Antarctic             |        1948 |           7   |            0.02 |         6.08 |          3.7  |   2.38 |
-| nm0900568 | Rena Vlahopoulou     |         1962 |        1982 |     20 |       21 | The Robber Cries Thief!            |        1965 |           7.5 |            0.15 |         6.14 |          3.77 |   2.37 |
-| nm0450810 | Evelyn Keyes         |         1939 |        1989 |     50 |       34 | Gone with the Wind                 |        1939 |           8.2 |            0    |         6.52 |          4.15 |   2.37 |
-| nm0449431 | András Kern          |         1973 |        2016 |     43 |       22 | Cat City                           |        1986 |           8.2 |            0.3  |         7.19 |          4.83 |   2.36 |
-| nm0129316 | Giuliana Calandra    |         1973 |        2008 |     35 |       23 | Love & Anarchy                     |        1973 |           7.7 |            0    |         5.98 |          3.7  |   2.28 |
-| nm0200122 | William Daniels      |         1963 |        2025 |     62 |       16 | The Graduate                       |        1967 |           8   |            0.06 |         6.55 |          4.3  |   2.25 |
-| nm0215167 | Martin Dejdar        |         1987 |        2020 |     33 |       15 | Tichá bolest                       |        1991 |           8   |            0.12 |         6.32 |          4.07 |   2.25 |
-| nm0426958 | Johny                |         1984 |        2022 |     38 |       17 | Rajavinte Makan                    |        1986 |           7.7 |            0.05 |         7.1  |          4.86 |   2.24 |
-| nm0562920 | Virginia Mayo        |         1943 |        1997 |     54 |       47 | The Best Years of Our Lives        |        1946 |           8.1 |            0.06 |         6.19 |          3.95 |   2.24 |
-| nm0639684 | Margaret O'Brien     |         1942 |        2018 |     76 |       22 | Our Vines Have Tender Grapes       |        1945 |           7.6 |            0.04 |         6.73 |          4.5  |   2.23 |
-| nm0363055 | Harish               |         1991 |        2017 |     26 |       16 | Rowdy Inspector                    |        1992 |           6.9 |            0.04 |         5.22 |          3    |   2.22 |
-| nm0200645 | Ray Danton           |         1955 |        1975 |     20 |       26 | I'll Cry Tomorrow                  |        1955 |           7.2 |            0    |         6.1  |          3.9  |   2.2  |
-| nm1498467 | Kalasala Babu        |         1988 |        2017 |     29 |       29 | Paadha Mudhra                      |        1988 |           7.4 |            0    |         7.4  |          5.2  |   2.2  |
-| nm0052410 | Reggie Bannister     |         1976 |        2017 |     41 |       25 | Kenny & Company                    |        1976 |           7.1 |            0    |         6.26 |          4.07 |   2.19 |
-| nm0831905 | Harold J. Stone      |         1956 |        1980 |     24 |       18 | The Harder They Fall               |        1956 |           7.5 |            0    |         6.43 |          4.25 |   2.18 |
-| nm0001947 | Turhan Bey           |         1941 |        1994 |     53 |       20 | The Gay Falcon                     |        1941 |           6.5 |            0    |         5.94 |          3.8  |   2.14 |
-| nm0374974 | Helen                |         1957 |        2012 |     55 |       56 | Jewel Thief                        |        1967 |           7.9 |            0.18 |         6.63 |          4.51 |   2.12 |
-| nm0003813 | Liselotte Pulver     |         1951 |        1996 |     45 |       28 | One, Two, Three                    |        1961 |           7.8 |            0.22 |         6.4  |          4.3  |   2.1  |
-| nm0939209 | Kwong-Leung Wong     |         1987 |        2015 |     28 |       27 | School on Fire                     |        1988 |           7.4 |            0.04 |         6.27 |          4.18 |   2.09 |
-| nm5263646 | Viji Chandrashekhar  |         1981 |        2026 |     45 |       15 | Thillu Mullu                       |        1981 |           8.5 |            0    |         7.9  |          5.82 |   2.08 |
-| nm1372094 | Sardar Sohi          |         1983 |        2023 |     40 |       39 | Long Da Lishkara                   |        1983 |           8.6 |            0    |         8.6  |          6.52 |   2.08 |
-| nm1117706 | Mukhyamantri Chandru |         1987 |        2023 |     36 |       16 | Ondu Muthina Kathe                 |        1987 |           8.6 |            0    |         7.98 |          5.9  |   2.08 |
-| nm0407821 | Dinos Iliopoulos     |         1949 |        1995 |     46 |       34 | The Ogre of Athens                 |        1956 |           7.8 |            0.15 |         6.76 |          4.71 |   2.05 |
-| nm1371858 | Nirmal Rishi         |         1983 |        2026 |     43 |       48 | Long Da Lishkara                   |        1983 |           8.6 |            0    |         8.25 |          6.2  |   2.05 |
+| Actor / actress | First | Last | Movies | Best rated movie | Year | 1st half avg | 2nd half avg |
+|---|---|---|---|---|---|---|---|
+| Veronica Lake | 1941 | 1970 | 20 | Sullivan's Travels | 1941 | 6.42 | 2.5 |
+| Mahesh Anand | 1988 | 2019 | 33 | Abhimanyu | 1991 | 5.47 | 1.9 |
+| Robert Woods | 1966 | 2016 | 22 | My Name Is Pecos | 1966 | 5.12 | 1.7 |
+| Artur Rolén | 1918 | 1967 | 20 | The Outlaw and His Wife | 1918 | 7.2 | 3.85 |
+| Aleksey Batalov | 1954 | 2007 | 16 | The Cranes Are Flying | 1957 | 7.35 | 4.05 |
+| Ken Maynard | 1931 | 1970 | 19 | Harmony Trail | 1944 | 5.97 | 2.7 |
+| Norman Wisdom | 1953 | 2002 | 18 | A Stitch in Time | 1963 | 6.31 | 3.2 |
+| Saroja Devi B. | 1958 | 2023 | 16 | Babruvahana | 1977 | 7.98 | 5.07 |
+| Tuncay Akça | 1975 | 2018 | 19 | The Chaos Class Failed the Class | 1975 | 6.73 | 3.9 |
+| Coşkun Göğen | 1975 | 2022 | 23 | Arkadasim | 1982 | 5.46 | 2.67 |
+| Akbar Abdi | 1987 | 2023 | 40 | Mother | 1990 | 6.46 | 3.69 |
+| Reza Naji | 1997 | 2025 | 18 | Children of Heaven | 1997 | 7.28 | 4.52 |
+| Caroline Munro | 1972 | 2020 | 19 | The Spy Who Loved Me | 1977 | 5.58 | 2.83 |
+| Ari Lehman | 1978 | 2026 | 17 | Manny's Orphans | 1978 | 6.4 | 3.66 |
+| Dev Anand | 1951 | 2003 | 42 | Guide | 1965 | 7.11 | 4.43 |
+
+_First 15 of 50 rows. Full table: [results/explo_q7_early_peak_actors.csv](results/explo_q7_early_peak_actors.csv)._
 
 <!-- /results -->
 
@@ -1305,12 +452,12 @@ Role combinations:
 
 <!-- results:explo_q8_multi_talented_combinations -->
 
-| combination               |   count |
-|:--------------------------|--------:|
-| director + writer         |   74029 |
-| actor + director + writer |   26856 |
-| actor + writer            |   21719 |
-| actor + director          |    6052 |
+| Roles over the career | People |
+|---|---|
+| director + writer | 74,029 |
+| actor + director + writer | 26,856 |
+| actor + writer | 21,719 |
+| actor + director | 6,052 |
 
 <!-- /results -->
 
@@ -1318,21 +465,24 @@ Rating of the films where a person has several roles vs a single role:
 
 <!-- results:explo_q8_multi_vs_single_role -->
 
-|   people |   avg_rating_multi_role_films |   avg_rating_single_role_films |   pct_people_better_in_multi_role |
-|---------:|------------------------------:|-------------------------------:|----------------------------------:|
-|    55436 |                         6.026 |                          5.978 |                              50.6 |
+| Metric | Value |
+|---|---|
+| People with both kinds of movies | 55,436 |
+| Average rating, several roles | 6.03 |
+| Average rating, one role | 5.98 |
+| % of people better with several roles | 50.6 |
 
 <!-- /results -->
 
 <!-- results:explo_q8_rating_by_role_combination -->
 
-| film_roles                |   person_film_pairs |   avg_rating |   avg_votes |
-|:--------------------------|--------------------:|-------------:|------------:|
-| single role               |              468216 |        5.937 |       10076 |
-| director + writer         |              178541 |        6.154 |        3778 |
-| actor + director + writer |               23347 |        5.954 |        1922 |
-| actor + writer            |               22334 |        5.869 |        4031 |
-| actor + director          |                6833 |        5.913 |        2869 |
+| Roles in the same movie | Person-movie pairs | Average rating | Average votes |
+|---|---|---|---|
+| single role | 468,216 | 5.94 | 10,076 |
+| director + writer | 178,541 | 6.15 | 3,778 |
+| actor + director + writer | 23,347 | 5.95 | 1,922 |
+| actor + writer | 22,334 | 5.87 | 4,031 |
+| actor + director | 6,833 | 5.91 | 2,869 |
 
 <!-- /results -->
 
@@ -1340,38 +490,25 @@ Most frequent multi-role professionals (films with 10,000 votes or more):
 
 <!-- results:explo_q8_top_multi_talented -->
 
-| nconst    | primaryName          |   multi_role_films |   avg_rating_multi |   avg_rating_single |
-|:----------|:---------------------|-------------------:|-------------------:|--------------------:|
-| nm0000095 | Woody Allen          |                 54 |               6.89 |                5.95 |
-| nm0000142 | Clint Eastwood       |                 26 |               6.89 |                6.84 |
-| nm0000230 | Sylvester Stallone   |                 21 |               6.49 |                5.55 |
-| nm0001053 | Ethan Coen           |                 21 |               7.13 |                6.19 |
-| nm0001054 | Joel Coen            |                 20 |               7.31 |                6.3  |
-| nm0001191 | Adam Sandler         |                 18 |               5.52 |                6.2  |
-| nm0000697 | Billy Wilder         |                 17 |               7.69 |                6.61 |
-| nm0000108 | Luc Besson           |                 17 |               6.63 |                6    |
-| nm0000041 | Akira Kurosawa       |                 17 |               8.04 |                7.06 |
-| nm0000591 | Roman Polanski       |                 17 |               7.21 |                6.22 |
-| nm0001675 | Robert Rodriguez     |                 16 |               5.93 |                5.69 |
-| nm0000005 | Ingmar Bergman       |                 16 |               7.87 |                6.53 |
-| nm0001348 | Werner Herzog        |                 16 |               7.26 |                6.42 |
-| nm0000500 | Richard Linklater    |                 16 |               7.16 |                6.61 |
-| nm0000231 | Oliver Stone         |                 15 |               7.03 |                6.33 |
-| nm0005363 | Guy Ritchie          |                 14 |               6.86 |                6.87 |
-| nm0003620 | Kevin Smith          |                 14 |               6.34 |                5.35 |
-| nm0000416 | Terry Gilliam        |                 14 |               7.11 |                6.93 |
-| nm0001392 | Peter Jackson        |                 14 |               7.6  |                6.7  |
-| nm0796117 | M. Night Shyamalan   |                 14 |               6.14 |                6.15 |
-| nm0000338 | Francis Ford Coppola |                 14 |               6.94 |                6.24 |
-| nm0000233 | Quentin Tarantino    |                 14 |               7.86 |                6.91 |
-| nm0000464 | Jim Jarmusch         |                 14 |               6.99 |                6.62 |
-| nm0000343 | David Cronenberg     |                 13 |               6.52 |                6.37 |
-| nm0001403 | Neil Jordan          |                 13 |               6.57 |                6.47 |
-| nm0000490 | Spike Lee            |                 13 |               6.91 |                6.91 |
-| nm0027572 | Wes Anderson         |                 13 |               7.32 |                5.6  |
-| nm0001885 | Lars von Trier       |                 13 |               7.09 |                4.62 |
-| nm1347153 | Tyler Perry          |                 13 |               5.48 |                6.43 |
-| nm0948000 | Cem Yılmaz           |                 12 |               6.9  |                7.27 |
+| Person | Movies with several roles | Average rating (several roles) | Average rating (one role) |
+|---|---|---|---|
+| Woody Allen | 54 | 6.89 | 5.95 |
+| Clint Eastwood | 26 | 6.89 | 6.84 |
+| Sylvester Stallone | 21 | 6.49 | 5.55 |
+| Ethan Coen | 21 | 7.13 | 6.19 |
+| Joel Coen | 20 | 7.31 | 6.3 |
+| Adam Sandler | 18 | 5.52 | 6.2 |
+| Billy Wilder | 17 | 7.69 | 6.61 |
+| Luc Besson | 17 | 6.63 | 6 |
+| Akira Kurosawa | 17 | 8.04 | 7.06 |
+| Roman Polanski | 17 | 7.21 | 6.22 |
+| Robert Rodriguez | 16 | 5.93 | 5.69 |
+| Ingmar Bergman | 16 | 7.87 | 6.53 |
+| Werner Herzog | 16 | 7.26 | 6.42 |
+| Richard Linklater | 16 | 7.16 | 6.61 |
+| Oliver Stone | 15 | 7.03 | 6.33 |
+
+_First 15 of 30 rows. Full table: [results/explo_q8_top_multi_talented.csv](results/explo_q8_top_multi_talented.csv)._
 
 <!-- /results -->
 
@@ -1385,13 +522,13 @@ Selection (top 10 films per genre and year, 1980-2025, and up to 6 candidate pri
 
 <!-- results:enrichment_selection -->
 
-| metric | value |
+| Metric | Value |
 |---|---|
-| film_genre_year_rows | 9090 |
-| unique_films | 6160 |
-| genre_year_groups | 979 |
-| candidate_principal_rows | 36934 |
-| unique_candidate_people | 22227 |
+| Film / genre / year rows | 9,090 |
+| Unique films | 6,160 |
+| (genre, year) groups | 979 |
+| Candidate principals (film, person) | 36,934 |
+| Unique candidate people | 22,227 |
 
 <!-- /results -->
 
@@ -1399,14 +536,14 @@ Result of the collection:
 
 <!-- results:enrichment_summary -->
 
-| metric | value |
+| Metric | Value |
 |---|---|
-| film_rows | 9090 |
-| unique_films | 6160 |
-| films_with_synopsis | 5831 |
-| people_rows | 18479 |
-| unique_people | 10522 |
-| people_with_biography | 8954 |
+| Film / genre / year rows | 9,090 |
+| Unique films | 6,160 |
+| Films with a synopsis | 5,831 |
+| Principals kept (film, person) | 18,479 |
+| Unique people kept | 10,522 |
+| People with a biography | 8,954 |
 
 <!-- /results -->
 
@@ -1414,12 +551,12 @@ Films by status:
 
 <!-- results:enrichment_films_status -->
 
-| status                       |   count |
-|:-----------------------------|--------:|
-| ok                           |    5352 |
-| no_plot_section_lead_used    |     479 |
-| no_english_wikipedia_article |     217 |
-| no_wikidata_item             |     112 |
+| Status | Films |
+|---|---|
+| ok | 5,352 |
+| no_plot_section_lead_used | 479 |
+| no_english_wikipedia_article | 217 |
+| no_wikidata_item | 112 |
 
 <!-- /results -->
 
@@ -1427,17 +564,17 @@ Wikipedia section used as synopsis:
 
 <!-- results:enrichment_synopsis_sections -->
 
-| synopsis_section   |   films |   avg_words |
-|:-------------------|--------:|------------:|
-| Plot               |    4858 |         558 |
-| lead               |     479 |          95 |
-| Synopsis           |     351 |         288 |
-| Summary            |      54 |         258 |
-| Premise            |      48 |          74 |
-| Plot summary       |      32 |         363 |
-| Plot synopsis      |       4 |         425 |
-| Story              |       3 |         630 |
-| Storyline          |       2 |         243 |
+| Wikipedia section | Films | Average words |
+|---|---|---|
+| Plot | 4,858 | 558 |
+| lead | 479 | 95 |
+| Synopsis | 351 | 288 |
+| Summary | 54 | 258 |
+| Premise | 48 | 74 |
+| Plot summary | 32 | 363 |
+| Plot synopsis | 4 | 425 |
+| Story | 3 | 630 |
+| Storyline | 2 | 243 |
 
 <!-- /results -->
 
@@ -1445,12 +582,12 @@ People by status:
 
 <!-- results:enrichment_people_status -->
 
-| status                       |   count |
-|:-----------------------------|--------:|
-| ok                           |    8954 |
-| no_wikidata_item             |    1083 |
-| no_english_wikipedia_article |     484 |
-| wikipedia_page_missing       |       1 |
+| Status | People |
+|---|---|
+| ok | 8,954 |
+| no_wikidata_item | 1,083 |
+| no_english_wikipedia_article | 484 |
+| wikipedia_page_missing | 1 |
 
 <!-- /results -->
 
@@ -1458,12 +595,12 @@ Number of biographies found per film:
 
 <!-- results:enrichment_biographies_per_film -->
 
-|   bios |   count |
-|-------:|--------:|
-|      0 |     203 |
-|      1 |     306 |
-|      2 |     392 |
-|      3 |    5259 |
+| Biographies found | Films |
+|---|---|
+| 0 | 203 |
+| 1 | 306 |
+| 2 | 392 |
+| 3 | 5,259 |
 
 <!-- /results -->
 
@@ -1471,45 +608,35 @@ Samples (the full enriched tables are in `data/enrichment/films_enriched` and `d
 
 <!-- results:enrichment_sample_films -->
 
-| genre     |   startYear |   rank | primaryTitle                                   | source_url                                                                                        | synopsis_start                                                                                                                                                      |
-|:----------|------------:|-------:|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Action    |        2025 |      1 | Demon Slayer: Kimetsu No Yaiba Infinity Castle | https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Infinity_Castle | After recovering from Kagaya Ubuyashiki's trap and subduing Tamayo, Muzan Kibutsuji retreats into his dimensional stronghold, the Infinity Castle, and traps the... |
-| Action    |        2025 |      2 | Chainsaw Man - The Movie: Reze Arc             | https://en.wikipedia.org/wiki/Chainsaw_Man_%E2%80%93_The_Movie:_Reze_Arc                          | Following Katana Man's defeat, Public Safety division leader Makima assigns the fanatical Shark Fiend Beam as temporary partner to the devil hunter Denji (Chain... |
-| Action    |        2025 |      3 | Dhurandhar                                     | https://en.wikipedia.org/wiki/Dhurandhar                                                          | On 30 December 1999, Minister of External Affairs Devavrat Kapoor and Ajay Sanyal, Director of the Intelligence Bureau negotiate with terrorist Zahoor Mistry to... |
-| Action    |        2025 |      4 | Kantara: A Legend - Chapter 1                  | https://en.wikipedia.org/wiki/Kantara:_Chapter_1                                                  | Set during the reign of the Kadamba dynasty in ancient coastal Karnataka, the story explores the mythical origins of the sacred traditions and divine guardians ... |
-| Action    |        2025 |      5 | Ne Zha 2                                       | https://en.wikipedia.org/wiki/Ne_Zha_2                                                            | After Ne Zha and Ao Bing are struck by godly lightning together, their bodies are destroyed. To prevent their souls from dying, Master Taiyi Zhenren exhausts hi... |
-| Action    |        2025 |      6 | How to Train Your Dragon                       | https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)                                | Dragons frequently attack the Viking village of Berk, stealing livestock and endangering villagers. Hiccup Horrendous Haddock III, the 16-year-old outcast son o... |
-| Action    |        2025 |      7 | Baahubali: The Epic                            | https://en.wikipedia.org/wiki/Baahubali:_The_Epic                                                 | In the beginning, injured Rajmata Sivagami Devi flees to the Amburi Village with a baby. She successfully kills the two armed soldiers sent to kill her, but dro... |
-| Action    |        2025 |      9 | Lokah Chapter One: Chandra                     | https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra                                            | In a war-torn city, Chandra fights a female assassin sent by Ishtar and escapes from a ruined building. In the present, Chandra is summoned from Sweden to Banga... |
-| Action    |        2025 |     10 | Rolugunta Soori                                | https://en.wikipedia.org/wiki/Rolugunta_Suri                                                      | Rolugunta Suri is a 2025 Indian Telugu-language action drama film written, directed, and filmed by Anil Kumar Palla. The film is produced by Sowmya Chandini Pal... |
-| Adventure |        2025 |      1 | Demon Slayer: Kimetsu No Yaiba Infinity Castle | https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Infinity_Castle | After recovering from Kagaya Ubuyashiki's trap and subduing Tamayo, Muzan Kibutsuji retreats into his dimensional stronghold, the Infinity Castle, and traps the... |
-| Adventure |        2025 |      2 | Chainsaw Man - The Movie: Reze Arc             | https://en.wikipedia.org/wiki/Chainsaw_Man_%E2%80%93_The_Movie:_Reze_Arc                          | Following Katana Man's defeat, Public Safety division leader Makima assigns the fanatical Shark Fiend Beam as temporary partner to the devil hunter Denji (Chain... |
-| Adventure |        2025 |      3 | Kantara: A Legend - Chapter 1                  | https://en.wikipedia.org/wiki/Kantara:_Chapter_1                                                  | Set during the reign of the Kadamba dynasty in ancient coastal Karnataka, the story explores the mythical origins of the sacred traditions and divine guardians ... |
-| Adventure |        2025 |      4 | The Yellow Tie                                 | https://en.wikipedia.org/wiki/The_Yellow_Tie                                                      | The Yellow Tie (Romanian: Cravata Galbenă) is a biographical drama film directed and co-written by Serge Ioan Celibidachi about his father, conductor and compos... |
-| Adventure |        2025 |      5 | Gopi Galla Goa Trip (3GT)                      | https://en.wikipedia.org/wiki/Gopi_Galla_Goa_Trip                                                 | Gopi Galla Goa Trip is a 2025 Indian Telugu-language coming-of-age road drama film written by Rohit–Sasi and directed by Rohit Penumatsa. The film stars Ajith M... |
-| Adventure |        2025 |      6 | Ne Zha 2                                       | https://en.wikipedia.org/wiki/Ne_Zha_2                                                            | After Ne Zha and Ao Bing are struck by godly lightning together, their bodies are destroyed. To prevent their souls from dying, Master Taiyi Zhenren exhausts hi... |
+| Movie | Year | Genre | Rank | Source | Synopsis (start) |
+|---|---|---|---|---|---|
+| Demon Slayer: Kimetsu No Yaiba Infinity Castle | 2025 | Action | 1 | [link](https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Infinity_Castle) | After recovering from Kagaya Ubuyashiki's trap and subduing Tamayo, Muzan Kibutsuji retreats into his dimensional stronghold, the Infinity Castle, and traps the... |
+| Chainsaw Man - The Movie: Reze Arc | 2025 | Action | 2 | [link](https://en.wikipedia.org/wiki/Chainsaw_Man_%E2%80%93_The_Movie:_Reze_Arc) | Following Katana Man's defeat, Public Safety division leader Makima assigns the fanatical Shark Fiend Beam as temporary partner to the devil hunter Denji (Chain... |
+| Dhurandhar | 2025 | Action | 3 | [link](https://en.wikipedia.org/wiki/Dhurandhar) | On 30 December 1999, Minister of External Affairs Devavrat Kapoor and Ajay Sanyal, Director of the Intelligence Bureau negotiate with terrorist Zahoor Mistry to... |
+| Kantara: A Legend - Chapter 1 | 2025 | Action | 4 | [link](https://en.wikipedia.org/wiki/Kantara:_Chapter_1) | Set during the reign of the Kadamba dynasty in ancient coastal Karnataka, the story explores the mythical origins of the sacred traditions and divine guardians ... |
+| Ne Zha 2 | 2025 | Action | 5 | [link](https://en.wikipedia.org/wiki/Ne_Zha_2) | After Ne Zha and Ao Bing are struck by godly lightning together, their bodies are destroyed. To prevent their souls from dying, Master Taiyi Zhenren exhausts hi... |
+| How to Train Your Dragon | 2025 | Action | 6 | [link](https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(2025_film)) | Dragons frequently attack the Viking village of Berk, stealing livestock and endangering villagers. Hiccup Horrendous Haddock III, the 16-year-old outcast son o... |
+| Baahubali: The Epic | 2025 | Action | 7 | [link](https://en.wikipedia.org/wiki/Baahubali:_The_Epic) | In the beginning, injured Rajmata Sivagami Devi flees to the Amburi Village with a baby. She successfully kills the two armed soldiers sent to kill her, but dro... |
+| Lokah Chapter One: Chandra | 2025 | Action | 9 | [link](https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra) | In a war-torn city, Chandra fights a female assassin sent by Ishtar and escapes from a ruined building. In the present, Chandra is summoned from Sweden to Banga... |
+
+_First 8 of 15 rows. Full table: [results/enrichment_sample_films.csv](results/enrichment_sample_films.csv)._
 
 <!-- /results -->
 
 <!-- results:enrichment_sample_people -->
 
-| primaryName                | category   | source_url                                            | biography_start                                                                                                                                                        |
-|:---------------------------|:-----------|:------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 'Country' Winston Marshall | self       | https://en.wikipedia.org/wiki/Winston_Marshall        | Winston Aubrey Aladar Marshall (born 20 December 1987) is an English podcaster, and musician. He is the former banjoist and lead guitarist of the folk rock band...    |
-| 'University' Jeevan        | actor      | https://en.wikipedia.org/wiki/Jeevan_(Tamil_actor)    | Jeevan (born Vijayabaskar Rangaraj) is an Indian actor in the Tamil film industry. He first appeared in the film University (2002). However, this was followed b...    |
-| 'Weird Al' Yankovic        | actor      | https://en.wikipedia.org/wiki/%22Weird_Al%22_Yankovic | Alfred Matthew "Weird Al" Yankovic (born October 23, 1959) is an American musician. Yankovic is known for writing and performing comedy songs that often parody ...    |
-| 9m88                       | actress    | https://en.wikipedia.org/wiki/9m88                    | Joanne Tang Yu-chi (Chinese: 湯毓綺; pinyin: Tāng Yùqǐ; born November 20, 1990), better known by her stage name 9m88, is a Taiwanese singer, songwriter, and actres... |
-| A-Trak                     | self       | https://en.wikipedia.org/wiki/A-Trak                  | Alain Macklovitch (born March 30, 1982), known professionally as A-Trak, is a Canadian DJ, record producer, and record executive. He came to prominence in 1997 ...    |
-| A.B. Quintanilla           | self       | https://en.wikipedia.org/wiki/A.B._Quintanilla        | Abraham Isaac "A.B." Quintanilla III (born December 13, 1963) is an American record producer, songwriter, and musician. Dubbed the "King of Cumbia" for his infl...    |
-| A.J. Cook                  | actress    | https://en.wikipedia.org/wiki/A._J._Cook              | Andrea Joy Cook (born July 22, 1978) is a Canadian actress. She is best known for her role as Supervisory Special Agent Jennifer "JJ" Jareau on the CBS crime dr...    |
-| A.T.M. Shamsuzzaman        | actor      | https://en.wikipedia.org/wiki/A._T._M._Shamsuzzaman   | Abu Taher Mohammad Shamsuzzaman (Bengali: আবু তাহের মোহাম্মদ শামসুজ্জ়ামান; 10 September 1941 – 20 February 2021) was a Bangladeshi film and television actor, d...          |
-| AC/DC                      | self       | https://en.wikipedia.org/wiki/AC/DC                   | AC/DC are an Australian rock band formed in Sydney in 1973. Their music has been variously described as hard rock, blues rock and heavy metal, although the band...    |
-| AJ Bowen                   | actor      | https://en.wikipedia.org/wiki/A._J._Bowen             | Alfred Charles "A. J." Bowen Jr. (born December 21, 1977) is an American actor and producer. He starred in The Signal (2007) and A Horrible Way to Die (2010)....      |
-| AJ Michalka                | actress    | https://en.wikipedia.org/wiki/AJ_Michalka             | Amanda Joy "AJ" Michalka ( mee-SHAH-kə; (born April 10, 1991) is an American actress, musician and singer-songwriter who is one half of the musical duo Aly & AJ...    |
-| Aadhi                      | actor      | https://en.wikipedia.org/wiki/Aadhi_Pinisetty         | Sai Pradeep Kumar (born 14 December 1982), his stage name as Aadhi Pinisetty, is an Indian actor who appears in Tamil and Telugu films. He is the recipient of a...    |
-| Aadukalam Naren            | actor      | https://en.wikipedia.org/wiki/Aadukalam_Naren         | Aadukalam Naren (born Narayanan) is an Indian actor who has appears in Tamil and Telugu films, mainly playing supporting and antagonistic roles. He made his deb...    |
-| Aamani                     | actress    | https://en.wikipedia.org/wiki/Aamani                  | Manjula, commonly known as Aamani (born 16 November 1972), is an Indian actress and politician who works primarily in Telugu films in addition to a few Tamil an...    |
-| Aamir Khan                 | actor      | https://en.wikipedia.org/wiki/Aamir_Khan              | Aamir Hussain Khan (pronounced [ˈaːmɪr xaːn]; born 14 March 1965) is an Indian actor, filmmaker, and television personality who works in Hindi films. Referred t...    |
+| Person | Role | Source | Biography (start) |
+|---|---|---|---|
+| 'Country' Winston Marshall | self | [link](https://en.wikipedia.org/wiki/Winston_Marshall) | Winston Aubrey Aladar Marshall (born 20 December 1987) is an English podcaster, and musician. He is the former banjoist and lead guitarist of the folk rock band... |
+| 'University' Jeevan | actor | [link](https://en.wikipedia.org/wiki/Jeevan_(Tamil_actor)) | Jeevan (born Vijayabaskar Rangaraj) is an Indian actor in the Tamil film industry. He first appeared in the film University (2002). However, this was followed b... |
+| 'Weird Al' Yankovic | actor | [link](https://en.wikipedia.org/wiki/%22Weird_Al%22_Yankovic) | Alfred Matthew "Weird Al" Yankovic (born October 23, 1959) is an American musician. Yankovic is known for writing and performing comedy songs that often parody ... |
+| 9m88 | actress | [link](https://en.wikipedia.org/wiki/9m88) | Joanne Tang Yu-chi (Chinese: 湯毓綺; pinyin: Tāng Yùqǐ; born November 20, 1990), better known by her stage name 9m88, is a Taiwanese singer, songwriter, and actres... |
+| A-Trak | self | [link](https://en.wikipedia.org/wiki/A-Trak) | Alain Macklovitch (born March 30, 1982), known professionally as A-Trak, is a Canadian DJ, record producer, and record executive. He came to prominence in 1997 ... |
+| A.B. Quintanilla | self | [link](https://en.wikipedia.org/wiki/A.B._Quintanilla) | Abraham Isaac "A.B." Quintanilla III (born December 13, 1963) is an American record producer, songwriter, and musician. Dubbed the "King of Cumbia" for his infl... |
+| A.J. Cook | actress | [link](https://en.wikipedia.org/wiki/A._J._Cook) | Andrea Joy Cook (born July 22, 1978) is a Canadian actress. She is best known for her role as Supervisory Special Agent Jennifer "JJ" Jareau on the CBS crime dr... |
+| A.T.M. Shamsuzzaman | actor | [link](https://en.wikipedia.org/wiki/A._T._M._Shamsuzzaman) | Abu Taher Mohammad Shamsuzzaman (Bengali: আবু তাহের মোহাম্মদ শামসুজ্জ়ামান; 10 September 1941 – 20 February 2021) was a Bangladeshi film and television actor, d... |
+
+_First 8 of 15 rows. Full table: [results/enrichment_sample_people.csv](results/enrichment_sample_people.csv)._
 
 <!-- /results -->
 
@@ -1523,17 +650,17 @@ Streaming metrics of the test run:
 
 <!-- results:streaming_metrics -->
 
-| metric | value |
+| Metric | Value |
 |---|---|
-| micro_batches | 123 |
-| input_rows | 1602 |
-| avg_input_rows_per_second | 1.31 |
-| avg_processed_rows_per_second | 17.96 |
-| avg_trigger_execution_ms | 727 |
-| edits_received | 1602 |
-| distinct_matched_edits | 29 |
-| watermark | 10 minutes |
-| window | 5 minutes |
+| Micro-batches | 123 |
+| Rows read from Kafka | 1,602 |
+| Average input rows / second | 1.31 |
+| Average processed rows / second | 17.96 |
+| Average micro-batch duration (ms) | 727 |
+| Edits received | 1,602 |
+| Edits matching the IMDb data | 29 |
+| Watermark | 10 minutes |
+| Window | 5 minutes |
 
 <!-- /results -->
 
@@ -1541,12 +668,12 @@ Matched edits by match type:
 
 <!-- results:streaming_matches_by_type -->
 
-| match_type   | kind   |   edits |   imdb_entities |
-|:-------------|:-------|--------:|----------------:|
-| exact        | film   |       4 |               4 |
-| exact        | person |       6 |               5 |
-| name         | film   |      16 |              15 |
-| name         | person |      10 |               9 |
+| Match type | Kind | Matched edits | IMDb films / people |
+|---|---|---|---|
+| exact | film | 4 | 4 |
+| exact | person | 6 | 5 |
+| name | film | 16 | 15 |
+| name | person | 10 | 9 |
 
 <!-- /results -->
 
@@ -1554,33 +681,25 @@ Most edited matched pages:
 
 <!-- results:streaming_top_matched_pages -->
 
-| title                                    | imdb_name                                | kind   | match_type   |   edits |
-|:-----------------------------------------|:-----------------------------------------|:-------|:-------------|--------:|
-| 1917                                     | 1917                                     | film   | name         |       2 |
-| Asim Azhar                               | Asim Azhar                               | person | name         |       2 |
-| John Hargreaves (actor)                  | John Hargreaves                          | person | exact        |       2 |
-| A Christmas Carol (1984 film)            | A Christmas Carol                        | film   | name         |       1 |
-| Alexander Skarsgård                      | Alexander Skarsgård                      | person | name         |       1 |
-| Bill Noble                               | Bill Noble                               | person | name         |       1 |
-| Carly Rae Jepsen                         | Carly Rae Jepsen                         | person | name         |       1 |
-| Donnie Dunagan                           | Donnie Dunagan                           | person | name         |       1 |
-| Frank Finlay                             | Frank Finlay                             | person | name         |       1 |
-| Frank Finlay                             | Frank Finlay                             | person | exact        |       1 |
-| Hiroki Yasumoto                          | Hiroki Yasumoto                          | person | name         |       1 |
-| Hiroki Yasumoto                          | Hiroki Yasumoto                          | person | exact        |       1 |
-| Isle of Dogs (film)                      | Isle of Dogs                             | film   | exact        |       1 |
-| Isle of Dogs (film)                      | Isle of Dogs                             | film   | name         |       1 |
-| Jade                                     | Jade                                     | film   | name         |       1 |
-| Jude Hill                                | Jude Hill                                | person | name         |       1 |
-| Lou Goossens                             | Lou Goossens                             | person | exact        |       1 |
-| Morning glory                            | Morning Glory                            | film   | name         |       1 |
-| Mortal Kombat                            | Mortal Kombat                            | film   | name         |       1 |
-| Other Mommy                              | Other Mommy                              | film   | name         |       1 |
-| The Avengers (2012 film)                 | The Avengers                             | film   | exact        |       1 |
-| The Avengers (2012 film)                 | The Avengers                             | film   | name         |       1 |
-| The Beatles                              | The Beatles                              | person | exact        |       1 |
-| The Beatles                              | The Beatles                              | person | name         |       1 |
-| The Hunger Games: Sunrise on the Reaping | The Hunger Games: Sunrise on the Reaping | film   | name         |       1 |
+| Wikipedia page | Kind | Match type | Edits |
+|---|---|---|---|
+| 1917 | film | name | 2 |
+| Asim Azhar | person | name | 2 |
+| John Hargreaves (actor) | person | exact | 2 |
+| A Christmas Carol (1984 film) | film | name | 1 |
+| Alexander Skarsgård | person | name | 1 |
+| Bill Noble | person | name | 1 |
+| Carly Rae Jepsen | person | name | 1 |
+| Donnie Dunagan | person | name | 1 |
+| Frank Finlay | person | name | 1 |
+| Frank Finlay | person | exact | 1 |
+| Hiroki Yasumoto | person | name | 1 |
+| Hiroki Yasumoto | person | exact | 1 |
+| Isle of Dogs (film) | film | exact | 1 |
+| Isle of Dogs (film) | film | name | 1 |
+| Jade | film | name | 1 |
+
+_First 15 of 25 rows. Full table: [results/streaming_top_matched_pages.csv](results/streaming_top_matched_pages.csv)._
 
 <!-- /results -->
 
@@ -1588,16 +707,16 @@ Matched edits per 5-minute window:
 
 <!-- results:streaming_matches_per_window -->
 
-| window_start        | match_type   |   matched_edits |
-|:--------------------|:-------------|----------------:|
-| 2026-11-28 11:05:00 | exact        |               1 |
-| 2026-11-28 11:05:00 | name         |               3 |
-| 2026-11-28 11:10:00 | exact        |               2 |
-| 2026-11-28 11:10:00 | name         |               8 |
-| 2026-11-28 11:15:00 | exact        |               4 |
-| 2026-11-28 11:15:00 | name         |               9 |
-| 2026-11-28 11:20:00 | exact        |               3 |
-| 2026-11-28 11:20:00 | name         |               6 |
+| Window start (UTC) | Match type | Matched edits |
+|---|---|---|
+| 2026-11-28 11:05:00 | exact | 1 |
+| 2026-11-28 11:05:00 | name | 3 |
+| 2026-11-28 11:10:00 | exact | 2 |
+| 2026-11-28 11:10:00 | name | 8 |
+| 2026-11-28 11:15:00 | exact | 4 |
+| 2026-11-28 11:15:00 | name | 9 |
+| 2026-11-28 11:20:00 | exact | 3 |
+| 2026-11-28 11:20:00 | name | 6 |
 
 <!-- /results -->
 
@@ -1605,13 +724,13 @@ All English Wikipedia article edits per 5-minute window: final count, matched ed
 
 <!-- results:streaming_all_edits_per_window -->
 
-| window_start        |   edits |   matched_edits |   streamed_edits | finalised_by_watermark   |   matched_pct |
-|:--------------------|--------:|----------------:|-----------------:|:-------------------------|--------------:|
-| 2026-11-28 11:00:00 |       5 |               0 |                5 | True                     |          0    |
-| 2026-11-28 11:05:00 |     368 |               3 |              368 | True                     |          0.82 |
-| 2026-11-28 11:10:00 |     415 |               8 |                  | False                    |          1.93 |
-| 2026-11-28 11:15:00 |     420 |              10 |                  | False                    |          2.38 |
-| 2026-11-28 11:20:00 |     394 |               8 |                  | False                    |          2.03 |
+| Window start (UTC) | Edits received | Matched edits | Matched % | Finalised by the watermark |
+|---|---|---|---|---|
+| 2026-11-28 11:00:00 | 5 | 0 | 0 | True |
+| 2026-11-28 11:05:00 | 368 | 3 | 0.82 | True |
+| 2026-11-28 11:10:00 | 415 | 8 | 1.93 | False |
+| 2026-11-28 11:15:00 | 420 | 10 | 2.38 | False |
+| 2026-11-28 11:20:00 | 394 | 8 | 2.03 | False |
 
 <!-- /results -->
 
@@ -1619,9 +738,12 @@ Delay between the edit (event time) and its arrival in Kafka:
 
 <!-- results:streaming_delays -->
 
-|   matches |   delay_p50_s |   delay_p95_s |   delay_max_s |
-|----------:|--------------:|--------------:|--------------:|
-|        36 |             3 |            13 |            14 |
+| Metric | Value |
+|---|---|
+| Matched edits | 36 |
+| Median delay (s) | 3 |
+| 95th percentile delay (s) | 13 |
+| Maximum delay (s) | 14 |
 
 <!-- /results -->
 
@@ -1629,33 +751,20 @@ Sample of matched edits:
 
 <!-- results:streaming_matches_sample -->
 
-| event_time          | title                       | imdb_id    | kind   | match_type   | user             | bot   |   size_diff |   delay_seconds |
-|:--------------------|:----------------------------|:-----------|:-------|:-------------|:-----------------|:------|------------:|----------------:|
-| 2026-11-28 11:05:31 | The Beatles                 | nm1397313  | person | exact        | DrKay            | False |          19 |              13 |
-| 2026-11-28 11:05:31 | The Beatles                 | nm1397313  | person | name         | DrKay            | False |          19 |              13 |
-| 2026-11-28 11:09:12 | Asim Azhar                  | nm8344687  | person | name         | NarazNaNa        | False |         235 |               4 |
-| 2026-11-28 11:09:17 | 1917                        | tt8579674  | film   | name         | Rcb1             | False |         -67 |               4 |
-| 2026-11-28 11:10:48 | Frank Finlay                | nm0277975  | person | exact        | ~2026-58178-73   | False |         -19 |               3 |
-| 2026-11-28 11:10:48 | Frank Finlay                | nm0277975  | person | name         | ~2026-58178-73   | False |         -19 |               3 |
-| 2026-11-28 11:10:58 | The Transformers: The Movie | tt0092106  | film   | exact        | ~2026-61393-31   | False |           9 |               3 |
-| 2026-11-28 11:10:58 | The Transformers: The Movie | tt0092106  | film   | name         | ~2026-61393-31   | False |           9 |               3 |
-| 2026-11-28 11:11:22 | We Bury the Dead            | tt29713093 | film   | name         | ~2026-59731-44   | False |        -161 |               2 |
-| 2026-11-28 11:11:23 | The Runaways                | tt1017451  | film   | name         | GünniX           | False |          -8 |               3 |
-| 2026-11-28 11:11:46 | 1917                        | tt8579674  | film   | name         | Rcb1             | False |        -100 |               4 |
-| 2026-11-28 11:13:27 | Bill Noble                  | nm1484983  | person | name         | Primefac         | False |        -440 |               1 |
-| 2026-11-28 11:14:38 | The Quiet                   | tt0414951  | film   | name         | SchlurcherBot    | True  |           4 |               3 |
-| 2026-11-28 11:14:43 | Asim Azhar                  | nm8344687  | person | name         | NarazNaNa        | False |         -33 |               3 |
-| 2026-11-28 11:15:35 | Carly Rae Jepsen            | nm4946551  | person | name         | ~2026-62558-52   | False |           5 |              14 |
-| 2026-11-28 11:16:05 | John Hargreaves (actor)     | nm0362970  | person | exact        | Lattesandtimtams | False |         871 |               3 |
-| 2026-11-28 11:17:10 | Donnie Dunagan              | nm0241760  | person | name         | ~2026-62468-91   | False |          24 |               4 |
-| 2026-11-28 11:17:36 | Hiroki Yasumoto             | nm1948682  | person | exact        | Harushiga        | False |         581 |               5 |
-| 2026-11-28 11:17:36 | Hiroki Yasumoto             | nm1948682  | person | name         | Harushiga        | False |         581 |               5 |
-| 2026-11-28 11:17:45 | Tron                        | tt0084827  | film   | exact        | Waxworker        | False |         -94 |               2 |
-| 2026-11-28 11:17:45 | Tron                        | tt0084827  | film   | name         | Waxworker        | False |         -94 |               2 |
-| 2026-11-28 11:18:19 | Alexander Skarsgård         | nm0002907  | person | name         | Emiya1980        | False |           3 |               4 |
-| 2026-11-28 11:18:25 | The Trust (2026 film)       | tt3733774  | film   | name         | Lokiretro        | False |         -37 |               1 |
-| 2026-11-28 11:18:34 | Jade                        | tt0113451  | film   | name         | ~2026-62588-24   | False |          17 |               4 |
-| 2026-11-28 11:19:06 | Other Mommy                 | tt36586020 | film   | name         | ~2026-62504-26   | False |           2 |               8 |
+| Event time (UTC) | Wikipedia page | Kind | Match type | Bot | Size change | Delay (s) |
+|---|---|---|---|---|---|---|
+| 2026-11-28 11:05:31 | The Beatles | person | exact | False | 19 | 13 |
+| 2026-11-28 11:05:31 | The Beatles | person | name | False | 19 | 13 |
+| 2026-11-28 11:09:12 | Asim Azhar | person | name | False | 235 | 4 |
+| 2026-11-28 11:09:17 | 1917 | film | name | False | -67 | 4 |
+| 2026-11-28 11:10:48 | Frank Finlay | person | exact | False | -19 | 3 |
+| 2026-11-28 11:10:48 | Frank Finlay | person | name | False | -19 | 3 |
+| 2026-11-28 11:10:58 | The Transformers: The Movie | film | exact | False | 9 | 3 |
+| 2026-11-28 11:10:58 | The Transformers: The Movie | film | name | False | 9 | 3 |
+| 2026-11-28 11:11:22 | We Bury the Dead | film | name | False | -161 | 2 |
+| 2026-11-28 11:11:23 | The Runaways | film | name | False | -8 | 3 |
+
+_First 10 of 25 rows. Full table: [results/streaming_matches_sample.csv](results/streaming_matches_sample.csv)._
 
 <!-- /results -->
 
@@ -1675,19 +784,24 @@ Results:
 
 <!-- results:open_question_counts -->
 
-| metric | value |
+| Metric | Value |
 |---|---|
-| feature_films | 49561 |
-| recurring_pairs | 2304 |
-| directors_compared | 950 |
+| feature_films | 49,561 |
+| Recurring director / actor pairs | 2,304 |
+| Directors compared | 950 |
 
 <!-- /results -->
 
 <!-- results:open_question_summary -->
 
-|   directors |   avg_rating_partnership |   avg_rating_other_films |   avg_difference |   median_difference |   pct_directors_better_with_partner |
-|------------:|-------------------------:|-------------------------:|-----------------:|--------------------:|------------------------------------:|
-|         950 |                    6.568 |                    6.361 |            0.207 |               0.183 |                                67.4 |
+| Metric | Value |
+|---|---|
+| Directors compared | 950 |
+| Average rating, partnership movies | 6.57 |
+| Average rating, other movies | 6.36 |
+| Average difference | 0.21 |
+| Median difference | 0.18 |
+| % of directors better with their partner | 67.4 |
 
 <!-- /results -->
 
@@ -1695,13 +809,13 @@ Distribution of the difference (partnership films minus other films) per directo
 
 <!-- results:open_question_difference_distribution -->
 
-| difference_bin    |   count |
-|:------------------|--------:|
-| a) -1 or less     |      26 |
-| b) -1 to -0.25    |     139 |
-| c) -0.25 to +0.25 |     364 |
-| d) +0.25 to +1    |     351 |
-| e) +1 or more     |      70 |
+| Difference (partnership - other) | Directors |
+|---|---|
+| a) -1 or less | 26 |
+| b) -1 to -0.25 | 139 |
+| c) -0.25 to +0.25 | 364 |
+| d) +0.25 to +1 | 351 |
+| e) +1 or more | 70 |
 
 <!-- /results -->
 
@@ -1709,18 +823,18 @@ By decade:
 
 <!-- results:open_question_by_decade -->
 
-|   decade |   partnership_avg_rating |   other_avg_rating |   difference |
-|---------:|-------------------------:|-------------------:|-------------:|
-|     1930 |                    6.905 |              6.863 |        0.042 |
-|     1940 |                    6.891 |              6.818 |        0.073 |
-|     1950 |                    6.897 |              6.752 |        0.145 |
-|     1960 |                    6.844 |              6.571 |        0.273 |
-|     1970 |                    6.836 |              6.521 |        0.315 |
-|     1980 |                    6.72  |              6.325 |        0.395 |
-|     1990 |                    6.818 |              6.486 |        0.332 |
-|     2000 |                    6.669 |              6.357 |        0.312 |
-|     2010 |                    6.232 |              6.126 |        0.106 |
-|     2020 |                    6.017 |              6.017 |        0     |
+| Decade | Partnership movies | Other movies | Difference |
+|---|---|---|---|
+| 1930 | 6.91 | 6.86 | 0.04 |
+| 1940 | 6.89 | 6.82 | 0.07 |
+| 1950 | 6.9 | 6.75 | 0.14 |
+| 1960 | 6.84 | 6.57 | 0.27 |
+| 1970 | 6.84 | 6.52 | 0.32 |
+| 1980 | 6.72 | 6.33 | 0.4 |
+| 1990 | 6.82 | 6.49 | 0.33 |
+| 2000 | 6.67 | 6.36 | 0.31 |
+| 2010 | 6.23 | 6.13 | 0.11 |
+| 2020 | 6.02 | 6.02 | 0 |
 
 <!-- /results -->
 
@@ -1728,38 +842,25 @@ Most frequent partnerships:
 
 <!-- results:open_question_top_pairs -->
 
-| director_name     | actor_name          |   films_together |   first_year |   last_year |   avg_rating |   director_other_avg |
-|:------------------|:--------------------|-----------------:|-------------:|------------:|-------------:|---------------------:|
-| Kartal Tibet      | Kemal Sunal         |               26 |         1976 |        1990 |         6.9  |                 3.97 |
-| Gerald Thomas     | Kenneth Williams    |               23 |         1958 |        1978 |         6.11 |                      |
-| Gerald Thomas     | Sidney James        |               21 |         1960 |        1974 |         6.27 |                      |
-| Akira Kurosawa    | Toshirō Mifune      |               16 |         1948 |        1965 |         7.81 |                 7.47 |
-| David Dhawan      | Govinda             |               16 |         1990 |        2009 |         6    |                 5.53 |
-| Priyadarshan      | Mohanlal            |               15 |         1985 |        2021 |         7.51 |                 6.93 |
-| John Ford         | John Wayne          |               14 |         1939 |        1963 |         7.25 |                 6.69 |
-| Erik Balling      | Morten Grunwald     |               14 |         1967 |        1981 |         6.94 |                 6.75 |
-| Erik Balling      | Poul Bundgaard      |               14 |         1967 |        1981 |         6.94 |                 6.75 |
-| Erik Balling      | Ove Sprogøe         |               13 |         1968 |        1981 |         6.93 |                 6.75 |
-| Terence Fisher    | Peter Cushing       |               13 |         1957 |        1974 |         6.48 |                 6.28 |
-| Gerald Thomas     | Charles Hawtrey     |               13 |         1958 |        1972 |         6.25 |                      |
-| Neri Parenti      | Paolo Villaggio     |               13 |         1980 |        1996 |         5.98 |                      |
-| Jean Girault      | Louis de Funès      |               12 |         1963 |        1982 |         6.6  |                      |
-| Rohit Shetty      | Ajay Devgn          |               12 |         2003 |        2024 |         5.77 |                 5.7  |
-| Togan Gökbakar    | Şahan Gökbakar      |               12 |         2008 |        2024 |         3.97 |                      |
-| Tsutomu Shibayama | Nobuyo Ôyama        |               11 |         1985 |        2004 |         7.28 |                      |
-| Tsutomu Shibayama | Noriko Ohara        |               11 |         1985 |        2004 |         7.28 |                      |
-| Woody Allen       | Mia Farrow          |               11 |         1982 |        1992 |         7.16 |                 6.7  |
-| Tsai Ming-liang   | Kang-sheng Lee      |               11 |         1992 |        2020 |         6.96 |                      |
-| Roy William Neill | Basil Rathbone      |               11 |         1942 |        1946 |         6.82 |                 6.7  |
-| Roy William Neill | Nigel Bruce         |               11 |         1942 |        1946 |         6.82 |                 6.7  |
-| Henry King        | Tyrone Power        |               11 |         1936 |        1957 |         6.61 |                 6.86 |
-| Kunihiko Yuyama   | Rica Matsumoto      |               11 |         1998 |        2017 |         6.05 |                 6.27 |
-| Kunihiko Yuyama   | Ikue Otani          |               11 |         1998 |        2015 |         5.97 |                 6.27 |
-| Neri Parenti      | Christian De Sica   |               11 |         1998 |        2008 |         4.3  |                      |
-| Ertem Eğilmez     | Münir Özkul         |               10 |         1972 |        1979 |         7.88 |                      |
-| Satyajit Ray      | Soumitra Chatterjee |               10 |         1959 |        1989 |         7.86 |                 7.88 |
-| Martin Scorsese   | Robert De Niro      |               10 |         1973 |        2023 |         7.73 |                 7.31 |
-| Natuk Baytan      | Kemal Sunal         |               10 |         1976 |        1986 |         7.47 |                      |
+| Director | Actor | Movies together | From | To | Average rating together | Director's other movies |
+|---|---|---|---|---|---|---|
+| Kartal Tibet | Kemal Sunal | 26 | 1976 | 1990 | 6.9 | 3.97 |
+| Gerald Thomas | Kenneth Williams | 23 | 1958 | 1978 | 6.11 |  |
+| Gerald Thomas | Sidney James | 21 | 1960 | 1974 | 6.27 |  |
+| Akira Kurosawa | Toshirō Mifune | 16 | 1948 | 1965 | 7.81 | 7.47 |
+| David Dhawan | Govinda | 16 | 1990 | 2009 | 6 | 5.53 |
+| Priyadarshan | Mohanlal | 15 | 1985 | 2021 | 7.51 | 6.93 |
+| John Ford | John Wayne | 14 | 1939 | 1963 | 7.25 | 6.69 |
+| Erik Balling | Morten Grunwald | 14 | 1967 | 1981 | 6.94 | 6.75 |
+| Erik Balling | Poul Bundgaard | 14 | 1967 | 1981 | 6.94 | 6.75 |
+| Erik Balling | Ove Sprogøe | 13 | 1968 | 1981 | 6.93 | 6.75 |
+| Terence Fisher | Peter Cushing | 13 | 1957 | 1974 | 6.48 | 6.28 |
+| Gerald Thomas | Charles Hawtrey | 13 | 1958 | 1972 | 6.25 |  |
+| Neri Parenti | Paolo Villaggio | 13 | 1980 | 1996 | 5.98 |  |
+| Jean Girault | Louis de Funès | 12 | 1963 | 1982 | 6.6 |  |
+| Rohit Shetty | Ajay Devgn | 12 | 2003 | 2024 | 5.77 | 5.7 |
+
+_First 15 of 30 rows. Full table: [results/open_question_top_pairs.csv](results/open_question_top_pairs.csv)._
 
 <!-- /results -->
 
