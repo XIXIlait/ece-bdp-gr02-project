@@ -20,9 +20,10 @@ def main():
         df = io.read_raw(spark, table)
         io.write_parquet(df, io.raw_parquet_path(table),
                          PARTITIONS.get(table, 8))
-        counts[table] = io.read_raw_parquet(spark, table).count()
-        corrupt = (io.read_raw_parquet(spark, table)
-                   .filter(F.col(TABLE_COLUMNS[table][-1]).isNull()).count())
+        parquet = io.read_raw_parquet(spark, table)
+        counts[table] = parquet.count()
+        corrupt = (parquet.filter(F.col(TABLE_COLUMNS[table][-1]).isNull())
+                   .count())
         print(f"{table}: {counts[table]:,} rows "
               f"({corrupt:,} rows with an empty last column)")
     io.save_json(counts, "row_counts")

@@ -16,3 +16,7 @@ checkpoints/
 .DS_Store
 .vscode/
 .idea/
+
+# Local settings and logs
+.env
+*.log
