@@ -6,8 +6,8 @@ ECE Big Data Processing, fall 2026 (Adaltas) - group gr-02.
 
 | Name | Git username | Email |
 |---|---|---|
-| Alexis Lainault | XIXIlait | TO FILL |
-| Antoine Appourchaux | Antoine924 | TO FILL |
+| Alexis Lainault | XIXIlait | alexis.lainault@edu.ece.fr |
+| Antoine Appourchaux | Antoine924 | antoine.appourchaux@edu.ece.fr |
 
 ## What the project does
 
