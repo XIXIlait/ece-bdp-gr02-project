@@ -1,0 +1,11 @@
+{
+  "micro_batches": 123,
+  "input_rows": 1602,
+  "avg_input_rows_per_second": 1.31,
+  "avg_processed_rows_per_second": 17.96,
+  "avg_trigger_execution_ms": 727,
+  "edits_received": 1602,
+  "distinct_matched_edits": 29,
+  "watermark": "10 minutes",
+  "window": "5 minutes"
+}

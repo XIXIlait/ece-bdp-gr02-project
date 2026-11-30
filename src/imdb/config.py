@@ -5,7 +5,8 @@ from pathlib import Path
 
 from pyspark.sql import SparkSession
 
-ROOT = Path(os.environ.get("PROJECT_ROOT", Path(__file__).resolve().parents[2]))
+ROOT = Path(os.environ.get("PROJECT_ROOT",
+                           Path(__file__).resolve().parents[2]))
 DATA = ROOT / "data"
 RAW = DATA / "raw"
 PARQUET = DATA / "parquet"
@@ -26,7 +27,8 @@ def get_spark(app_name, kafka=False):
     builder = (
         SparkSession.builder.appName(app_name)
         .master(os.environ.get("SPARK_MASTER", "local[*]"))
-        .config("spark.driver.memory", os.environ.get("SPARK_DRIVER_MEMORY", "5g"))
+        .config("spark.driver.memory",
+                os.environ.get("SPARK_DRIVER_MEMORY", "5g"))
         .config("spark.sql.shuffle.partitions",
                 os.environ.get("SPARK_SHUFFLE_PARTITIONS", "64"))
         .config("spark.sql.adaptive.enabled", "true")

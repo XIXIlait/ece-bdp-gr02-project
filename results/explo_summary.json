@@ -1,0 +1,22 @@
+{
+  "feature_movies": 491079,
+  "rated_feature_movies": 322667,
+  "q1_outlier_movies": 24254,
+  "q4_directors": 167,
+  "q5_series": 487,
+  "q6": {
+    "language_source": "wikidata",
+    "actors_2plus_languages": 1067,
+    "actors_3plus_languages": 137,
+    "successful_movies": 7064,
+    "successful_movies_with_language": 6081
+  },
+  "q7": {
+    "actors_20y_15movies": 10623,
+    "early_peak_actors": 4216
+  },
+  "q8": {
+    "multi_talented_people": 128656,
+    "people_with_both_multi_and_single_role_films": 55436
+  }
+}
