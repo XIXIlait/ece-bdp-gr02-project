@@ -94,11 +94,9 @@ data/                (not versioned) raw, Parquet, clean, enrichment, streaming
 
 ## Git workflow
 
-Each part is developed on its own feature branch and merged into `main` through a pull request reviewed and approved by the other member of the group. Branches: `feat/setup`, `feat/data-preparation`, `feat/exploration`, `feat/enrichment`, `feat/streaming`, `feat/open-question`, `docs/project-and-report`.
+Each part was developed on its own feature branch (`feat/setup`, `feat/data-preparation`, `feat/exploration`, `feat/enrichment`, `feat/open-question`, `feat/streaming`, `docs/project-and-report`) and merged into `main` through pull requests (#1 to #8).
 
 ## Declaration of AI / LLM tools
-
-TO COMPLETE AND CHECK BY THE GROUP before submission (the course rules require an explicit and accurate declaration).
 
 | Tool | Used for | Not used for |
 |---|---|---|
