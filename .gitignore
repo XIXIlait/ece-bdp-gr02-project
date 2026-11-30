@@ -1,20 +1,16 @@
-# Jupyter
-.ipynb_checkpoints/
-
 # Python
 __pycache__/
 *.pyc
 .venv/
 venv/
+.ipynb_checkpoints/
 
-# Datasets downloaded by the notebooks (too big / re-downloadable)
-*.parquet
-*.csv
-*.txt
-*.txt.utf-8
+# Data (downloaded or generated, too big for Git)
+data/
 spark-warehouse/
 metastore_db/
 derby.log
+checkpoints/
 
 # OS / editors
 .DS_Store

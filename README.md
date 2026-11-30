@@ -1,4 +1,4 @@
-# ECE Big Data Processing — Project (gr-02)
+# ECE Big Data Processing - Project (gr-02)
 
 - Group: gr-02
 - project/lab member 1: Alexis Lainault, git username: XIXIlait
